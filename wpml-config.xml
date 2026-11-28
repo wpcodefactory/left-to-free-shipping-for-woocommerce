@@ -7,5 +7,8 @@
 		<key name="alg_wc_left_to_free_shipping_info_content_checkout" />
 		<key name="alg_wc_left_to_free_shipping_default_notice_content" />
 		<key name="alg_wc_left_to_free_shipping_info_content_add_to_cart" />
+		<key name="alg_wc_left_to_free_shipping_info_content_almost" />
+		<key name="alg_wc_left_to_free_shipping_info_content_no_free_shipping" />
+		<key name="alg_wc_left_to_free_shipping_info_content_coupon_needed" />
 	</admin-texts>
 </wpml-config>

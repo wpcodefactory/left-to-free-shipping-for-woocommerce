@@ -57,6 +57,42 @@ if ( ! function_exists( 'alg_wc_left_to_free_shipping_is_admin' ) ) {
 	}
 }
 
+if ( ! function_exists( 'alg_wc_alfs_is_pro' ) ) {
+	/**
+	 * alg_wc_alfs_is_pro.
+	 *
+	 * True when the Pro plugin runs. Free code uses it to show Pro screens and fields only in Pro (never locked in free).
+	 *
+	 * @version 3.0.0
+	 * @since   3.0.0
+	 *
+	 * @return bool
+	 */
+	function alg_wc_alfs_is_pro() {
+		return ( function_exists( 'alg_wc_left_to_free_shipping' ) &&
+			'left-to-free-shipping-for-woocommerce-pro.php' === basename( (string) alg_wc_left_to_free_shipping()->get_filesystem_path() ) );
+	}
+}
+
+if ( ! function_exists( 'alg_wc_alfs_option' ) ) {
+	/**
+	 * alg_wc_alfs_option.
+	 *
+	 * Reads `alg_wc_left_to_free_shipping_{key}`.
+	 *
+	 * @version 3.0.0
+	 * @since   3.0.0
+	 *
+	 * @param   string $key     Option key without the prefix.
+	 * @param   mixed  $default Default value.
+	 *
+	 * @return  mixed
+	 */
+	function alg_wc_alfs_option( $key, $default = false ) {
+		return get_option( 'alg_wc_left_to_free_shipping_' . $key, $default );
+	}
+}
+
 if ( ! function_exists( 'alg_wc_left_to_free_shipping_get_visible_shipping_methods_on_hide_default' ) ) {
 	/**
 	 * Default value from the option id "alg_wc_left_to_free_shipping_visible_shipping_methods_on_hide".

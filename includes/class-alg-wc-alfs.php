@@ -28,7 +28,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping' ) ) :
 		 * @var   string
 		 * @since 1.0.0
 		 */
-		public $version = '2.5.8';
+		public $version = '3.0.0';
 
 		/**
 		 * @var   Alg_WC_Left_To_Free_Shipping The single instance of the class
@@ -58,6 +58,24 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping' ) ) :
 		 * @var Alg_WC_Left_To_Free_Shipping_Core
 		 */
 		public $core;
+
+		/**
+		 * $modules.
+		 *
+		 * @since 3.0.0
+		 *
+		 * @var array
+		 */
+		public $modules = array();
+
+		/**
+		 * $extras.
+		 *
+		 * @since 3.0.0
+		 *
+		 * @var Alg_WC_Left_To_Free_Shipping_Extras
+		 */
+		public $extras;
 
 		/**
 		 * Main Alg_WC_Left_To_Free_Shipping Instance
@@ -103,8 +121,8 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping' ) ) :
 		 * @return void
 		 */
 		function move_wc_settings_tab_to_wpfactory_menu() {
-			if ( ! is_admin() ) {
-				return;
+			if ( ! is_admin() || null !== $this->get_module( 'admin' ) ) {
+				return; // The plugin's own screen (admin module) adds the WPFactory menu item.
 			}
 			// WC Settings tab as WPFactory submenu item.
 			$wpf_admin_menu = \WPFactory\WPFactory_Admin_Menu\WPFactory_Admin_Menu::get_instance();
@@ -134,6 +152,10 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping' ) ) :
 
 			// Move WC Settings tab to WPFactory menu.
 			add_action( 'init', array( $this, 'move_wc_settings_tab_to_wpfactory_menu' ) );
+
+			// Mini cart, checkout, notices, sticky bar, live refresh, hide rules: free since 3.0.0 (were Pro). Loaded
+			// before the Pro class and the core so hooks keep the 2.5.7 order.
+			$this->extras = require_once( 'class-alg-wc-alfs-extras.php' );
 
 			// Pro
 			if ( 'left-to-free-shipping-for-woocommerce-pro.php' === basename( $this->get_filesystem_path() ) ) {
@@ -170,6 +192,33 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping' ) ) :
 			require_once( 'class-alg-wc-widget-alfs.php' );
 			// Core
 			$this->core = require_once( 'class-alg-wc-alfs-core.php' );
+			// Modules (each file returns its instance and adds its own hooks).
+			foreach ( array(
+				'status' => 'class-alg-wc-alfs-status.php',
+				'blocks' => 'class-alg-wc-alfs-blocks.php',
+				'design' => 'class-alg-wc-alfs-design.php',
+				'ai'     => 'ai/class-alg-wc-alfs-ai.php',
+				'admin'  => 'admin/class-alg-wc-alfs-admin.php',
+				'places' => 'class-alg-wc-alfs-places-preview.php',
+			) as $module => $file ) {
+				if ( file_exists( __DIR__ . '/' . $file ) ) {
+					$this->modules[ $module ] = require_once( __DIR__ . '/' . $file );
+				}
+			}
+		}
+
+		/**
+		 * get_module.
+		 *
+		 * @version 3.0.0
+		 * @since   3.0.0
+		 *
+		 * @param   string $module Module key: status, blocks, design, ai, admin.
+		 *
+		 * @return  object|null
+		 */
+		function get_module( $module ) {
+			return ( isset( $this->modules[ $module ] ) && is_object( $this->modules[ $module ] ) ? $this->modules[ $module ] : null );
 		}
 
 		/**
@@ -199,7 +248,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping' ) ) :
 		 */
 		function action_links( $links ) {
 			$custom_links = array();
-			$custom_links[] = '<a href="' . admin_url( 'admin.php?page=wc-settings&tab=alg_wc_left_to_free_shipping' ) . '">' . __( 'Settings', 'woocommerce' ) . '</a>';
+			$custom_links[] = '<a href="' . admin_url( 'admin.php?page=wc-settings&tab=alg_wc_left_to_free_shipping' ) . '">' . __( 'Settings', 'amount-left-free-shipping-woocommerce' ) . '</a>';
 			if ( 'left-to-free-shipping-for-woocommerce.php' === basename( $this->get_filesystem_path() ) ) {
 				$custom_links[] = '<a target="_blank" style="font-weight: bold; color: green;" href="https://wpfactory.com/item/amount-left-free-shipping-woocommerce/">' .
 				                  __( 'Go Pro', 'amount-left-free-shipping-woocommerce' ) . '</a>';
@@ -225,8 +274,46 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping' ) ) :
 		 * @since   1.2.0
 		 */
 		function version_updated() {
+			if ( '' === (string) get_option( 'alg_wc_left_to_free_shipping_version', '' ) ) {
+				$this->maybe_set_first_run_defaults();
+			}
 			// Update version
 			update_option( 'alg_wc_left_to_free_shipping_version', $this->version );
+		}
+
+		/**
+		 * maybe_set_first_run_defaults.
+		 *
+		 * Fresh installs only (no version stored and no saved setting): the bar starts in the cart and the mini cart
+		 * with the "Line" look, so the merchant sees a result without settings. Existing stores never get here
+		 * (2.5.7 and older store the version on the first admin page load), so their output stays the same.
+		 *
+		 * @version 3.0.0
+		 * @since   3.0.0
+		 */
+		function maybe_set_first_run_defaults() {
+			global $wpdb;
+			$saved = (int) $wpdb->get_var( $wpdb->prepare( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- runs once, on the first admin page load of a fresh install.
+				"SELECT COUNT(*) FROM {$wpdb->options} WHERE option_name LIKE %s AND option_name <> %s",
+				$wpdb->esc_like( 'alg_wc_left_to_free_shipping_' ) . '%',
+				'alg_wc_left_to_free_shipping_version'
+			) );
+			if ( $saved > 0 ) {
+				return;
+			}
+			/* translators: %s: Amount left placeholder, keep it as is. */
+			$text = sprintf( __( 'Add %s more for free shipping', 'amount-left-free-shipping-woocommerce' ), '%amount_left_for_free_shipping%' );
+			$defaults = array(
+				'info_enabled_cart'      => 'yes',
+				'info_content_cart'      => $text,
+				'info_enabled_mini_cart' => 'yes',
+				'info_content_mini_cart' => $text,
+				'design_preset'          => 'line',
+				'first_run'              => 'yes',
+			);
+			foreach ( $defaults as $key => $value ) {
+				add_option( 'alg_wc_left_to_free_shipping_' . $key, $value );
+			}
 		}
 
 		/**

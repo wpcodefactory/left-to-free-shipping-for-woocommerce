@@ -1,0 +1,80 @@
+/**
+ * Free Shipping Bar: AI parts of the admin screen (suggested amounts, message drafts, credits pill).
+ * Every selector is scoped under .alfs-app; tokens come from admin-ui.css, with the house values as fallbacks.
+ *
+ * @version 3.0.0
+ * @since   3.0.0
+ */
+
+.alfs-app [hidden] { display: none !important; }
+
+/* Buttons with the sparkle icon */
+.alfs-app .alfs-ai-btn svg { flex-shrink: 0; }
+.alfs-app .alfs-ai-btn[aria-busy="true"] { cursor: progress; opacity: .8; }
+.alfs-app .alfs-ai-spin { width: 14px; height: 14px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; display: inline-block; flex-shrink: 0; animation: alfs-ai-spin .8s linear infinite; }
+@keyframes alfs-ai-spin { to { transform: rotate(360deg); } }
+
+/* Credits pill in the top bar (the library's link, in the house button look) */
+.alfs-app .alfs-ai-pill .wpfactory-ai-pill { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: var(--r-pill, 999px); border: 1px solid var(--line-strong, #CFC8B4); background: var(--surface, #FFFFFF); color: var(--ink, #171509); font-size: 13px; font-weight: 600; line-height: 1; text-decoration: none; white-space: nowrap; }
+.alfs-app .alfs-ai-pill .wpfactory-ai-pill::before { content: ""; width: 14px; height: 14px; flex-shrink: 0; background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230B4F86' d='M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7z'/%3E%3C/svg%3E"); }
+.alfs-app .alfs-ai-pill .wpfactory-ai-pill:hover { background: var(--neutral-soft, #EFEBDF); color: var(--ink, #171509); text-decoration: none; }
+.alfs-app .alfs-ai-pill .wpfactory-ai-pill:focus-visible { outline: 3px solid var(--accent, #6BBFFF); outline-offset: 2px; }
+
+/* Local numbers per zone */
+.alfs-app .alfs-ai-zone { padding-bottom: var(--s4, 16px); margin-bottom: var(--s4, 16px); border-bottom: 1px solid var(--line, #E6E0CF); min-width: 0; }
+.alfs-app .alfs-ai-zone-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s2, 8px); flex-wrap: wrap; margin-bottom: var(--s2, 8px); }
+.alfs-app .alfs-ai-zone-head h3 { font-size: 15px; font-weight: 700; margin: 0; color: var(--ink, #171509); }
+.alfs-app .alfs-ai-zone .tile .hint { display: block; }
+.alfs-app .alfs-ai-zone p { margin: var(--s2, 8px) 0 0; }
+.alfs-app .alfs-ai-counted { display: flex; align-items: center; gap: var(--s1, 4px); flex-wrap: wrap; margin: 0; }
+
+/* Live notes, results and recent changes inside a card */
+.alfs-app .card > .alfs-ai-note,
+.alfs-app .card > .alfs-ai-out { padding: 0 var(--s5, 20px) var(--s4, 16px); }
+.alfs-app .alfs-ai-note:empty { display: none; }
+.alfs-app .alfs-ai-moved { margin-bottom: var(--s5, 20px); }
+.alfs-app .alfs-ai-moved > .card-head + .alfs-ai-note:not(:empty) { padding-top: var(--s4, 16px); }
+.alfs-app .alfs-ai-result { border: 1px solid var(--accent-line, #B9DCF7); background: var(--accent-soft, #EAF5FF); border-radius: 14px; padding: var(--s3, 12px) var(--s4, 16px); margin-top: var(--s3, 12px); min-width: 0; }
+.alfs-app .alfs-ai-result:first-child { margin-top: var(--s4, 16px); }
+.alfs-app .alfs-ai-result.is-muted { background: var(--surface-2, #FBF9F2); border-color: var(--line, #E6E0CF); }
+.alfs-app .alfs-ai-result p { margin: 6px 0 0; overflow-wrap: anywhere; }
+.alfs-app .alfs-ai-result-head { display: flex; justify-content: space-between; align-items: center; gap: var(--s2, 8px); flex-wrap: wrap; }
+.alfs-app .alfs-ai-amounts { display: flex; gap: var(--s4, 16px); flex-wrap: wrap; font-variant-numeric: tabular-nums; color: var(--muted, #5E5A4C); }
+.alfs-app .alfs-ai-amounts b { font-size: 18px; color: var(--ink, #171509); }
+.alfs-app .alfs-ai-same { font-weight: 600; color: var(--ok, #1F7A43); }
+.alfs-app .alfs-ai-actions { display: flex; gap: var(--s2, 8px); flex-wrap: wrap; margin-top: var(--s3, 12px); }
+.alfs-app .alfs-ai-recent { padding: var(--s3, 12px) var(--s5, 20px); border-top: 1px solid var(--line, #E6E0CF); }
+.alfs-app .alfs-ai-recent h3 { margin: 0; }
+.alfs-app .alfs-ai-recent ul { list-style: none; margin: 6px 0 0; padding: 0; }
+.alfs-app .alfs-ai-recent li { display: flex; justify-content: space-between; align-items: center; gap: var(--s2, 8px); flex-wrap: wrap; font-size: 13px; margin: 0; padding: 2px 0; }
+
+/* Message drafts panel */
+.alfs-app .alfs-ai-panel .card-body { display: flex; flex-direction: column; gap: var(--s4, 16px); }
+.alfs-app .alfs-ai-field { border: 0; margin: 0; padding: 0; min-width: 0; }
+.alfs-app .alfs-ai-field legend { padding: 0; margin-bottom: var(--s2, 8px); }
+.alfs-app .alfs-ai-choices { display: flex; gap: var(--s2, 8px); flex-wrap: wrap; }
+.alfs-app .alfs-ai-choice { position: relative; display: inline-flex; margin: 0; }
+.alfs-app .alfs-ai-choice input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.alfs-app .alfs-ai-choice span { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 14px; border: 1px solid var(--line-strong, #CFC8B4); border-radius: var(--r-pill, 999px); background: var(--surface, #FFFFFF); color: var(--ink, #171509); font-size: 13px; font-weight: 600; cursor: pointer; }
+.alfs-app .alfs-ai-choice span:hover { background: var(--neutral-soft, #EFEBDF); }
+.alfs-app .alfs-ai-choice input:checked + span { background: var(--accent-soft, #EAF5FF); border-color: var(--accent-ink, #0B4F86); color: var(--accent-ink, #0B4F86); }
+.alfs-app .alfs-ai-choice input[type="checkbox"]:checked + span::before { content: ""; width: 10px; height: 6px; border: solid currentColor; border-width: 0 0 2px 2px; transform: translateY(-2px) rotate(-45deg); }
+.alfs-app .alfs-ai-choice input:focus-visible + span { outline: 3px solid var(--accent, #6BBFFF); outline-offset: 2px; }
+.alfs-app .alfs-ai-panel .alfs-ai-note .banner,
+.alfs-app .alfs-ai-panel .alfs-ai-out .banner { margin-top: var(--s2, 8px); }
+.alfs-app .alfs-ai-lang h3 { margin: 0 0 6px; }
+.alfs-app .alfs-ai-drafts { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line, #E6E0CF); border-radius: 14px; }
+.alfs-app .alfs-ai-drafts li { display: grid; grid-template-columns: minmax(0, 160px) minmax(0, 1fr) auto; gap: var(--s3, 12px); align-items: center; padding: var(--s2, 8px) var(--s3, 12px); border-bottom: 1px solid var(--line, #E6E0CF); margin: 0; }
+.alfs-app .alfs-ai-drafts li:last-child { border-bottom: 0; }
+.alfs-app .alfs-ai-draft-text { overflow-wrap: anywhere; }
+
+/* A field holding an AI draft, until the merchant edits or saves it */
+.alfs-app .alfs-ai-draft { border-color: var(--accent-ink, #0B4F86) !important; background: var(--accent-soft, #EAF5FF) !important; box-shadow: 0 0 0 2px var(--accent-line, #B9DCF7); }
+
+@media (max-width: 640px) {
+	.alfs-app .alfs-ai-drafts li { grid-template-columns: minmax(0, 1fr) auto; }
+	.alfs-app .alfs-ai-drafts li .label { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.alfs-app .alfs-ai-spin { animation: none; }
+}

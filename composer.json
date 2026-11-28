@@ -11,14 +11,20 @@
     {
       "type": "vcs",
       "url": "https://github.com/wpcodefactory/wpfactory-admin-menu"
+    },
+    {
+      "type": "vcs",
+      "url": "https://github.com/wpcodefactory/wpfactory-ai"
     }
   ],
   "require": {
     "wpfactory/wpfactory-promoting-notice": "*",
     "wpfactory/wpfactory-cross-selling": "*",
-    "wpfactory/wpfactory-admin-menu": "*"
+    "wpfactory/wpfactory-admin-menu": "*",
+    "wpfactory/wpfactory-ai": "^1.6"
   },
   "config": {
-    "preferred-install": "dist"
+    "preferred-install": "dist",
+    "platform-check": false
   }
 }

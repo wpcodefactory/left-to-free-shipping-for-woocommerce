@@ -68,7 +68,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Settings_Advanced' ) ) :
 					'default'           => 'no',
 					'type'              => 'checkbox',
 					'checkboxgroup'     => 'end',
-					'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+					'custom_attributes' => array(), // Free since 3.0.0.
 				),
 				array(
 					'title'    => __( 'Clear notices', 'amount-left-free-shipping-woocommerce' ),
@@ -97,7 +97,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Settings_Advanced' ) ) :
 					'type'     => 'checkbox',
 					'id'       => 'alg_wc_left_to_free_shipping_ajax_enabled',
 					'default'  => 'no',
-					'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+					'custom_attributes' => array(), // Free since 3.0.0.
 				),
 				array(
 					'title'    => __( 'Additional events', 'amount-left-free-shipping-woocommerce' ),
@@ -109,7 +109,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Settings_Advanced' ) ) :
 					'id'       => 'alg_wc_left_to_free_shipping_ajax_events',
 					'default'  => '',
 					'css'      => 'width:100%;',
-					'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+					'custom_attributes' => array(), // Free since 3.0.0.
 				),
 				array(
 					'title'    => __( 'Added to cart event without AJAX', 'amount-left-free-shipping-woocommerce' ),
@@ -120,7 +120,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Settings_Advanced' ) ) :
 					'type'     => 'checkbox',
 					'id'       => 'alg_wc_left_to_free_shipping_ajax_added_to_cart_no_ajax',
 					'default'  => 'no',
-					'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+					'custom_attributes' => array(), // Free since 3.0.0.
 				),
 				array(
 					'title'    => __( 'Force update', 'amount-left-free-shipping-woocommerce' ),
@@ -129,7 +129,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Settings_Advanced' ) ) :
 					'type'     => 'checkbox',
 					'id'       => 'alg_wc_left_to_free_shipping_ajax_force_update',
 					'default'  => 'no',
-					'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+					'custom_attributes' => array(), // Free since 3.0.0.
 				),
 				array(
 					'type'     => 'sectionend',

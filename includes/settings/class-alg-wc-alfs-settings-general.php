@@ -254,7 +254,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Settings_General' ) ) :
 					'desc_tip'          => __( 'Leave it empty to disable.', 'amount-left-free-shipping-woocommerce' ),
 					'id'                => 'alg_wc_left_to_free_hide_by_category',
 					'class'             => 'chosen_select',
-					'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+					'custom_attributes' => array(), // Free since 3.0.0.
 					'default'           => array(),
 					'options'           => wp_list_pluck( get_terms( array(
 						'taxonomy'   => "product_cat",
@@ -269,7 +269,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Settings_General' ) ) :
 					'id'                => 'alg_wc_left_to_free_hide_by_category_check_children',
 					'default'           => 'no',
 					'type'              => 'checkbox',
-					'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+					'custom_attributes' => array(), // Free since 3.0.0.
 				),
 				array(
 					'title'             => __( 'By user role', 'amount-left-free-shipping-woocommerce' ),
@@ -277,7 +277,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Settings_General' ) ) :
 					'desc_tip'          => __( 'Leave it empty to disable.', 'amount-left-free-shipping-woocommerce' ),
 					'id'                => 'alg_wc_left_to_free_shipping_hide_by_user_role',
 					'class'             => 'chosen_select',
-					'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+					'custom_attributes' => array(), // Free since 3.0.0.
 					'default'           => array(),
 					'options'           => $this->get_user_roles_options(),
 					'type'              => 'multiselect',

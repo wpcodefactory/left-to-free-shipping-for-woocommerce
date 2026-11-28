@@ -52,18 +52,55 @@
             "install-path": "../wpfactory/wpfactory-admin-menu"
         },
         {
-            "name": "wpfactory/wpfactory-cross-selling",
-            "version": "v1.2.1",
-            "version_normalized": "1.2.1.0",
+            "name": "wpfactory/wpfactory-ai",
+            "version": "1.8.0",
+            "version_normalized": "1.8.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/wpcodefactory/wpfactory-cross-selling.git",
-                "reference": "63a942a486129feaa4ca92fdd7a44a994c38230b"
+                "url": "git@github.com:wpcodefactory/wpfactory-ai.git",
+                "reference": "d31d3ed264f9ba95c06e52c7c5bf506b5e8a0e1e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wpcodefactory/wpfactory-cross-selling/zipball/63a942a486129feaa4ca92fdd7a44a994c38230b",
-                "reference": "63a942a486129feaa4ca92fdd7a44a994c38230b",
+                "url": "https://api.github.com/repos/wpcodefactory/wpfactory-ai/zipball/d31d3ed264f9ba95c06e52c7c5bf506b5e8a0e1e",
+                "reference": "d31d3ed264f9ba95c06e52c7c5bf506b5e8a0e1e",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.4"
+            },
+            "time": "2026-11-26T07:08:34+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "files": [
+                    "wpfactory-ai.php"
+                ]
+            },
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "WPFactory AI for WordPress plugins: connect a site with an email code, call AI with WPFactory credits, balance, refunds and usage. The newest bundled copy loads.",
+            "homepage": "https://ai.wpfactory.com",
+            "support": {
+                "source": "https://github.com/wpcodefactory/wpfactory-ai/tree/1.8.0",
+                "issues": "https://github.com/wpcodefactory/wpfactory-ai/issues"
+            },
+            "install-path": "../wpfactory/wpfactory-ai"
+        },
+        {
+            "name": "wpfactory/wpfactory-cross-selling",
+            "version": "v1.2.3",
+            "version_normalized": "1.2.3.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/wpcodefactory/wpfactory-cross-selling.git",
+                "reference": "b36614afd61e0c77e2c5b58e5161c0daac680bea"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/wpcodefactory/wpfactory-cross-selling/zipball/b36614afd61e0c77e2c5b58e5161c0daac680bea",
+                "reference": "b36614afd61e0c77e2c5b58e5161c0daac680bea",
                 "shasum": ""
             },
             "require": {
@@ -73,7 +110,7 @@
                 "composer/composer": "^2.10.3",
                 "wp-cli/wp-cli-bundle": "*"
             },
-            "time": "2026-11-25T11:08:49+00:00",
+            "time": "2026-11-26T07:07:38+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -104,7 +141,7 @@
                 ]
             },
             "support": {
-                "source": "https://github.com/wpcodefactory/wpfactory-cross-selling/tree/v1.2.1",
+                "source": "https://github.com/wpcodefactory/wpfactory-cross-selling/tree/v1.2.3",
                 "issues": "https://github.com/wpcodefactory/wpfactory-cross-selling/issues"
             },
             "install-path": "../wpfactory/wpfactory-cross-selling"

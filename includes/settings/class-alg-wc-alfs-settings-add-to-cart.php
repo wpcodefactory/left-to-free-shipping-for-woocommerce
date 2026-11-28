@@ -45,7 +45,7 @@ class Alg_WC_Left_To_Free_Shipping_Settings_Add_To_Cart extends Alg_WC_Left_To_F
 				'id'       => 'alg_wc_left_to_free_shipping_info_enabled_add_to_cart',
 				'default'  => 'no',
 				'type'     => 'checkbox',
-				'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+				'custom_attributes' => array(), // Free since 3.0.0.
 			),
 			array(
 				'title'    => __( 'Content', 'amount-left-free-shipping-woocommerce' ),
@@ -56,7 +56,7 @@ class Alg_WC_Left_To_Free_Shipping_Settings_Add_To_Cart extends Alg_WC_Left_To_F
 				'type'     => 'textarea',
 				'css'      => 'width:100%;height:100px;',
 				'alg_wc_alfs_raw' => true,
-				'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+				'custom_attributes' => array(), // Free since 3.0.0.
 			),
 			array(
 				'title'    => __( 'Position', 'amount-left-free-shipping-woocommerce' ),
@@ -64,7 +64,7 @@ class Alg_WC_Left_To_Free_Shipping_Settings_Add_To_Cart extends Alg_WC_Left_To_F
 				'default'  => 'after',
 				'type'     => 'select',
 				'class'    => 'chosen_select',
-				'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+				'custom_attributes' => array(), // Free since 3.0.0.
 				'options'  => array(
 					'before' => __( 'Before the standard text', 'amount-left-free-shipping-woocommerce' ),
 					'after'  => __( 'After the standard text', 'amount-left-free-shipping-woocommerce' ),
@@ -77,7 +77,7 @@ class Alg_WC_Left_To_Free_Shipping_Settings_Add_To_Cart extends Alg_WC_Left_To_F
 				'default'  => '<br>',
 				'type'     => 'text',
 				'alg_wc_alfs_raw' => true,
-				'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+				'custom_attributes' => array(), // Free since 3.0.0.
 			),
 			array(
 				'type'     => 'sectionend',

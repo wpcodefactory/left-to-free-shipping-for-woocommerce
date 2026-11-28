@@ -36,8 +36,6 @@ class Alg_WC_Settings_Left_To_Free_Shipping extends WC_Settings_Page {
 		require_once( 'class-alg-wc-alfs-settings-progress-bar.php' );
 		require_once( 'class-alg-wc-alfs-settings-advanced.php' );
 		require_once( 'class-alg-wc-alfs-settings-compatibility.php' );
-		// Create notice about pro
-		add_action( 'admin_init', array( $this, 'add_promoting_notice' ) );
 	}
 
 	/**
@@ -47,23 +45,9 @@ class Alg_WC_Settings_Left_To_Free_Shipping extends WC_Settings_Page {
 	 * @since   2.0.5
 	 */
 	function add_promoting_notice() {
-		$promoting_notice = wpfactory_promoting_notice();
-		$promoting_notice->set_args( array(
-			'url_requirements'              => array(
-				'page_filename' => 'admin.php',
-				'params'        => array( 'page' => 'wc-settings', 'tab' => $this->id ),
-			),
-			'enable'                        => true === apply_filters( 'alg_wc_left_to_free_shipping_settings', true ),
-			'optimize_plugin_icon_contrast' => true,
-			'template_variables'            => array(
-				'%pro_version_url%'    => 'https://wpfactory.com/item/amount-left-free-shipping-woocommerce/',
-				'%pro_version_title%'  => __( 'Amount Left for Free Shipping for WooCommerce Pro', 'amount-left-free-shipping-woocommerce' ),
-				'%main_text%'          => __( 'Disabled options can be unlocked using <a href="%pro_version_url%" target="_blank"><strong>%pro_version_title%</strong></a>', 'amount-left-free-shipping-woocommerce' ),
-				'%btn_call_to_action%' => __( 'Upgrade to Pro version', 'amount-left-free-shipping-woocommerce' ),
-			),
-		) );
-		$promoting_notice->init();
+		// Removed in 3.0.0: free shows no greyed Pro options and no unlock notice (wordpress.org guideline 5).
 	}
+
 
 	/**
 	 * maybe_unsanitize_option.

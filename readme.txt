@@ -1,179 +1,132 @@
 === Free Shipping Bar: Amount Left for Free Shipping for WooCommerce ===
 Contributors: wpcodefactory, omardabbas, karzin, anbinder, kousikmukherjeeli
-Tags: woocommerce, left for free shipping, free shipping, shipping
-Requires at least: 4.7
+Tags: free shipping bar, free shipping, progress bar, cart, shipping
+Requires at least: 6.5
 Tested up to: 7.1
-Stable tag: 2.5.8
+Requires PHP: 7.4
+Stable tag: 3.0.0
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Show progress bar for amount left for free shipping using our fully customizable WordPress plugin
+Show shoppers how much more they need for free shipping, in the cart, mini cart, checkout and a sticky bar.
 
 == Description ==
 
-> “Amazing Plugin and Support: The plugin does what it says and works perfectly in executing it. It’s a clean code and light-weight plugin. The support is also top-notch.” - ⭐⭐⭐⭐⭐  [carmpocalypse](https://wordpress.org/support/topic/amazing-plugin-and-support-126/)
+Free shipping is the reason many shoppers add one more item. This plugin shows them how close they are: "Add €20.00 more for free shipping", with a progress bar, everywhere they shop.
 
-[Main Page](https://wpfactory.com/item/amount-left-free-shipping-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "Main Page") | [Demo](https://freeshippingbar.instawp.xyz/ "Demo") | [Support Forum](https://wpfactory.com/support/item/amount-left-free-shipping-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "Support Forum") | [Documentation & How to](https://wpfactory.com/docs/amount-left-free-shipping-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "Documentation & How to")
+[Main Page](https://wpfactory.com/item/amount-left-free-shipping-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "Main Page")
 
-Free shipping is a powerful incentive for customers to complete a purchase, everybody love to get something for “Free”. That’s why with our plugin you can increase your eCommerce sales with just a few tweaks into how your store looks and how to convert visitors into buyers.
+= Works the moment you activate it =
 
-Our plugin lets you display the amount left for free shipping in WooCommerce, it works as a reminder for your customers for of how much is left for them to get there free shipping, and it’s an incentive too as encourages them to add more products into their carts to get the free shipping.
+* Reads the minimum of each shipping zone's Free shipping method, the same rule your checkout uses. Nothing to type.
+* Starts in the cart and the mini cart with a clean progress bar look.
+* A Status screen shows the amount per zone, where the bar shows, and plain warnings when something keeps it hidden.
 
-A simple plugin like that adds some psychological tricks which can increase the average cart value in your store and thus increase your profitability.
+= Everywhere shoppers look =
 
-Your customers will know in real time the amount left in their cart for free shipping, you can customize the shipping criteria to fit your strategic goals, and you can customize the message so you can try different CTAs and see what works best for your customers.
+* Cart, mini cart and checkout, including the WooCommerce Cart, Checkout and Mini-Cart blocks.
+* A sticky bar at the top or bottom of every page (one line on phones, never over the checkout button).
+* After "Added to cart", in the shop notices, on product pages, in a widget, with a block or the shortcode `[alg_wc_left_to_free_shipping]`.
+* Updates live when the cart changes, also with page cache.
 
-In a nutshell, this is what the plugin can do:
+= Honest messages =
 
-1. Show messages on different locations telling customers how much is remaining to get Free Shipping.
+* Shoppers in a zone without free shipping never see "free shipping". Hide the bar there or show your own text.
+* Free shipping coupons, taxes, discounts and shipping costs are counted the way you choose.
+* Separate texts for an empty cart, "almost there", and free shipping reached.
 
-2. Customize options on when the messages appear (below specific threshold) or if specific shipping methods are disabled.
+= Your own amounts =
 
-3. Show amount left for free shipping messages using widgets & shortcode, meaning you can -literally- show it in any location on your store.
+* Set amounts by customer role, currency and shipping zone, for example a higher amount for wholesale customers.
+* Hide the bar for some categories, products or roles, or below a cart total.
 
-4. Manually select the minimum amount to be eligible for free shipping, overwriting the amount set by WooCommerce standard free shipping (or any other non-standard method you use for free shipping)
+= Design =
 
-Let's get into more details and see what features the plugin offers.
+* Ready looks (Line, Pill, Minimal, Text only) that use your theme's font, with colours checked for easy reading.
+* Live preview while you choose.
 
+= AI, optional =
 
-## 🤝 Recommended By##
-* [WP Glob: Top List of WooCommerce Shipping Plugins](https://wpglob.com/2022s-top-list-of-woocommerce-shipping-plugins/ "WP Globe: 2022's Top List of WooCommerce Shipping Plugins")
-* [Avada: How to Add Free Shipping for Orders Over an Amount in WooCommerce](https://avada.io/woocommerce/docs/add-free-shipping-on-orders.html "Avada: How to Add Free Shipping for Orders Over an Amount in WooCommerce")
-* [LearnWoo: WooCommerce Free Shipping - A Detailed Guide](https://learnwoo.com/woocommerce-free-shipping-a-detailed-guide/ "LearnWoo: WooCommerce Free Shipping - A Detailed Guide")
-* [AYS Pro: Best WordPress Shipping plugins 2023](https://ays-pro.com/blog/wordpress-shipping-plugins "AYS Pro: Best WordPress Shipping plugins 2023")
+* "Suggest an amount with AI" looks at your own order totals per zone and suggests a free shipping amount, with the reason. The numbers it uses (order counts and totals, no customer data) are shown for free even without AI.
+* "Write with AI" writes the bar's texts in your tone, in every language of your site.
+* AI uses WPFactory AI credits, with free monthly credits. Nothing is sent until you connect.
 
-## 🚀 Main Features: FREE Version ##
+= Pro =
 
-### 🚀 Amount left for Free shipping Messages ###
+[Free Shipping Bar Pro](https://wpfactory.com/item/amount-left-free-shipping-woocommerce/) adds:
 
-Show your customers the amount left they need to add to cart in order to get  free shipping, control text using variables like amount spent, amount remaining, total amount to get free shipping.
+* Goals after free shipping: a free gift or a discount at higher cart totals, applied for the shopper.
+* Products that close the gap: "Add one of these to get free shipping", picked from your best sellers.
+* Reports: carts that saw the bar, crossed the goal, and order value before and after.
+* Amounts by shipping method and shipping class, WOOCS currency conversion, and PW WooCommerce Exclude Free Shipping support.
 
-For example, if you set the free shipping at $100, and customer has $70 in cart, you can show the 3 values for them (or any part of it):
-You have $70 in your cart, spend $30 more to get free shipping at $100 
+== External services ==
 
-### 🚀 Show messages anywhere on your store ###
-
-You can show messages anywhere on your store, the plugin allows (by default) showing the "Amount Left for Free shipping" messages on cart, but also you can show it anywhere using our shortcode, or from widgets available in your theme.
-
-Tailor this to your store and show it in products pages, categories, homepage, or anywhere you think it might makes your customers encouraged to spend more to get your offer.
-
-### 🚀 Manual and Automatic Minimum Order Amount Setting ###
-Keep your systems consistent and well synchronized by setting the minimum order amount automatically from the free shipping method or set it manually by yourself for further control and flexibility.
-
-### 🚀 Localized Pricing Based in Shipping Zone and Currency ###
-The flexibility our plugin provides will allow you to implement localized pricing and policies, and targeted marketing. Impowering you to appeal to wider audiences by providing full flexibility for your campaigns.
-
-### 🚀 Full Customization for the Free Shipping Message ###
-You don't have to show the same message as every other store using this plugin, you can write your own customized message if the user reaches the free shipping threshold.
-
-
-> “Good plugin: I recommend this plugin. Been using it for a year and has been working with no problems.” - ⭐⭐⭐⭐⭐ [kirsimaria](https://wordpress.org/support/topic/good-plugin-5620/)
-
-> “A great plugin with a great support team !: Amazing plugin with a great support team that really take the time to understand your issue in order to help you ! I can’t believe that this plugin is free !” - ⭐⭐⭐⭐⭐ [Thé du Vietnam](https://wordpress.org/support/topic/a-great-plugin-with-a-great-support-team/)
-
-## 🏆 Pro Version ##
-
-Our Pro features further expands the Capabilities of our plugin so you can have full control on when and where to show the progress bar, here are the features:
-
-### 🏆Greater Flexibility for Showing the Amount Left Message through the Website ###
-You'll be able to display the amount left text in: site-wide store notice, "add to cart" notice, Mini cart, Checkout Page. That would encourage more users to add more products into their carts to get their products shipped for free.
-
-### 🏆 Real-time User Update for Free Shipping ###
-Your users will be notified in real-time on the amount left for free shipping using the latest technology of AJAX.
-
-### 🏆 Full Control Of Free Shipping By Category or User Role ###
-If for a specific user role or category you want to hide the amount left text our pro plugin allow for that providing full flexibility on which categories or user roles to show the amount left text.
-
-### 🏆 Full Compatibility with AJAX and Other WooCommerce Plugins ###
-Allowing for more functionality for your WooCommerce store by being compatible with the WooCommerce Currency Switcher plugin.
-
-## 💯 Why WPFactory? ##
-
-* **Experience You Can Trust:** Over a decade in the business
-* **Wide Plugin Selection:** Offering 65+ unique and powerful plugins
-* **Highly-Rated Support:** Backed by hundreds of 5-star reviews
-* **Expert Team:** Dedicated developers and technical support at your service
-
-___
-
-## What's Next? Discover More Plugins by WPFactory ##
-
-WPFactory has a diverse range of plugins tailored to enhance your experience, some of our top-selling plugins are:
-
-* [**Min Max Step Quantity**](https://wpfactory.com/item/product-quantity-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "**Min Max Step Quantity**"): Set minimum, maximum, step, and default product quantities, including dropdowns and decimal options on WooCommerce (**[Free version](https://wordpress.org/plugins/product-quantity-for-woocommerce/ "Free version")**)
-
-* [**Cost of Goods for WooCommerce**](https://wpfactory.com/item/cost-of-goods-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "**Cost of Goods WooCommerce**"): Enhance profit maximization and financial management by accurately calculating your WooCommerce store's COGS (**[Free version](https://wordpress.org/plugins/cost-of-goods-for-woocommerce/ "Free version")**)
-
-* [**Maximum Products per User**](https://wpfactory.com/item/maximum-products-per-user-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "**Maximum Products per User**"): Impose personalized purchase limits based on user roles and date ranges to manage customer buying behavior (**[Free version](https://wordpress.org/plugins/maximum-products-per-user-for-woocommerce/ "Free version")**)
-
-* [**Order Minimum/Maximum Amount**](https://wpfactory.com/item/order-minimum-maximum-amount-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "**Order Minimum/Maximum Amount**"): Customize order limits by amount, quantity, weight, or volume, including user role, category, and more (**[Free version](https://wordpress.org/plugins/order-minimum-amount-for-woocommerce/ "Free version")**)
-
-* [**EU/UK VAT Manager for WooCommerce**](https://wpfactory.com/item/eu-vat-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "**EU/UK VAT Manager for WooCommerce**"): Automate VAT compliance for your WooCommerce store, including settings and VIES validation for a seamless experience (**[Free version](https://wordpress.org/plugins/eu-vat-for-woocommerce/ "Free version")**)
-
-* [**Email Verification for WooCommerce**](https://wpfactory.com/item/email-verification-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "**Email Verification for WooCommerce**"): Boost security and credibility by verifying customer emails, reducing spam, and improving email marketing (**[Free version](https://wordpress.org/plugins/maximum-products-per-user-for-woocommerce/ "Free version")**)
-
-* [**Free Shipping Over Amount for WooCommerce**](https://wpfactory.com/item/amount-left-free-shipping-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "**Free Shipping Over Amount for WooCommerce**"): Encourage higher spending by offering free shipping based on amount, with a progress bar for customers (**[Free version](https://wordpress.org/plugins/amount-left-free-shipping-woocommerce/ "Free version")**)
-
-* [**Dynamic Pricing & Bulk Quantity Discounts**](https://wpfactory.com/item/product-price-by-quantity-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "**Dynamic Pricing & Bulk Quantity Discounts**"): Advanced dynamic pricing and discount rules for WooCommerce, encouraging bulk purchases and driving more sales (**[Free version](https://wordpress.org/plugins/wholesale-pricing-woocommerce/ "Free version")**)
-
-
-### ❤️ USER TESTIMONIALS: SEE WHAT OTHERS ARE SAYING! ###
-
-> “Great support and perfectly working plugin. I highly recommend.” - ⭐⭐⭐⭐⭐ [Petia Koleva](https://wpfactory.com/item/amount-left-free-shipping-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme)
-
-> “Amazing Plugin! Tom even helped me to implement a second and third bar for free gifts. Never seen such an amazing support!” - ⭐⭐⭐⭐⭐ [Dominic](https://wpfactory.com/item/amount-left-free-shipping-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme)
-
-> “Very simple small plugin. Does exactly what's promised.” - ⭐⭐⭐⭐⭐ [Lucas](https://wpfactory.com/item/amount-left-free-shipping-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme)
-
-> “Great lightweight plugin and 5-star support: The developer added a new option into the plugin to solve my issue! It works perfectly and the support is simply the best.” - ⭐⭐⭐⭐⭐ [Nora C.](https://wordpress.org/support/topic/great-lightweight-plugin-and-5-star-support/)
+This plugin can use WPFactory AI (https://ai.wpfactory.com), a service by WPFactory, for its AI features, paid with WPFactory credits. Nothing is sent until a site administrator connects the site on the AI Credits screen with an email address and a 6-digit code sent to it. When connecting, the site address and that email address are sent. After that, the text of each AI request the plugin makes is sent when a user starts it; WPFactory AI passes it to Anthropic, its AI provider, to produce the answer. WPFactory AI keeps only numbers about each request (tokens, credits, time), never its content. Terms: https://wpfactory.com/terms-conditions/#wpfactory-ai Privacy: https://wpfactory.com/privacy-policy/#wpfactory-ai
 
 == Frequently Asked Questions ==
 
-= Why the amount left message doesn't seem to get displayed in the proper position? =
-Some positions are located inside tables, so it's necessary to wrap the content in HTML table row tags.
-Most probably, these positions will have `(in table)` appended.
-In such cases, the best solution to wrap the content is by using the **Wrapper options** section.
-When it happens, please try to set the **Wrap method** option as **Smart**.
-Besides that, most likely the **Wrap template** option should be set as:
-`
-<tr><th></th><td>{content}</td></tr>
-`
-You can optionally add a column title for the message if you wish like this:
-`
-<tr><th>Free shipping</th><td>{content}</td></tr>
+= Does it work with the Cart and Checkout blocks? =
 
+Yes. The message shows inside the Cart, Checkout and Mini-Cart blocks and updates with every cart change. The classic cart and checkout pages work too.
+
+= Where does the free shipping amount come from? =
+
+From the Free shipping method of the shopper's shipping zone. You can also set your own amounts by role, currency or zone. The Status screen shows which amount applies where.
+
+= What do shoppers see in a country without free shipping? =
+
+Nothing, unless you write a text for that case (for example "Free shipping within Germany only").
+
+= The bar does not show. What should I check? =
+
+Open Free Shipping Bar > Status. It lists the places where the bar is on, the amount per zone, and warnings such as a zone that only offers free shipping with a coupon.
+
+= Does it work with page cache and multi-currency? =
+
+Yes. The blocks read the live cart, and the classic parts refresh after cart changes. Amounts can be set per currency; Pro converts with WOOCS.
+
+= Can I translate the texts? =
+
+Yes. Every text is translatable, and with WPML or Polylang each language can have its own text.
 
 == Installation ==
 
-**Follow these simplified steps to get your plugin up and running:**
-
-**From the WordPress Admin Panel:**
-1. Navigate to “Plugins” > “Add New”.
-2. Use the search bar and find the plugin using the exact name.
-3. Click “Install Now” for the desired plugin.
-4. Once the installation is finished, and click “Activate”.
-
-**Manual Installation Using FTP:**
-1. Download the desired plugin from WordPress.org.
-2. Using your preferred FTP client, upload the entire plugin folder to the /wp-content/plugins/ directory of your WordPress installation.
-3. Go to “Plugins” > “Installed Plugins” in your dashboard and click “Activate”.
-
-**Manual download & upload from the WordPress Admin Panel:**
-1. Download the desired plugin in a ZIP format.
-2. On your site, navigate to “Plugins” > “Add New” and click the “Upload Plugin” button.
-3. Choose the downloaded plugin file and click “Install Now.”
-4. After the installation is complete, click “Activate”.
-
-**Post-Activation:**
-Once activated, access the plugin's settings by navigating to “WooCommerce > Settings” and look for the relevant tab.
+1. In WordPress go to Plugins > Add New, search for "Free Shipping Bar", install and activate it (WooCommerce must be active).
+2. Open WPFactory > Free Shipping Bar. The Status screen shows what shoppers see now.
+3. Change places, texts and design on the other screens. Every change saves at once.
 
 == Screenshots ==
 
-1. In order to see the plugin working on the frontend, enable the Cart section.
-2. It's possible to specify a custom message to the user on frontend when the free shipping is available.
-3. An example of the amount left text being displayed on frontend after the Cart section is enabled.
+1. Status: the amount per shipping zone, where the bar shows, and checks.
+2. Where to show: cart, mini cart, checkout, product pages and the sticky bar.
+3. Messages: texts for each case, with "Write with AI".
+4. Design: ready looks with a live preview.
+5. The bar in the Cart block.
 
 == Changelog ==
+
+= 3.0.0 - 29/11/2026 =
+* New - One "Free Shipping Bar" screen under WPFactory: Status, Where to show, Messages, Design, Amounts, Rules. Choices save at once.
+* New - Status screen: the free shipping amount per shipping zone, where the bar shows, and checks that explain why it would stay hidden.
+* New - The message shows inside the WooCommerce Cart, Checkout and Mini-Cart blocks and updates with every cart change.
+* New - Ready looks (Line, Pill, Minimal, Text only) with a progress bar that screen readers can read, and colours checked for contrast.
+* New - Where to show: a preview of your own cart and checkout marks every place the bar can go; click a mark to move the bar there. Places your theme leaves out are marked in the list.
+* New - Messages show amounts as tags ("amount left") instead of codes; the saved texts are unchanged.
+* New - Product page placement.
+* New - "Almost there" text and a text for shoppers in countries without free shipping.
+* New - AI (optional, WPFactory AI credits): suggest a free shipping amount per zone from your own orders, and write the bar texts in your languages.
+* New - Free version: mini cart, checkout, "Added to cart" message, shop notice, sticky bar, live refresh, hide by category and role (were Pro).
+* New - Pro: goals after free shipping (free gift or discount), products that close the gap (classic cart and Cart block), reports.
+* Improved - New installs show the bar right away in the cart and mini cart.
+* Improved - The sticky bar never covers the checkout button on phones and can be closed.
+* Fix - When the cart reaches the zone's free shipping amount, the cart and checkout now switch to free shipping (WooCommerce kept the paid method while the bar said "You have free delivery!"). Stores with their own amounts are not changed. Can be turned off in Rules.
+* Fix - Shoppers in a shipping zone without free shipping are no longer told "You have free delivery!".
+* Fix - Zones where free shipping needs a coupon and a minimum amount no longer say "You have free delivery!" before the coupon is applied.
+* Fix - PHP warnings with a shortcode that sets its own amount.
+* Dev - Declares compatibility with the Cart and Checkout blocks. New hooks for the admin screen and modules. Old settings addresses redirect to the new screen. Option keys unchanged.
+* Dev - WPFactory AI - Library updated (to 1.8.0).
+* Dev - WPFactory Cross-Selling - Library updated (to v1.2.3).
 
 = 2.5.8 - 25/11/2026 =
 * Fix - Security: the live refresh (Pro "AJAX" option) only shows the message the store printed; a changed request can no longer run shortcodes.

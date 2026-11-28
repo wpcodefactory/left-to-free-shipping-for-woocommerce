@@ -2,21 +2,21 @@
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Free Shipping Bar: Amount Left for Free Shipping for WooCommerce 2.5.8\n"
+"Project-Id-Version: Free Shipping Bar: Amount Left for Free Shipping for WooCommerce 3.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/amount-left-free-shipping-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-25T15:18:57+00:00\n"
+"POT-Creation-Date: 2026-11-28T21:13:04+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: amount-left-free-shipping-woocommerce\n"
 
 #. Plugin Name of the plugin
 #: left-to-free-shipping-for-woocommerce.php
-#: includes/class-alg-wc-alfs.php:114
+#: includes/class-alg-wc-alfs.php:132
 msgid "Free Shipping Bar: Amount Left for Free Shipping for WooCommerce"
 msgstr ""
 
@@ -40,48 +40,2491 @@ msgstr ""
 msgid "https://wpfactory.com"
 msgstr ""
 
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:234
+#: includes/admin/views/view-amounts.php:193
+msgid "Use the highest amount"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:235
+#: includes/admin/views/view-amounts.php:194
+msgid "Use the lowest amount"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:245
+#: includes/class-alg-wc-alfs-core.php:477
+msgid "Add your free shipping coupon to get free delivery."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:374
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:386
+msgid "This setting cannot be changed here."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:378
+msgid "This amount cannot be saved."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:406
+msgid "Pick one of the listed choices."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:427
+msgid "Use a colour like #1F7A43."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:455
+msgid "Enter a number."
+msgstr ""
+
+#. translators: %s: Lowest allowed number.
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:459
+#, php-format
+msgid "Enter %s or more."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:142
+#: includes/admin/class-alg-wc-alfs-admin.php:143
+#: includes/admin/class-alg-wc-alfs-admin.php:507
+#: includes/admin/class-alg-wc-alfs-admin.php:512
+#: includes/admin/views/view-status.php:19
+#: includes/admin/views/view-status.php:30
+#: includes/ai/class-alg-wc-alfs-ai.php:99
+msgid "Free Shipping Bar"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:263
+#: includes/class-alg-wc-alfs.php:251
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:306
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:307
+#: includes/admin/views/view-places.php:18
+msgid "Where to show"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:308
+#: includes/admin/views/view-messages.php:18
+msgid "Messages"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:309
+#: includes/admin/views/view-design.php:21
+msgid "Design"
+msgstr ""
+
+#. translators: %s: Section name.
+#: includes/admin/class-alg-wc-alfs-admin.php:310
+#: includes/admin/views/view-amounts.php:21
+#: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:158
+#: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:287
+msgid "Amounts"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:311
+#: includes/admin/views/view-rules.php:21
+msgid "Rules"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:337
+#: includes/admin/views/view-pro.php:20
+msgid "What Pro adds"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:416
+#: includes/class-alg-wc-alfs-design.php:758
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:443
+msgid "Saved"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:417
+msgid "Saving"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:418
+msgid "Not saved"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:419
+msgid "Nothing to save"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:420
+#: includes/admin/class-alg-wc-alfs-admin.php:993
+#: includes/admin/views/view-status.php:217
+#: includes/class-alg-wc-alfs-design.php:760
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:933
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:445
+msgid "On"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:421
+#: includes/admin/class-alg-wc-alfs-admin.php:993
+#: includes/admin/views/view-status.php:217
+#: includes/class-alg-wc-alfs-design.php:761
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:933
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:446
+msgid "Off"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:422
+#: includes/ai/class-alg-wc-alfs-ai.php:646
+msgid "Copied"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:423
+msgid "Select the text and copy it"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:424
+msgid "Every setting is back to its default"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:425
+msgid "Something went wrong. Reload the page and try again."
+msgstr ""
+
+#. translators: %s: Contrast ratio, for example 4.5.
+#: includes/admin/class-alg-wc-alfs-admin.php:427
+#, php-format
+msgid "Text on background %s to 1: easy to read"
+msgstr ""
+
+#. translators: %s: Contrast ratio, for example 3.1.
+#: includes/admin/class-alg-wc-alfs-admin.php:429
+#, php-format
+msgid "Text on background %s to 1: hard to read, aim for 4.5 or more"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:430
+#: includes/admin/views/view-amounts.php:151
+msgid "Use the amount above"
+msgstr ""
+
+#. translators: %s: Customer group, for example "Customer, Euro (EUR)".
+#: includes/admin/class-alg-wc-alfs-admin.php:432
+#: includes/admin/views/view-amounts.php:153
+#, php-format
+msgid "Amount for %s"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:433
+#: includes/admin/views/view-amounts.php:148
+msgid "Not used now: one of its groups is not picked below"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:434
+#: includes/admin/views/view-amounts.php:161
+msgid "Remove"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:435
+#: includes/admin/views/view-amounts.php:132
+msgid "Everyone"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:437
+#: includes/admin/views/view-places.php:177
+msgid "Loading your cart page"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:438
+msgid "Loading your checkout page"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:439
+msgid "The page did not load here. Use \"Open full size\" below to see it."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:440
+msgid "Blue tags mark every place the bar can go. Click a tag to move the bar there."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:441
+msgid "Blue tags mark every place the bar can go. Click a tag to move the bar there. Places your theme leaves out are marked in the list."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:442
+msgid "No places found on this page: your theme or page builder builds its own page. Add the bar with the shortcode instead."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:443
+#: includes/admin/views/view-places.php:79
+msgid "Your cart page uses the Cart block: the bar shows in its order summary."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:444
+#: includes/admin/views/view-places.php:88
+msgid "Your checkout page uses the Checkout block: the bar shows in its order summary."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:445
+msgid "Your shop has no product the preview can use. Add a product to your cart, then open this page again."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:446
+msgid "(not on your cart page)"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:447
+msgid "(not on your checkout page)"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:448
+msgid "Shoppers do not see the bar now: this place is not on your cart page. Pick one of the blue tags."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:449
+msgid "Shoppers do not see the bar now: this place is not on your checkout page. Pick one of the blue tags."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:468
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:509
+#: includes/admin/class-alg-wc-alfs-admin.php:517
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:982
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:488
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:865
+msgid "PRO"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:539
+msgid "Saved."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:540
+msgid "Some values were not saved. Check the fields and try again."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:541
+msgid "Every setting is back to its default."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:572
+msgid "Save changes"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:586
+#: includes/admin/class-alg-wc-alfs-admin.php:626
+#: includes/class-alg-wc-alfs-design.php:988
+msgid "Sorry, you are not allowed to change these settings."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:952
+msgid "Custom place (kept from your old settings)"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1036
+msgid "Nothing to pick yet."
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1058
+#: includes/class-alg-wc-alfs-design.php:888
+msgid "Pick a colour"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1169
+msgid "amount left"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1170
+msgid "free shipping from"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1171
+msgid "cart total"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1172
+msgid "progress bar"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1175
+msgid "amount left, number only"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1176
+msgid "free shipping from, number only"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1177
+msgid "cart total, number only"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1194
+msgid "Add to the text"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1222
+msgid "Below the totals"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1223
+msgid "Above the totals"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1224
+msgid "Next to the checkout button"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1225
+msgid "In the totals, above shipping"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1226
+msgid "In the totals, below shipping"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1227
+msgid "In the totals, above the order total"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1228
+msgid "In the totals, below the order total"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1229
+msgid "Top of the cart page"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1230
+msgid "Above the cart items"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1231
+msgid "In the item list, at the top"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1232
+msgid "In the item list, after the items"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1233
+msgid "In the item list, at the end"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1234
+msgid "Next to the coupon field"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1235
+msgid "Next to the \"Update cart\" button"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1236
+msgid "Below the cart items"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1237
+msgid "Next to the totals box"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1238
+msgid "Bottom of the cart page"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1239
+msgid "Above the shipping calculator"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1240
+msgid "Below the shipping calculator"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1241
+msgid "Only when the cart is empty"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1245
+msgid "Bottom of the mini cart"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1246
+msgid "Above the buttons"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1247
+msgid "Next to the buttons"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1248
+msgid "Below the buttons"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1249
+msgid "Next to the subtotal"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1250
+msgid "Top of the mini cart"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1251
+msgid "Above the items"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1252
+msgid "Below the items"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1256
+msgid "Below the order summary"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1257
+msgid "Above the order summary"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1258
+msgid "In the order summary, above shipping"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1259
+msgid "In the order summary, below shipping"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1260
+msgid "Inside the order summary"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1261
+msgid "Above the \"Place order\" button"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1262
+msgid "Below the \"Place order\" button"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1263
+msgid "Top of the checkout page"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1264
+msgid "Above the address fields"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1265
+msgid "With the billing address"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1266
+msgid "With the shipping address"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1267
+msgid "Below the address fields"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1268
+msgid "Bottom of the checkout page"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1272
+msgid "After WooCommerce's message"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1273
+msgid "Before WooCommerce's message"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1277
+#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:159
+msgid "Top"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1278
+#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:158
+msgid "Bottom"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1314
+msgid "More places"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1357
+msgid "(Checkout block)"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1359
+msgid "(classic checkout)"
+msgstr ""
+
+#. translators: %s: Top or Bottom.
+#: includes/admin/class-alg-wc-alfs-admin.php:1394
+#, php-format
+msgid "%s of every page"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1397
+msgid "Custom place"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:22
+msgid "Where the free shipping amount comes from"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:23
+msgid "By default the bar uses the minimum of each zone's Free shipping method, the same rule checkout uses. Set your own amounts here when free shipping comes from another method, or to differ by customer group."
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:29
+msgid "Customer roles"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:30
+#: includes/class-alg-wc-alfs-core.php:489
+msgid "Currencies"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:31
+#: includes/class-alg-wc-alfs-core.php:490
+msgid "Shipping zones"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:32
+#: includes/class-alg-wc-alfs-core.php:491
+msgid "Shipping methods"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:33
+#: includes/class-alg-wc-alfs-core.php:492
+msgid "Shipping classes"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:56
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:404
+#: includes/class-alg-wc-alfs-status.php:57
+msgid "Everywhere else"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:114
+msgid "Your own amounts"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:116
+msgid "Add an amount"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:119
+msgid "Use your own amounts"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:120
+msgid "Off: the bar uses the minimum of each zone's Free shipping method only."
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:126
+msgid "For"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:127
+#: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:143
+msgid "Amount"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:128
+msgid "Actions"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:132
+msgid "Overrides the zones when set."
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:136
+msgid "Use zones"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:137
+msgid "Amount for everyone"
+msgstr ""
+
+#. translators: %s: Customer group.
+#: includes/admin/views/view-amounts.php:167
+#, php-format
+msgid "Remove the amount for %s"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:177
+msgid "A shopper gets the row that matches every group they are in. Empty: the amount for everyone, or the zone's free shipping. Type -1 to show no bar for a group."
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:179
+msgid "Amounts by group"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:180
+msgid "Pick the groups that need their own amount. Each combination gets a line in the table above."
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:185
+#: includes/admin/views/view-status.php:60
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:241
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:273
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:328
+msgid "None"
+msgstr ""
+
+#: includes/admin/views/view-amounts.php:191
+msgid "Cart with several shipping classes"
+msgstr ""
+
+#: includes/admin/views/view-design.php:22
+msgid "How the bar looks"
+msgstr ""
+
+#: includes/admin/views/view-design.php:23
+msgid "Pick a look; it takes your theme's font. Colours are checked for easy reading."
+msgstr ""
+
+#: includes/admin/views/view-design.php:54
+msgid "Progress bar"
+msgstr ""
+
+#: includes/admin/views/view-design.php:59
+msgid "For the Plain look: the bar shows where a message has the \"progress bar\" tag."
+msgstr ""
+
+#: includes/admin/views/view-design.php:60
+msgid "Show the progress bar"
+msgstr ""
+
+#: includes/admin/views/view-design.php:61
+#: includes/class-alg-wc-alfs-design.php:941
+#: includes/class-alg-wc-alfs-design.php:943
+msgid "Bar colour"
+msgstr ""
+
+#: includes/admin/views/view-design.php:62
+msgid "Track colour"
+msgstr ""
+
+#: includes/admin/views/view-design.php:64
+msgid "Height in pixels"
+msgstr ""
+
+#: includes/admin/views/view-design.php:69
+msgid "Animate the bar"
+msgstr ""
+
+#: includes/admin/views/view-design.php:72
+#: includes/admin/views/view-design.php:161
+#: includes/admin/views/view-design.php:179
+#: includes/admin/views/view-messages.php:41
+#: includes/admin/views/view-places.php:99
+#: includes/class-alg-wc-alfs-status.php:135
+msgid "Sticky bar"
+msgstr ""
+
+#: includes/admin/views/view-design.php:73
+msgid "For the Plain look of the sticky bar."
+msgstr ""
+
+#: includes/admin/views/view-design.php:74
+msgid "The look above sets the colours of the sticky bar. These settings apply to every look."
+msgstr ""
+
+#: includes/admin/views/view-design.php:75
+#: includes/class-alg-wc-alfs-design.php:946
+#: includes/class-alg-wc-alfs-design.php:947
+msgid "Background"
+msgstr ""
+
+#: includes/admin/views/view-design.php:76
+#: includes/class-alg-wc-alfs-design.php:950
+#: includes/class-alg-wc-alfs-design.php:952
+msgid "Text colour"
+msgstr ""
+
+#: includes/admin/views/view-design.php:78
+msgid "Text size in pixels"
+msgstr ""
+
+#: includes/admin/views/view-design.php:84
+msgid "Text weight"
+msgstr ""
+
+#: includes/admin/views/view-design.php:87
+msgid "Light"
+msgstr ""
+
+#: includes/admin/views/view-design.php:88
+msgid "Normal"
+msgstr ""
+
+#: includes/admin/views/view-design.php:89
+msgid "Medium"
+msgstr ""
+
+#: includes/admin/views/view-design.php:90
+msgid "Semi bold"
+msgstr ""
+
+#: includes/admin/views/view-design.php:91
+msgid "Bold"
+msgstr ""
+
+#: includes/admin/views/view-design.php:93
+msgid "Your own weight"
+msgstr ""
+
+#: includes/admin/views/view-design.php:96
+#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:193
+msgid "Text alignment"
+msgstr ""
+
+#: includes/admin/views/view-design.php:98
+#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:200
+msgid "Left"
+msgstr ""
+
+#: includes/admin/views/view-design.php:99
+msgid "Centre"
+msgstr ""
+
+#: includes/admin/views/view-design.php:100
+#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:201
+msgid "Right"
+msgstr ""
+
+#: includes/admin/views/view-design.php:101
+msgid "Full width"
+msgstr ""
+
+#: includes/admin/views/view-design.php:105
+msgid "Space around the text"
+msgstr ""
+
+#: includes/admin/views/view-design.php:106
+msgid "Top and bottom, then left and right, for example 16px 23px."
+msgstr ""
+
+#: includes/admin/views/view-design.php:109
+msgid "Slide in when the page opens"
+msgstr ""
+
+#: includes/admin/views/view-design.php:111
+msgid "Hide after (milliseconds)"
+msgstr ""
+
+#: includes/admin/views/view-design.php:112
+msgid "0 keeps the sticky bar on screen. 5000 is five seconds."
+msgstr ""
+
+#: includes/admin/views/view-design.php:119
+msgid "Text in the cart and at checkout"
+msgstr ""
+
+#: includes/admin/views/view-design.php:120
+msgid "Your own colour and size for the text in the classic cart and checkout."
+msgstr ""
+
+#: includes/admin/views/view-design.php:121
+msgid "Your own text size in the classic cart and checkout. The look above sets the colours."
+msgstr ""
+
+#: includes/admin/views/view-design.php:122
+msgid "Own style in the cart"
+msgstr ""
+
+#: includes/admin/views/view-design.php:123
+msgid "Cart text colour"
+msgstr ""
+
+#: includes/admin/views/view-design.php:125
+msgid "Cart text size in pixels"
+msgstr ""
+
+#: includes/admin/views/view-design.php:130
+msgid "Own style at checkout"
+msgstr ""
+
+#: includes/admin/views/view-design.php:131
+msgid "Checkout text colour"
+msgstr ""
+
+#: includes/admin/views/view-design.php:133
+msgid "Checkout text size in pixels"
+msgstr ""
+
+#: includes/admin/views/view-design.php:146
+#: includes/admin/views/view-messages.php:124
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:891
+msgid "Preview"
+msgstr ""
+
+#: includes/admin/views/view-design.php:154
+#: includes/admin/views/view-design.php:173
+msgid "Sample product"
+msgstr ""
+
+#: includes/admin/views/view-design.php:155
+#: includes/admin/views/view-design.php:174
+msgid "Subtotal"
+msgstr ""
+
+#: includes/admin/views/view-design.php:168
+msgid "Your cart text and sticky bar text with a sample cart, in the colours of the Colours card."
+msgstr ""
+
+#: includes/admin/views/view-design.php:178
+msgid "The progress bar is off, so shoppers see the text only."
+msgstr ""
+
+#: includes/admin/views/view-messages.php:19
+msgid "What the bar says"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:20
+msgid "Click a tag to add an amount. Texts save when you leave the field. Leave a text empty to show nothing in that case."
+msgstr ""
+
+#: includes/admin/views/view-messages.php:36
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:89
+msgid "Below the goal"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:37
+msgid "The text in each place while the cart is under the free shipping amount."
+msgstr ""
+
+#: includes/admin/views/view-messages.php:38
+#: includes/admin/views/view-places.php:62
+#: includes/admin/views/view-places.php:78
+#: includes/admin/views/view-places.php:119
+#: includes/class-alg-wc-alfs-status.php:131
+#: includes/settings/class-alg-wc-alfs-settings-cart.php:24
+msgid "Cart"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:39
+#: includes/admin/views/view-places.php:83
+#: includes/class-alg-wc-alfs-status.php:132
+msgid "Mini cart"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:40
+#: includes/admin/views/view-places.php:63
+#: includes/admin/views/view-places.php:87
+#: includes/admin/views/view-places.php:120
+#: includes/class-alg-wc-alfs-status.php:133
+#: includes/settings/class-alg-wc-alfs-settings-checkout.php:24
+msgid "Checkout"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:42
+#: includes/admin/views/view-places.php:95
+#: includes/class-alg-wc-alfs-status.php:134
+msgid "After \"Added to cart\""
+msgstr ""
+
+#: includes/admin/views/view-messages.php:43
+#: includes/admin/views/view-places.php:100
+#: includes/class-alg-wc-alfs-status.php:136
+msgid "Shop notice"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:46
+msgid "Other moments"
+msgstr ""
+
+#. translators: %s: Percent.
+#: includes/admin/views/view-messages.php:51
+#, php-format
+msgid "Almost there (within %s%% of the goal)"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:52
+msgid "Empty: the text of the place is used."
+msgstr ""
+
+#. translators: %s: Placeholder tag for the amount left.
+#: includes/admin/views/view-messages.php:54
+#, php-format
+msgid "For example: Only %s to go for free shipping!"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:57
+msgid "Almost there starts within"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:58
+msgid "Percent of the free shipping amount."
+msgstr ""
+
+#: includes/admin/views/view-messages.php:65
+#: includes/admin/views/view-messages.php:130
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:103
+#: includes/settings/class-alg-wc-alfs-settings-general.php:87
+msgid "Free shipping reached"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:69
+msgid "Own text when the cart is empty"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:70
+msgid "Off: the text of the place is used."
+msgstr ""
+
+#: includes/admin/views/view-messages.php:73
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:110
+#: includes/settings/class-alg-wc-alfs-settings-general.php:99
+msgid "Empty cart"
+msgstr ""
+
+#. translators: %s: Placeholder tag for the free shipping amount.
+#: includes/admin/views/view-messages.php:75
+#, php-format
+msgid "For example: Free shipping on orders over %s"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:80
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:117
+msgid "No free shipping to the shopper's country"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:81
+msgid "For shoppers whose shipping zone has nothing free."
+msgstr ""
+
+#: includes/admin/views/view-messages.php:82
+#: includes/admin/views/view-messages.php:104
+msgid "Leave empty to hide the bar"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:102
+msgid "Free shipping needs a coupon too"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:103
+msgid "For shoppers who reached the amount but have not applied a free shipping coupon yet."
+msgstr ""
+
+#: includes/admin/views/view-messages.php:109
+msgid "Texts may use HTML and shortcodes. With WPML or Polylang, translate them there."
+msgstr ""
+
+#: includes/admin/views/view-messages.php:110
+msgid "Save messages"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:128
+msgid "Cart below the goal"
+msgstr ""
+
+#: includes/admin/views/view-messages.php:129
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:96
+#: includes/ai/class-alg-wc-alfs-ai.php:802
+msgid "Almost there"
+msgstr ""
+
+#. translators: %s: Free shipping amount.
+#: includes/admin/views/view-messages.php:150
+#, php-format
+msgid "Sample cart with free shipping from %s."
+msgstr ""
+
+#: includes/admin/views/view-places.php:19
+msgid "Pick the places shoppers see the bar"
+msgstr ""
+
+#: includes/admin/views/view-places.php:20
+msgid "Each change saves right away. The preview shows your own cart and checkout with a tag on every place the bar can go."
+msgstr ""
+
+#. translators: %s: Place name, for example "Cart".
+#: includes/admin/views/view-places.php:48
+#, php-format
+msgid "Where in: %s"
+msgstr ""
+
+#: includes/admin/views/view-places.php:77
+msgid "In the cart and at checkout"
+msgstr ""
+
+#: includes/admin/views/view-places.php:79
+#: includes/admin/views/view-places.php:88
+msgid "Pick a place here, or click a tag in the preview."
+msgstr ""
+
+#: includes/admin/views/view-places.php:81
+msgid "Cart block"
+msgstr ""
+
+#: includes/admin/views/view-places.php:84
+msgid "Your theme uses the Mini-Cart block: the bar shows at the bottom of the drawer, above the buttons."
+msgstr ""
+
+#: includes/admin/views/view-places.php:84
+msgid "The cart that opens from the header."
+msgstr ""
+
+#: includes/admin/views/view-places.php:86
+msgid "Mini-Cart block"
+msgstr ""
+
+#: includes/admin/views/view-places.php:90
+msgid "Checkout block"
+msgstr ""
+
+#: includes/admin/views/view-places.php:93
+#: includes/admin/views/view-places.php:118
+#: includes/class-alg-wc-alfs-design.php:222
+msgid "Product pages"
+msgstr ""
+
+#: includes/admin/views/view-places.php:93
+msgid "Next to the Add to cart button."
+msgstr ""
+
+#: includes/admin/views/view-places.php:95
+msgid "Adds one line to WooCommerce's \"added to your cart\" message."
+msgstr ""
+
+#: includes/admin/views/view-places.php:98
+msgid "On every page"
+msgstr ""
+
+#: includes/admin/views/view-places.php:99
+msgid "A bar fixed to the top or bottom of every page."
+msgstr ""
+
+#: includes/admin/views/view-places.php:100
+msgid "A WooCommerce notice at the top of shop pages."
+msgstr ""
+
+#: includes/admin/views/view-places.php:102
+msgid "Shop notice style"
+msgstr ""
+
+#: includes/admin/views/view-places.php:103
+msgid "Uses your theme's look for WooCommerce messages."
+msgstr ""
+
+#: includes/admin/views/view-places.php:105
+msgid "Information"
+msgstr ""
+
+#: includes/admin/views/view-places.php:106
+#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:71
+msgid "Success"
+msgstr ""
+
+#: includes/admin/views/view-places.php:107
+#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:70
+msgid "Error"
+msgstr ""
+
+#: includes/admin/views/view-places.php:111
+msgid "Show the shop notice on"
+msgstr ""
+
+#: includes/admin/views/view-places.php:112
+msgid "Nothing ticked: every page."
+msgstr ""
+
+#: includes/admin/views/view-places.php:115
+msgid "Shop page"
+msgstr ""
+
+#: includes/admin/views/view-places.php:116
+msgid "Category pages"
+msgstr ""
+
+#: includes/admin/views/view-places.php:117
+msgid "Tag pages"
+msgstr ""
+
+#: includes/admin/views/view-places.php:121
+msgid "My account"
+msgstr ""
+
+#: includes/admin/views/view-places.php:122
+msgid "Order and account sub-pages"
+msgstr ""
+
+#: includes/admin/views/view-places.php:127
+msgid "Anywhere else"
+msgstr ""
+
+#: includes/admin/views/view-places.php:130
+#: includes/settings/class-alg-wc-alfs-settings-general.php:304
+msgid "Shortcode"
+msgstr ""
+
+#: includes/admin/views/view-places.php:131
+msgid "Paste it into a page, a Shortcode block or a page builder. It shows your cart text."
+msgstr ""
+
+#: includes/admin/views/view-places.php:133
+#: includes/ai/class-alg-wc-alfs-ai.php:645
+msgid "Copy"
+msgstr ""
+
+#: includes/admin/views/view-places.php:137
+msgid "Copy the shortcode"
+msgstr ""
+
+#: includes/admin/views/view-places.php:142
+#: includes/class-alg-wc-alfs-status.php:137
+#: includes/settings/class-alg-wc-alfs-settings-general.php:300
+msgid "Widget"
+msgstr ""
+
+#: includes/admin/views/view-places.php:143
+msgid "In Appearance, Widgets, add \"Amount Left for Free Shipping\" to a sidebar or footer."
+msgstr ""
+
+#: includes/admin/views/view-places.php:144
+msgid "Open widgets"
+msgstr ""
+
+#: includes/admin/views/view-places.php:161
+msgid "On your store"
+msgstr ""
+
+#: includes/admin/views/view-places.php:168
+msgid "Page to show"
+msgstr ""
+
+#: includes/admin/views/view-places.php:176
+msgid "Your store page with a tag on every place the bar can go"
+msgstr ""
+
+#: includes/admin/views/view-places.php:182
+msgid "Only you see the tags. With an empty cart, the preview puts one product from your shop in it and takes it out again."
+msgstr ""
+
+#: includes/admin/views/view-places.php:183
+msgid "Open full size"
+msgstr ""
+
+#: includes/admin/views/view-pro.php:21
+msgid "Everything in free stays free"
+msgstr ""
+
+#: includes/admin/views/view-pro.php:22
+msgid "Pro adds goals, product picks and reports for stores that want more from the bar."
+msgstr ""
+
+#: includes/admin/views/view-pro.php:24
+msgid "See Pro"
+msgstr ""
+
+#: includes/admin/views/view-pro.php:35
+msgid "Goals after free shipping"
+msgstr ""
+
+#: includes/admin/views/view-pro.php:35
+msgid "A free gift or a discount at higher totals, on the same bar."
+msgstr ""
+
+#: includes/admin/views/view-pro.php:36
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:866
+msgid "Products that close the gap"
+msgstr ""
+
+#: includes/admin/views/view-pro.php:36
+msgid "\"Add this to get free shipping\", picked from your best sellers."
+msgstr ""
+
+#: includes/admin/views/view-pro.php:37
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:138
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:488
+msgid "Reports"
+msgstr ""
+
+#: includes/admin/views/view-pro.php:37
+msgid "Carts that saw the bar, carts that crossed the goal, and order value before and after."
+msgstr ""
+
+#: includes/admin/views/view-pro.php:38
+msgid "Amounts by shipping method and shipping class"
+msgstr ""
+
+#: includes/admin/views/view-pro.php:38
+msgid "For example a higher amount when the cart has bulky items."
+msgstr ""
+
+#: includes/admin/views/view-pro.php:39
+msgid "Currency switchers"
+msgstr ""
+
+#: includes/admin/views/view-pro.php:39
+msgid "Your own amounts converted by WooCommerce Currency Switcher (WOOCS)."
+msgstr ""
+
+#: includes/admin/views/view-pro.php:40
+#: includes/admin/views/view-rules.php:204
+#: includes/settings/class-alg-wc-alfs-settings-compatibility.php:38
+msgid "PW WooCommerce Exclude Free Shipping"
+msgstr ""
+
+#: includes/admin/views/view-pro.php:40
+msgid "The bar follows products that plugin excludes from free shipping."
+msgstr ""
+
+#: includes/admin/views/view-pro.php:43
+msgid "In Pro"
+msgstr ""
+
+#: includes/admin/views/view-pro.php:47
+msgid "Free keeps every place, message, look, amount and rule you see in this screen."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:22
+msgid "When to count and when to hide"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:38
+msgid "The bar"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:40
+msgid "Show the bar in your store"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:41
+msgid "Off: nothing from this plugin shows to shoppers, in any place."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:45
+msgid "What counts toward free shipping"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:47
+msgid "Cart total to count"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:49
+msgid "Subtotal as shoppers see it"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:50
+msgid "Products after discounts, without tax"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:51
+msgid "Order total, with shipping and fees"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:55
+msgid "Count the price after coupons"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:56
+msgid "Takes coupon discounts off the total. Match your Free shipping method's coupon setting."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:59
+msgid "Leave the shipping cost out"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:60
+msgid "Useful when counting the order total."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:62
+msgid "Also leave the shipping tax out"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:64
+msgid "Do not count virtual products"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:65
+msgid "Gift cards and downloads do not count, for the bar and for the Free shipping method."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:68
+msgid "Treat shipping that costs nothing as free shipping"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:69
+msgid "Shows the \"free shipping reached\" text when the cart's shipping total is 0."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:72
+msgid "Guess the country before an address is entered"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:73
+msgid "Uses your first shipping zone, so guests see an amount right away."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:77
+msgid "Hide the bar"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:79
+msgid "Until the cart total reaches"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:80
+msgid "Empty or 0: show from the first product."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:85
+msgid "When the cart has only virtual products"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:87
+msgid "When free shipping without a minimum already applies"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:88
+msgid "For example a second Free shipping method with no amount."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:91
+msgid "When the cart has products from"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:92
+msgid "Pick categories"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:95
+msgid "Include their sub-categories"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:97
+msgid "For these customer roles"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:98
+msgid "Pick roles"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:101
+msgid "When these shipping methods are switched off"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:102
+msgid "Nothing ticked: this rule is off."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:104
+#: includes/admin/views/view-rules.php:128
+msgid "Pick shipping methods"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:107
+msgid "Hide when"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:109
+msgid "At least one of them is off"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:110
+msgid "All of them are off"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:115
+msgid "Shipping methods when free shipping is reached"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:117
+msgid "Pick free shipping for the shopper"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:118
+msgid "When the cart reaches the free shipping amount of the zone, the cart and checkout switch to free shipping, as the bar says. Shoppers can still pick another method. Not used with your own amounts."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:121
+msgid "Hide the other shipping methods"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:122
+msgid "Once the cart has free shipping, checkout offers only the methods you keep below."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:125
+msgid "Keep these methods"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:126
+msgid "Keep Local pickup here so shoppers can still collect."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:156
+msgid "Order within a place"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:158
+msgid "Order in the cart place"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:158
+msgid "When other content uses the same place, lower numbers show first. Usually 10."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:159
+msgid "Order in the mini cart place"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:160
+msgid "Order in the checkout place"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:164
+msgid "Places inside tables"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:166
+msgid "Wrap the cart text in a table row"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:166
+msgid "Needed for the places \"In the totals\"."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:167
+msgid "Cart table row"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:167
+#: includes/admin/views/view-rules.php:169
+msgid "HTML around the text; {content} is the text."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:168
+msgid "Wrap the checkout text in a table row"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:168
+msgid "Needed for the places \"In the order summary\"."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:169
+msgid "Checkout table row"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:173
+msgid "Messages and the sticky bar"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:175
+msgid "Between WooCommerce's message and the bar text"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:175
+msgid "HTML, for example a line break."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:176
+msgid "Page part that prints the sticky bar"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:176
+msgid "Change only if your theme needs it. Usually wp_footer."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:177
+msgid "Clear other notices after \"Added to cart\""
+msgstr ""
+
+#: includes/admin/views/view-rules.php:177
+msgid "Turn on if shoppers see the same message twice."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:181
+msgid "Live refresh"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:183
+msgid "Refresh the bar without reloading the page"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:183
+msgid "Updates the text when shoppers change the cart on pages that do not reload."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:184
+msgid "Extra page events that refresh the bar"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:184
+msgid "For developers: event names separated by spaces. Leave empty if unsure."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:185
+msgid "Refresh after \"Added to cart\" on a full page load"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:185
+msgid "Turn on if the sticky bar stays hidden on product pages after adding to the cart."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:186
+msgid "Refresh the bar on every page load"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:186
+msgid "Turn on if a page cache shows old amounts."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:190
+msgid "Your own amounts: 0 and -1"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:192
+msgid "An amount of 0 or empty"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:193
+msgid "Use the zone's free shipping amount"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:194
+msgid "Free shipping: show the \"reached\" text"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:196
+msgid "An amount of -1"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:197
+msgid "Treat it like any other number"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:198
+msgid "Show no bar"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:200
+msgid "Convert your own amounts with WooCommerce Currency Switcher (WOOCS)"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:200
+msgid "Amounts by currency stay as you typed them."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:206
+msgid "Hide the bar when the cart has excluded products"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:207
+msgid "Show a note when the cart has excluded products"
+msgstr ""
+
+#. translators: %s: Placeholder tag.
+#: includes/admin/views/view-rules.php:209
+msgid "Note text"
+msgstr ""
+
+#. translators: %s: Placeholder tag.
+#: includes/admin/views/view-rules.php:209
+#, php-format
+msgid "%s lists the products."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:230
+msgid "Other"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:235
+msgid "More settings"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:239
+msgid "Fine tuning for special themes and plugins. Most stores never need these."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:259
+msgid "Only for places inside a table"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:260
+msgid "Never"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:261
+msgid "Always"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:278
+msgid "Start over"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:282
+msgid "Put every setting of the bar back to its default: places switch off, texts and colours go back to the first ones, your own amounts are removed. Your shipping zones and orders are not touched."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:283
+msgid "Yes, reset every setting"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:285
+#: includes/admin/views/view-rules.php:308
+msgid "Reset all settings"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:296
+msgid "Reset all settings?"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:298
+msgid "This cannot be undone. After the reset:"
+msgstr ""
+
+#: includes/admin/views/view-rules.php:300
+msgid "The bar shows in no place until you switch places on again."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:301
+msgid "Texts, colours and rules go back to their defaults."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:302
+msgid "Your own amounts are removed; the zones' Free shipping minimums apply."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:307
+msgid "Keep my settings"
+msgstr ""
+
+#: includes/admin/views/view-status.php:34
+msgid "Open the shop"
+msgstr ""
+
+#: includes/admin/views/view-status.php:35
+#: includes/admin/views/view-status.php:92
+msgid "Choose where it shows"
+msgstr ""
+
+#: includes/admin/views/view-status.php:41
+msgid "Free shipping per zone"
+msgstr ""
+
+#: includes/admin/views/view-status.php:43
+msgid "Edit zones in WooCommerce"
+msgstr ""
+
+#: includes/admin/views/view-status.php:47
+msgid "No shipping zones yet. Add one in WooCommerce with a Free shipping method and a minimum order amount."
+msgstr ""
+
+#: includes/admin/views/view-status.php:51
+msgid "Zone"
+msgstr ""
+
+#: includes/admin/views/view-status.php:52
+msgid "Free from"
+msgstr ""
+
+#: includes/admin/views/view-status.php:53
+msgid "Comes from"
+msgstr ""
+
+#: includes/admin/views/view-status.php:54
+msgid "Bar"
+msgstr ""
+
+#: includes/admin/views/view-status.php:64
+msgid "Shows"
+msgstr ""
+
+#: includes/admin/views/view-status.php:66
+msgid "Hidden"
+msgstr ""
+
+#: includes/admin/views/view-status.php:68
+msgid "or show a text"
+msgstr ""
+
+#. translators: %d: Number of checks that need attention.
+#: includes/admin/views/view-status.php:84
+#, php-format
+msgid "%d to look at"
+msgid_plural "%d to look at"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of checks that are fine.
+#: includes/admin/views/view-status.php:86
+#, php-format
+msgid "%d fine"
+msgid_plural "%d fine"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/views/view-status.php:87
+msgid "Checks"
+msgstr ""
+
+#: includes/admin/views/view-status.php:93
+msgid "Change the text"
+msgstr ""
+
+#: includes/admin/views/view-status.php:94
+msgid "Open Rules"
+msgstr ""
+
+#: includes/admin/views/view-status.php:95
+msgid "Open Amounts"
+msgstr ""
+
+#: includes/admin/views/view-status.php:96
+msgid "Open Design"
+msgstr ""
+
+#: includes/admin/views/view-status.php:97
+msgid "Open shipping zones"
+msgstr ""
+
+#: includes/admin/views/view-status.php:100
+msgid "Nothing to check."
+msgstr ""
+
+#: includes/admin/views/view-status.php:110
+msgid "Fine:"
+msgstr ""
+
+#: includes/admin/views/view-status.php:111
+msgid "Look at this:"
+msgstr ""
+
+#: includes/admin/views/view-status.php:112
+msgid "Good to know:"
+msgstr ""
+
+#: includes/admin/views/view-status.php:122
+msgid "Open"
+msgstr ""
+
+#: includes/admin/views/view-status.php:152
+msgid "Sample cart total"
+msgstr ""
+
+#: includes/admin/views/view-status.php:158
+msgid "Live preview"
+msgstr ""
+
+#: includes/admin/views/view-status.php:185
+msgid "Nothing shows for this cart: the text is empty."
+msgstr ""
+
+#. translators: %s: Look name.
+#: includes/admin/views/view-status.php:200
+#, php-format
+msgid "Your cart text in the look \"%s\"."
+msgstr ""
+
+#: includes/admin/views/view-status.php:201
+msgid "Your cart text, as shoppers read it."
+msgstr ""
+
+#: includes/admin/views/view-status.php:202
+msgid "Change design"
+msgstr ""
+
+#: includes/admin/views/view-status.php:205
+msgid "Where it shows"
+msgstr ""
+
+#: includes/admin/views/view-status.php:207
+msgid "Edit"
+msgstr ""
+
+#: includes/admin/views/view-status.php:207
+msgid "Edit where it shows"
+msgstr ""
+
+#: includes/admin/views/view-status.php:212
+msgid "WooCommerce notice on shop pages"
+msgstr ""
+
+#: includes/admin/views/view-status.php:214
+msgid "Added in Appearance, Widgets"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:173
+#: includes/class-alg-wc-alfs-core.php:889
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1071
+#: includes/settings/class-alg-wc-alfs-settings-general.php:93
+msgid "You have free delivery!"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:314
+msgid "Friendly"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:315
+msgid "Short"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:316
+msgid "Premium"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:317
+msgid "Playful"
+msgstr ""
+
+#. translators: %s: Name of a message, for example "Almost there".
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:403
+#, php-format
+msgid "The AI lost or changed an amount tag in \"%s\", so these texts were not used."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-messages.php:469
+msgid "The AI could not write the texts. Please try again."
+msgstr ""
+
+#. translators: 1: Number of orders, 2: Number of days, 3: Minimum number of orders.
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:256
+#, php-format
+msgid "Too little data: %1$s order in the last %2$s days. A suggestion needs at least %3$s, so keep your current amount for now."
+msgid_plural "Too little data: %1$s orders in the last %2$s days. A suggestion needs at least %3$s, so keep your current amount for now."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:264
+msgid "The AI gave no suggestion for this zone."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:268
+msgid "Low confidence"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:269
+msgid "Medium confidence"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:270
+msgid "High confidence"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:287
+msgid "Your own amount for everyone still decides what the bar shows. This changes only the WooCommerce Free shipping minimum of this zone."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:349
+msgid "This shipping zone no longer exists."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:354
+msgid "The Free shipping method of this zone does not use a minimum order amount. Set one in WooCommerce shipping zones first."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:359
+msgid "This zone has no Free shipping method. Add one in WooCommerce shipping zones to use an amount."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:396
+msgid "Please use an amount above zero."
+msgstr ""
+
+#. translators: 1: Shipping zone name, 2: Amount.
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:426
+#, php-format
+msgid "Saved. Free shipping in %1$s now starts at %2$s."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:449
+msgid "This change was already undone."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:453
+msgid "The Free shipping method of this zone was removed, so there is nothing to undo."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:456
+msgid "The amount was changed again after this, so Undo would overwrite that change. Change it in WooCommerce shipping zones instead."
+msgstr ""
+
+#. translators: %s: Shipping zone name.
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:467
+#, php-format
+msgid "Undone. %s has no minimum amount again."
+msgstr ""
+
+#. translators: 1: Shipping zone name, 2: Amount.
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:469
+#, php-format
+msgid "Undone. Free shipping in %1$s starts at %2$s again."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:472
+msgid "This change can no longer be undone."
+msgstr ""
+
+#. translators: 1: Date, 2: Shipping zone name, 3: Old amount, 4: New amount.
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:525
+#, php-format
+msgid "%1$s: %2$s from %3$s to %4$s"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai-threshold.php:528
+msgid "no minimum"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:177
+msgid "AI is not turned on yet. Connect this site to WPFactory AI first; nothing is sent before that."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:178
+msgid "AI is not turned on yet. Ask a site administrator to connect this site to WPFactory AI."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:182
+#: includes/ai/class-alg-wc-alfs-ai.php:863
+msgid "Turn on AI"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:262
+msgid "AI is not available in this copy of the plugin."
+msgstr ""
+
+#. translators: 1: Credits needed, 2: Credits left.
+#: includes/ai/class-alg-wc-alfs-ai.php:276
+#, php-format
+msgid "Not enough AI credits: this needs about %1$s and %2$s are left. Nothing was charged."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:282
+msgid "Buy credits"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:345
+msgid "The AI answer could not be used. Please try again."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:347
+msgid "Your credits were given back."
+msgstr ""
+
+#. translators: %s: Number of credits.
+#: includes/ai/class-alg-wc-alfs-ai.php:379
+#, php-format
+msgid "Used %s credit."
+msgid_plural "Used %s credits."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: Number of credits.
+#: includes/ai/class-alg-wc-alfs-ai.php:382
+#, php-format
+msgid "%s credit"
+msgid_plural "%s credits"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:627
+msgid "Asking the AI..."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:628
+#: includes/ai/class-alg-wc-alfs-ai.php:899
+msgid "Counting your orders..."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:629
+msgid "Writing drafts..."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:630
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:631
+msgid "Now"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:632
+msgid "Suggested"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:633
+msgid "Use this amount"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:634
+msgid "Keep mine"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:635
+msgid "Kept your amount."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:636
+msgid "Your current amount looks right."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:637
+#: includes/ai/class-alg-wc-alfs-ai.php:846
+msgid "Undo"
+msgstr ""
+
+#. translators: 1: Shipping zone name, 2: Current amount, 3: Suggested amount.
+#: includes/ai/class-alg-wc-alfs-ai.php:639
+#, php-format
+msgid "Change the free shipping amount in %1$s from %2$s to %3$s? Shoppers in this zone get free shipping from the new amount at once. You can undo this for 30 days."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:640
+msgid "Put the old amount back?"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:641
+msgid "No AI request was needed: no zone has enough orders yet, so nothing was charged."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:642
+msgid "AI draft. Check it, then save."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:643
+msgid "The drafts are in the fields marked in blue. Nothing is saved until you click Save messages."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:644
+msgid "The drafts are below. Copy the ones you like into your messages."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:647
+msgid "Pick at least one language."
+msgstr ""
+
+#. translators: %s: Percent number.
+#: includes/ai/class-alg-wc-alfs-ai.php:754
+#, php-format
+msgid "%s%%"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:789
+msgid "No free shipping amount"
+msgstr ""
+
+#. translators: %s: Amount.
+#: includes/ai/class-alg-wc-alfs-ai.php:791
+#, php-format
+msgid "Free from %s"
+msgstr ""
+
+#. translators: %s: Number of days.
+#: includes/ai/class-alg-wc-alfs-ai.php:794
+#, php-format
+msgid "No orders in the last %s days."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:798
+msgid "Orders"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:799
+msgid "Typical order"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:801
+msgid "Already free"
+msgstr ""
+
+#. translators: 1: Amount, 2: Free shipping amount.
+#: includes/ai/class-alg-wc-alfs-ai.php:804
+#, php-format
+msgid "within %1$s of %2$s"
+msgstr ""
+
+#. translators: 1: Amount, 2: Amount, 3: Amount, 4: Amount.
+#: includes/ai/class-alg-wc-alfs-ai.php:809
+#, php-format
+msgid "Half of the orders are between %1$s and %2$s; 1 in 10 is above %3$s. Average shipping charged: %4$s."
+msgstr ""
+
+#. translators: %s: Minimum number of orders.
+#: includes/ai/class-alg-wc-alfs-ai.php:814
+#, php-format
+msgid "A suggestion needs at least %s orders in this zone."
+msgstr ""
+
+#. translators: %s: Number of days.
+#: includes/ai/class-alg-wc-alfs-ai.php:820
+#, php-format
+msgid "No orders with shipping in the last %s days yet. The numbers show here once orders come in."
+msgstr ""
+
+#. translators: %s: Time, for example "5 mins".
+#: includes/ai/class-alg-wc-alfs-ai.php:824
+#, php-format
+msgid "Counted %s ago."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:828
+msgid "Only the newest orders were counted, to keep this page fast."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:830
+msgid "Count again"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:844
+msgid "Changed with AI suggestions"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:864
+msgid "Ask a site administrator to turn on AI."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:878
+msgid "Suggest an amount with AI"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:895
+msgid "Is your free shipping amount right?"
+msgstr ""
+
+#. translators: %s: Number of days.
+#: includes/ai/class-alg-wc-alfs-ai.php:897
+#, php-format
+msgid "Last %s days"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:905
+msgid "Get a suggested amount per zone with AI. Free monthly credits included."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:907
+msgid "Numbers come from your own orders and stay on your site."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:929
+msgid "Suggested amounts"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:949
+msgid "Write with AI"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:951
+msgid "Write the messages with AI"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:951
+msgid "Close"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:956
+msgid "Tone"
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:962
+msgid "Language"
+msgid_plural "Languages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:967
+msgid "Writes the texts for below the goal, almost there, reached, empty cart and no free shipping here. Your amount tags stay as they are. Each language is one AI request; drafts are saved only when you save."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:970
+msgid "Store name, country and your current texts are sent; no customer data."
+msgstr ""
+
+#: includes/ai/class-alg-wc-alfs-ai.php:971
+msgid "Write drafts"
+msgstr ""
+
 #. translators: %s: Example of how to pass the parameter to the function.
 #: includes/alg-wc-alfs-functions.php:35
 #, php-format
 msgid "Please pass it as a key of the first parameter like %s"
 msgstr ""
 
+#. translators: %s: Place name (cart, checkout or mini_cart).
+#: includes/class-alg-wc-alfs-blocks.php:133
+#, php-format
+msgid "Amount left for free shipping message for the %s block."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-blocks.php:197
+msgid "Free shipping progress"
+msgstr ""
+
 #. translators: %s: Placeholder for the amount left for free shipping.
-#: includes/class-alg-wc-alfs-core.php:386
+#. translators: %s: Amount left for free shipping.
+#. translators: %s: Amount left.
+#: includes/class-alg-wc-alfs-core.php:462
+#: includes/class-alg-wc-alfs-design.php:713
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1069
 #, php-format
 msgid "%s left for free shipping"
 msgstr ""
 
-#: includes/class-alg-wc-alfs-core.php:397
+#: includes/class-alg-wc-alfs-core.php:488
 msgid "User roles"
 msgstr ""
 
-#: includes/class-alg-wc-alfs-core.php:398
-msgid "Currencies"
+#: includes/class-alg-wc-alfs-design.php:122
+msgid "Line"
 msgstr ""
 
-#: includes/class-alg-wc-alfs-core.php:399
-msgid "Shipping zones"
+#: includes/class-alg-wc-alfs-design.php:123
+msgid "Pill"
 msgstr ""
 
-#: includes/class-alg-wc-alfs-core.php:400
-msgid "Shipping methods"
+#: includes/class-alg-wc-alfs-design.php:124
+msgid "Minimal"
 msgstr ""
 
-#: includes/class-alg-wc-alfs-core.php:401
-msgid "Shipping classes"
+#: includes/class-alg-wc-alfs-design.php:125
+msgid "Text only"
 msgstr ""
 
-#: includes/class-alg-wc-alfs-core.php:729
-#: includes/settings/class-alg-wc-alfs-settings-general.php:93
-msgid "You have free delivery!"
+#: includes/class-alg-wc-alfs-design.php:126
+msgid "Plain"
 msgstr ""
 
-#: includes/class-alg-wc-alfs.php:113
+#: includes/class-alg-wc-alfs-design.php:202
+msgid "Above the Add to cart button"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:203
+msgid "Below the Add to cart button"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:442
+msgid "Progress to free shipping"
+msgstr ""
+
+#. translators: 1: Cart total. 2: Free shipping amount.
+#: includes/class-alg-wc-alfs-design.php:465
+#, php-format
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:562
+msgid "Close the free shipping bar"
+msgstr ""
+
+#. translators: %s: Amount left for free shipping.
+#. translators: %s: Amount left placeholder, keep it as is.
+#: includes/class-alg-wc-alfs-design.php:715
+#: includes/class-alg-wc-alfs.php:305
+#, php-format
+msgid "Add %s more for free shipping"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:759
+msgid "Could not save. Reload the page and try again."
+msgstr ""
+
+#. translators: %s: Contrast ratio, for example "4.5".
+#: includes/class-alg-wc-alfs-design.php:763
+#: includes/class-alg-wc-alfs-design.php:821
+#, php-format
+msgid "%s to 1"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:764
+#: includes/class-alg-wc-alfs-design.php:825
+msgid "easy to read"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:765
+#: includes/class-alg-wc-alfs-design.php:825
+msgid "hard to read, pick colours further apart"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:766
+#: includes/class-alg-wc-alfs-design.php:823
+msgid "easy to see"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:767
+#: includes/class-alg-wc-alfs-design.php:823
+msgid "hard to see, pick a darker or lighter bar"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:768
+msgid "Use a colour code like #0B4F86."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:918
+msgid "Look"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:921
+msgid "Look of the bar"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:929
+msgid "No look from this plugin: your theme and your earlier colour settings decide."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:939
+msgid "Colours"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:955
+msgid "Sticky bar colours"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:958
+msgid "Sticky bar background"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:959
+msgid "Sticky bar text"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:963
+msgid "Colours apply to the looks above, not to Plain."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-design.php:971
+msgid "Save design"
+msgstr ""
+
+#. translators: %s: Place name, for example "Below the totals".
+#: includes/class-alg-wc-alfs-places-preview.php:218
+#, php-format
+msgid "The bar is here: %s"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:58
+msgid "Places not covered by your other zones"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:86
+msgid "Your own amount"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:92
+msgid "Free shipping method, with a coupon"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:93
+msgid "Free shipping method"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:98
+msgid "Free shipping only with a coupon"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:102
+msgid "Free shipping on every order"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:106
+msgid "No shipping methods"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:108
+msgid "No free shipping in this zone"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:111
+msgid "Every order"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:153
+msgid "The bar is switched off."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:154
+msgid "Turn it on in Rules to show it again."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:158
+msgid "The bar is not shown anywhere yet."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:159
+msgid "Pick at least one place, for example the cart."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:165
+msgid "Your cart and checkout use WooCommerce blocks."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:166
+msgid "The bar shows inside them. Nothing to do."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:168
+msgid "Your cart uses the classic cart page."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:169
+msgid "The bar shows in it. Nothing to do."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:172
+msgid "Shipping costs show only after an address is entered."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:173
+#: includes/class-alg-wc-alfs-status.php:176
+msgid "Guests see the goal of your store country until they enter an address."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:175
+msgid "Shipping costs show before an address is entered."
+msgstr ""
+
+#. translators: %s: Shipping zone name.
+#: includes/class-alg-wc-alfs-status.php:181
+#, php-format
+msgid "In \"%s\" free shipping needs a coupon."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:182
+msgid "There is no amount to count down to, so the bar stays hidden there."
+msgstr ""
+
+#. translators: %s: Coupon codes.
+#: includes/class-alg-wc-alfs-status.php:197
+#, php-format
+msgid "The coupon %s gives free shipping."
+msgid_plural "The coupons %s give free shipping."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-alg-wc-alfs-status.php:198
+msgid "When one is applied the bar shows your \"free shipping reached\" text."
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:215
+msgid "Your bar is switched off"
+msgstr ""
+
+#: includes/class-alg-wc-alfs-status.php:217
+msgid "Your bar is ready, pick where it shows"
+msgstr ""
+
+#. translators: %d: Number of places.
+#: includes/class-alg-wc-alfs-status.php:220
+#, php-format
+msgid "Your bar is live in %d place"
+msgid_plural "Your bar is live in %d places"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-alg-wc-alfs-status.php:226
+msgid "None of your shipping zones has free shipping yet, so shoppers see no bar."
+msgstr ""
+
+#. translators: %s: Zone names.
+#: includes/class-alg-wc-alfs-status.php:228
+#, php-format
+msgid "Shoppers in %s see how much more they need for free shipping."
+msgstr ""
+
+#: includes/class-alg-wc-alfs.php:131
 msgid "Left for Free Shipping"
 msgstr ""
 
-#: includes/class-alg-wc-alfs.php:205
+#: includes/class-alg-wc-alfs.php:254
 msgid "Go Pro"
 msgstr ""
 
@@ -108,6 +2551,398 @@ msgstr ""
 #: includes/pro/class-alg-wc-alfs-pro-compatibility.php:106
 #: includes/settings/class-alg-wc-alfs-settings-compatibility.php:70
 msgid "Free shipping is not available while the following items are in the cart: %pw_efs_products%."
+msgstr ""
+
+#. translators: %s: Goal amount.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:152
+#, php-format
+msgid "Pick the free gift for the goal at %s."
+msgstr ""
+
+#. translators: %s: Goal amount.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:156
+#, php-format
+msgid "Enter a percent from 1 to 100 for the discount at %s."
+msgstr ""
+
+#. translators: %s: Percent, e.g. "10%".
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:217
+#, php-format
+msgid "%s off"
+msgstr ""
+
+#. translators: %s: Product name.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:221
+#, php-format
+msgid "a free %s"
+msgstr ""
+
+#. translators: %s: Product name.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:221
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:962
+msgid "a free gift"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:489
+msgid "Free"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:512
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:943
+msgid "Free gift"
+msgstr ""
+
+#. translators: %s: Order amount, e.g. "€75.00".
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:514
+#, php-format
+msgid "For orders from %s"
+msgstr ""
+
+#. translators: %s: Order amount, e.g. "€75.00".
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:514
+msgid "Yes"
+msgstr ""
+
+#. translators: 1: Amount still needed, e.g. "€26.00", 2: Goal name, e.g. "a free gift". A new sentence.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:664
+#, php-format
+msgid "Add %1$s more for %2$s."
+msgstr ""
+
+#. translators: 1: Amount still needed, e.g. "€26.00", 2: Goal name, e.g. "a free gift". Goes on after the bar text and a dot, so it starts in lower case.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:666
+#, php-format
+msgid "add %1$s more for %2$s"
+msgstr ""
+
+#. translators: 1: Goal name, e.g. "a free gift", 2: Order amount that unlocks it, e.g. "€75.00". A new sentence.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:671
+#, php-format
+msgid "Then %1$s at %2$s."
+msgstr ""
+
+#. translators: 1: Goal name, e.g. "a free gift", 2: Order amount that unlocks it, e.g. "€75.00". Goes on after the bar text and a dot, so it starts in lower case.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:673
+#, php-format
+msgid "then %1$s at %2$s"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:754
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:982
+msgid "Goals"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:860
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#. translators: %s: Goal number, 1 to 3.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:925
+#, php-format
+msgid "Goal %s after free shipping"
+msgstr ""
+
+#. translators: %1$s: Option name, %2$s: Option value.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:937
+#: includes/settings/class-alg-wc-alfs-settings-general.php:162
+msgid "Cart total"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:938
+msgid "Not used"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:941
+msgid "Reward"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:944
+msgid "Percent off"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:948
+msgid "Gift product"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:949
+msgid "Search for a product"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:957
+msgid "Percent off the order"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:961
+msgid "Name shoppers see"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:962
+msgid "10% off"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:983
+msgid "More reasons to add one more item"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:984
+msgid "Free shipping first, then a gift or a discount at higher totals, on one bar. Rewards are applied to the cart for the shopper."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:990
+msgid "Your goals now"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:993
+#: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:168
+msgid "Free shipping"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:997
+msgid "No zone has a free shipping amount yet."
+msgstr ""
+
+#. translators: %s: List of zones and amounts.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1004
+#, php-format
+msgid "From your zones: %s"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1009
+msgid "Not set"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1009
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1031
+msgid "Live"
+msgstr ""
+
+#. translators: %s: Product name.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1023
+#, php-format
+msgid "%s, added to the cart automatically and removed if the cart drops below"
+msgstr ""
+
+#. translators: %s: Product name.
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1023
+msgid "No product picked"
+msgstr ""
+
+#. translators: %s: Percent, e.g. "10%".
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1026
+#, php-format
+msgid "%s off the order, shown as a line in the cart totals"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1031
+msgid "Paused"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1038
+msgid "Set your goals"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1046
+msgid "Add another goal"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1050
+msgid "Leave the cart total empty to not use a goal. Use totals above your free shipping amount."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1051
+msgid "Save goals"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1056
+msgid "What shoppers see"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1075
+msgid "Add a goal above your free shipping amount to see the message here."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1079
+msgid "The next goal is added after your bar text, in every place the bar shows."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:121
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:550
+msgid "Count carts and orders"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:444
+msgid "Not saved. Please try again."
+msgstr ""
+
+#. translators: %s: Number of days.
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:492
+#, php-format
+msgid "What the bar did in the last %s day"
+msgid_plural "What the bar did in the last %s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:496
+msgid "Period"
+msgstr ""
+
+#. translators: %s: Number of days.
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:501
+#, php-format
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:509
+msgid "Counting is off. Turn it on below to see new numbers."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:515
+msgid "Carts that saw it"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:517
+msgid "Below the free shipping amount"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:520
+msgid "Crossed the goal"
+msgstr ""
+
+#. translators: %s: Percentage, e.g. "18%".
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:523
+#, php-format
+msgid "%s of the carts that saw it"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:526
+msgid "Orders after crossing"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:528
+msgid "Placed with free shipping reached"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:531
+msgid "Typical order after crossing"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:532
+msgid "None yet"
+msgstr ""
+
+#. translators: %s: Average order value.
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:535
+#, php-format
+msgid "Other orders: %s"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:536
+msgid "No other orders yet"
+msgstr ""
+
+#. translators: %s: Date.
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:544
+#, php-format
+msgid "Counting since %s."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:545
+msgid "A cart counts once when it sees the bar below the goal, and once when it then reaches the goal. Typical order compares paid orders in this period."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:551
+msgid "Counts per day only. Nothing about who the shoppers are is stored, and nothing leaves your site."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:150
+msgid "Add one of these to get free shipping"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:168
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:876
+msgid "Show product picks"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:174
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:880
+msgid "How many products"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:180
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:883
+msgid "Title above the products"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:197
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:865
+msgid "Products"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:584
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:638
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:641
+msgid "Add"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:585
+msgid "Adding"
+msgstr ""
+
+#. translators: %s: Product name.
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:587
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:636
+#, php-format
+msgid "Add %s to your cart"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:739
+msgid "Whether product picks are on."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:745
+msgid "Title above the products."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:751
+msgid "Amount left for free shipping."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:757
+msgid "Products that close the gap."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:867
+msgid "Shoppers below the free shipping amount see a few of your best sellers that would get them there, with an Add button."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:874
+msgid "Product picks"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:877
+msgid "Under the bar in the cart, only while the shopper still needs more for free shipping."
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:886
+msgid "In stock products only, priced to close the gap without going far over it. Best sellers first, then the cheapest that still get there. Products already in the cart are left out."
+msgstr ""
+
+#. translators: %s: Amount left for free shipping, e.g. "€15.00".
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:894
+#, php-format
+msgid "%s left"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:900
+msgid "No product fits this gap right now. Shoppers then see the bar only."
+msgstr ""
+
+#. translators: 1: Lowest price, 2: Highest price.
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:904
+#, php-format
+msgid "For this gap: products from %1$s to %2$s. The cart block gets the same products from the cart data WooCommerce sends."
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-add-to-cart.php:24
@@ -295,10 +3130,6 @@ msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-advanced.php:128
 msgid "Enable if you have issues with caching."
-msgstr ""
-
-#: includes/settings/class-alg-wc-alfs-settings-cart.php:24
-msgid "Cart"
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-cart.php:39
@@ -514,10 +3345,6 @@ msgstr ""
 msgid "Font size in pixels."
 msgstr ""
 
-#: includes/settings/class-alg-wc-alfs-settings-checkout.php:24
-msgid "Checkout"
-msgstr ""
-
 #: includes/settings/class-alg-wc-alfs-settings-checkout.php:37
 msgid "Checkout Options"
 msgstr ""
@@ -582,10 +3409,6 @@ msgstr ""
 #: includes/settings/class-alg-wc-alfs-settings-compatibility.php:24
 #: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:190
 msgid "Compatibility"
-msgstr ""
-
-#: includes/settings/class-alg-wc-alfs-settings-compatibility.php:38
-msgid "PW WooCommerce Exclude Free Shipping"
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-compatibility.php:44
@@ -663,20 +3486,12 @@ msgstr ""
 msgid "General message options"
 msgstr ""
 
-#: includes/settings/class-alg-wc-alfs-settings-general.php:87
-msgid "Free shipping reached"
-msgstr ""
-
 #: includes/settings/class-alg-wc-alfs-settings-general.php:89
 msgid "Outputted when min free shipping amount is reached."
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-general.php:91
 msgid "To disable - set it empty."
-msgstr ""
-
-#: includes/settings/class-alg-wc-alfs-settings-general.php:99
-msgid "Empty cart"
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-general.php:100
@@ -773,11 +3588,6 @@ msgstr ""
 #: includes/settings/class-alg-wc-alfs-settings-general.php:162
 #, php-format
 msgid "Most probably, should be enabled when %1$s option it set as %2$s"
-msgstr ""
-
-#. translators: %1$s: Option name, %2$s: Option value.
-#: includes/settings/class-alg-wc-alfs-settings-general.php:162
-msgid "Cart total"
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-general.php:169
@@ -915,14 +3725,6 @@ msgstr ""
 msgid "You can also use:"
 msgstr ""
 
-#: includes/settings/class-alg-wc-alfs-settings-general.php:300
-msgid "Widget"
-msgstr ""
-
-#: includes/settings/class-alg-wc-alfs-settings-general.php:304
-msgid "Shortcode"
-msgstr ""
-
 #: includes/settings/class-alg-wc-alfs-settings-general.php:308
 msgid "PHP function"
 msgstr ""
@@ -955,10 +3757,6 @@ msgstr ""
 msgid "Enable manual min amount section"
 msgstr ""
 
-#: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:143
-msgid "Amount"
-msgstr ""
-
 #: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:144
 msgid "Manual min amount value."
 msgstr ""
@@ -980,22 +3778,12 @@ msgstr ""
 msgid "Extra Options"
 msgstr ""
 
-#. translators: %s: Section name.
-#: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:158
-#: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:287
-msgid "Amounts"
-msgstr ""
-
 #: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:163
 msgid "Empty or Zero (0)"
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:167
 msgid "Ignores the manual value and try to retrieve the minimum free shipping order amount automatically."
-msgstr ""
-
-#: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:168
-msgid "Free shipping"
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:168
@@ -1168,14 +3956,6 @@ msgstr ""
 msgid "Notice"
 msgstr ""
 
-#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:70
-msgid "Error"
-msgstr ""
-
-#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:71
-msgid "Success"
-msgstr ""
-
 #: includes/settings/class-alg-wc-alfs-settings-store-notice.php:75
 msgid "Display by function"
 msgstr ""
@@ -1258,14 +4038,6 @@ msgstr ""
 msgid "Time in milliseconds it will take to auto-hide the notice."
 msgstr ""
 
-#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:158
-msgid "Bottom"
-msgstr ""
-
-#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:159
-msgid "Top"
-msgstr ""
-
 #: includes/settings/class-alg-wc-alfs-settings-store-notice.php:178
 msgid "Font size in pixels"
 msgstr ""
@@ -1276,18 +4048,6 @@ msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-store-notice.php:186
 msgid "400 is supposed to be normal, while 700, bold."
-msgstr ""
-
-#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:193
-msgid "Text alignment"
-msgstr ""
-
-#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:200
-msgid "Left"
-msgstr ""
-
-#: includes/settings/class-alg-wc-alfs-settings-store-notice.php:201
-msgid "Right"
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-store-notice.php:202
@@ -1313,35 +4073,23 @@ msgstr ""
 msgid "padding shorthand"
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-alfs.php:60
-msgid "Amount Left for Free Shipping for WooCommerce Pro"
-msgstr ""
-
-#: includes/settings/class-alg-wc-settings-alfs.php:61
-msgid "Disabled options can be unlocked using <a href=\"%pro_version_url%\" target=\"_blank\"><strong>%pro_version_title%</strong></a>"
-msgstr ""
-
-#: includes/settings/class-alg-wc-settings-alfs.php:62
-msgid "Upgrade to Pro version"
-msgstr ""
-
-#: includes/settings/class-alg-wc-settings-alfs.php:89
+#: includes/settings/class-alg-wc-settings-alfs.php:73
 msgid "Reset Settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-alfs.php:94
+#: includes/settings/class-alg-wc-settings-alfs.php:78
 msgid "Reset section settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-alfs.php:95
+#: includes/settings/class-alg-wc-settings-alfs.php:79
 msgid "Reset"
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-alfs.php:96
+#: includes/settings/class-alg-wc-settings-alfs.php:80
 msgid "Check the box and save changes to reset."
 msgstr ""
 
-#: includes/settings/class-alg-wc-settings-alfs.php:124
-#: includes/settings/class-alg-wc-settings-alfs.php:139
+#: includes/settings/class-alg-wc-settings-alfs.php:108
+#: includes/settings/class-alg-wc-settings-alfs.php:123
 msgid "Your settings have been reset."
 msgstr ""

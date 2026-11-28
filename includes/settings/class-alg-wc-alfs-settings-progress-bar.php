@@ -64,7 +64,7 @@ class Alg_WC_Left_To_Free_Shipping_Settings_Progress_Bar extends Alg_WC_Left_To_
 			array(
 				'title'    => __( 'Animation', 'amount-left-free-shipping-woocommerce' ),
 				'desc'     => __( 'Enable animation', 'amount-left-free-shipping-woocommerce' ),
-				'custom_attributes' => apply_filters( 'alg_wc_left_to_free_shipping_settings', array( 'disabled' => 'disabled' ) ),
+				'custom_attributes' => array(), // Free since 3.0.0.
 				'type'     => 'checkbox',
 				'id'       => 'alg_wc_left_to_free_shipping_progressbar_animation_enabled',
 				'default'  => 'no',

@@ -6,6 +6,7 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
+    'c9e94061304adc4c944e07a363eaeb28' => $vendorDir . '/wpfactory/wpfactory-ai/wpfactory-ai.php',
     'c8d460c769879e4903cad859e3e806fc' => $vendorDir . '/wpfactory/wpfactory-cross-selling/src/php/my-plugins/loader.php',
     '20872bbaff0e3115cc7db5ab4a7d607e' => $vendorDir . '/wpfactory/wpfactory-promoting-notice/src/php/functions.php',
 );
