@@ -6,7 +6,7 @@
  * virtual products. Pro features until 2.5.7, free since 3.0.0 (free vs Pro split approved 2026-11-25). Method bodies
  * are unchanged from 2.5.7 Pro so stores see the same output.
  *
- * @version 3.0.0
+ * @version 3.0.1
  * @since   3.0.0
  * @author  WPFactory
  */
@@ -383,12 +383,12 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 	 * Signs the message settings printed in the page, so the AJAX refresh only renders what the store rendered.
 	 * Values are compared as the browser sends them back (strings, `false` as "false").
 	 *
-	 * @version 2.5.8
+	 * @version 3.0.1
 	 * @since   2.5.8
 	 *
 	 * @param   array $data Message data (`content`, `multiply_by`, `free_delivery_text`, `location`).
 	 *
-	 * @return  string
+	 * @return  string|null
 	 */
 	function get_ajax_data_signature( $data ) {
 		$parts = array();
@@ -397,7 +397,7 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 			if ( is_bool( $value ) ) {
 				$value = ( $value ? 'true' : 'false' );
 			} elseif ( ! is_scalar( $value ) ) {
-				return '';
+				return null;
 			}
 			$parts[] = (string) $value;
 		}
@@ -564,7 +564,7 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 	/**
 	 * alg_wc_left_to_free_shipping_ajax.
 	 *
-	 * @version 2.5.5
+	 * @version 3.0.1
 	 * @since   1.5.0
 	 */
 	function alg_wc_left_to_free_shipping_ajax() {
@@ -578,11 +578,14 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 		// The message settings must be exactly the ones the page was built with (signed in `get_ajax_element()`),
 		// so a visitor cannot send their own text or shortcodes.
 		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- compared with the signature as sent, then sanitized below.
-		$raw = ( is_array( $_POST['data-alg-wc-alfs'] ) ? wp_unslash( $_POST['data-alg-wc-alfs'] ) : array() );
+		$raw       = ( is_array( $_POST['data-alg-wc-alfs'] ) ? wp_unslash( $_POST['data-alg-wc-alfs'] ) : array() );
+		$signature = $this->get_ajax_data_signature( $raw );
 		if (
 			! isset( $raw['sig'], $raw['content'], $raw['multiply_by'], $raw['free_delivery_text'], $raw['location'] ) ||
 			! is_string( $raw['sig'] ) ||
-			! hash_equals( $this->get_ajax_data_signature( $raw ), $raw['sig'] )
+			'' === $raw['sig'] ||
+			! is_string( $signature ) ||
+			! hash_equals( $signature, $raw['sig'] )
 		) {
 			echo '';
 			die();

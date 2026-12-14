@@ -2,41 +2,35 @@
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Free Shipping Bar: Amount Left for Free Shipping for WooCommerce 3.0.0\n"
+"Project-Id-Version: amount-left-free-shipping-woocommerce 3.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/amount-left-free-shipping-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T21:13:04+00:00\n"
+"POT-Creation-Date: 2026-12-14T22:31:32+01:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: amount-left-free-shipping-woocommerce\n"
 
 #. Plugin Name of the plugin
-#: left-to-free-shipping-for-woocommerce.php
-#: includes/class-alg-wc-alfs.php:132
-msgid "Free Shipping Bar: Amount Left for Free Shipping for WooCommerce"
+msgid "Free Shipping Bar: Amount Left for Free Shipping for WooCommerce Pro"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: left-to-free-shipping-for-woocommerce.php
 msgid "https://wpfactory.com/item/amount-left-free-shipping-woocommerce/"
 msgstr ""
 
 #. Description of the plugin
-#: left-to-free-shipping-for-woocommerce.php
 msgid "Show your customers the amount left for free shipping in WooCommerce."
 msgstr ""
 
 #. Author of the plugin
-#: left-to-free-shipping-for-woocommerce.php
 msgid "WPFactory"
 msgstr ""
 
 #. Author URI of the plugin
-#: left-to-free-shipping-for-woocommerce.php
 msgid "https://wpfactory.com"
 msgstr ""
 
@@ -78,7 +72,6 @@ msgstr ""
 
 #. translators: %s: Lowest allowed number.
 #: includes/admin/class-alg-wc-alfs-admin-settings.php:459
-#, php-format
 msgid "Enter %s or more."
 msgstr ""
 
@@ -189,13 +182,11 @@ msgstr ""
 
 #. translators: %s: Contrast ratio, for example 4.5.
 #: includes/admin/class-alg-wc-alfs-admin.php:427
-#, php-format
 msgid "Text on background %s to 1: easy to read"
 msgstr ""
 
 #. translators: %s: Contrast ratio, for example 3.1.
 #: includes/admin/class-alg-wc-alfs-admin.php:429
-#, php-format
 msgid "Text on background %s to 1: hard to read, aim for 4.5 or more"
 msgstr ""
 
@@ -207,7 +198,6 @@ msgstr ""
 #. translators: %s: Customer group, for example "Customer, Euro (EUR)".
 #: includes/admin/class-alg-wc-alfs-admin.php:432
 #: includes/admin/views/view-amounts.php:153
-#, php-format
 msgid "Amount for %s"
 msgstr ""
 
@@ -556,7 +546,6 @@ msgstr ""
 
 #. translators: %s: Top or Bottom.
 #: includes/admin/class-alg-wc-alfs-admin.php:1394
-#, php-format
 msgid "%s of every page"
 msgstr ""
 
@@ -645,7 +634,6 @@ msgstr ""
 
 #. translators: %s: Customer group.
 #: includes/admin/views/view-amounts.php:167
-#, php-format
 msgid "Remove the amount for %s"
 msgstr ""
 
@@ -934,7 +922,6 @@ msgstr ""
 
 #. translators: %s: Percent.
 #: includes/admin/views/view-messages.php:51
-#, php-format
 msgid "Almost there (within %s%% of the goal)"
 msgstr ""
 
@@ -944,7 +931,6 @@ msgstr ""
 
 #. translators: %s: Placeholder tag for the amount left.
 #: includes/admin/views/view-messages.php:54
-#, php-format
 msgid "For example: Only %s to go for free shipping!"
 msgstr ""
 
@@ -979,7 +965,6 @@ msgstr ""
 
 #. translators: %s: Placeholder tag for the free shipping amount.
 #: includes/admin/views/view-messages.php:75
-#, php-format
 msgid "For example: Free shipping on orders over %s"
 msgstr ""
 
@@ -1025,7 +1010,6 @@ msgstr ""
 
 #. translators: %s: Free shipping amount.
 #: includes/admin/views/view-messages.php:150
-#, php-format
 msgid "Sample cart with free shipping from %s."
 msgstr ""
 
@@ -1039,7 +1023,6 @@ msgstr ""
 
 #. translators: %s: Place name, for example "Cart".
 #: includes/admin/views/view-places.php:48
-#, php-format
 msgid "Where in: %s"
 msgstr ""
 
@@ -1622,7 +1605,6 @@ msgstr ""
 
 #. translators: %s: Placeholder tag.
 #: includes/admin/views/view-rules.php:209
-#, php-format
 msgid "%s lists the products."
 msgstr ""
 
@@ -1742,7 +1724,6 @@ msgstr ""
 
 #. translators: %d: Number of checks that need attention.
 #: includes/admin/views/view-status.php:84
-#, php-format
 msgid "%d to look at"
 msgid_plural "%d to look at"
 msgstr[0] ""
@@ -1750,7 +1731,6 @@ msgstr[1] ""
 
 #. translators: %d: Number of checks that are fine.
 #: includes/admin/views/view-status.php:86
-#, php-format
 msgid "%d fine"
 msgid_plural "%d fine"
 msgstr[0] ""
@@ -1814,7 +1794,6 @@ msgstr ""
 
 #. translators: %s: Look name.
 #: includes/admin/views/view-status.php:200
-#, php-format
 msgid "Your cart text in the look \"%s\"."
 msgstr ""
 
@@ -1871,7 +1850,6 @@ msgstr ""
 
 #. translators: %s: Name of a message, for example "Almost there".
 #: includes/ai/class-alg-wc-alfs-ai-messages.php:403
-#, php-format
 msgid "The AI lost or changed an amount tag in \"%s\", so these texts were not used."
 msgstr ""
 
@@ -1881,7 +1859,6 @@ msgstr ""
 
 #. translators: 1: Number of orders, 2: Number of days, 3: Minimum number of orders.
 #: includes/ai/class-alg-wc-alfs-ai-threshold.php:256
-#, php-format
 msgid "Too little data: %1$s order in the last %2$s days. A suggestion needs at least %3$s, so keep your current amount for now."
 msgid_plural "Too little data: %1$s orders in the last %2$s days. A suggestion needs at least %3$s, so keep your current amount for now."
 msgstr[0] ""
@@ -1925,7 +1902,6 @@ msgstr ""
 
 #. translators: 1: Shipping zone name, 2: Amount.
 #: includes/ai/class-alg-wc-alfs-ai-threshold.php:426
-#, php-format
 msgid "Saved. Free shipping in %1$s now starts at %2$s."
 msgstr ""
 
@@ -1943,13 +1919,11 @@ msgstr ""
 
 #. translators: %s: Shipping zone name.
 #: includes/ai/class-alg-wc-alfs-ai-threshold.php:467
-#, php-format
 msgid "Undone. %s has no minimum amount again."
 msgstr ""
 
 #. translators: 1: Shipping zone name, 2: Amount.
 #: includes/ai/class-alg-wc-alfs-ai-threshold.php:469
-#, php-format
 msgid "Undone. Free shipping in %1$s starts at %2$s again."
 msgstr ""
 
@@ -1959,7 +1933,6 @@ msgstr ""
 
 #. translators: 1: Date, 2: Shipping zone name, 3: Old amount, 4: New amount.
 #: includes/ai/class-alg-wc-alfs-ai-threshold.php:525
-#, php-format
 msgid "%1$s: %2$s from %3$s to %4$s"
 msgstr ""
 
@@ -1986,7 +1959,6 @@ msgstr ""
 
 #. translators: 1: Credits needed, 2: Credits left.
 #: includes/ai/class-alg-wc-alfs-ai.php:276
-#, php-format
 msgid "Not enough AI credits: this needs about %1$s and %2$s are left. Nothing was charged."
 msgstr ""
 
@@ -2004,7 +1976,6 @@ msgstr ""
 
 #. translators: %s: Number of credits.
 #: includes/ai/class-alg-wc-alfs-ai.php:379
-#, php-format
 msgid "Used %s credit."
 msgid_plural "Used %s credits."
 msgstr[0] ""
@@ -2012,7 +1983,6 @@ msgstr[1] ""
 
 #. translators: %s: Number of credits.
 #: includes/ai/class-alg-wc-alfs-ai.php:382
-#, php-format
 msgid "%s credit"
 msgid_plural "%s credits"
 msgstr[0] ""
@@ -2066,7 +2036,6 @@ msgstr ""
 
 #. translators: 1: Shipping zone name, 2: Current amount, 3: Suggested amount.
 #: includes/ai/class-alg-wc-alfs-ai.php:639
-#, php-format
 msgid "Change the free shipping amount in %1$s from %2$s to %3$s? Shoppers in this zone get free shipping from the new amount at once. You can undo this for 30 days."
 msgstr ""
 
@@ -2096,7 +2065,6 @@ msgstr ""
 
 #. translators: %s: Percent number.
 #: includes/ai/class-alg-wc-alfs-ai.php:754
-#, php-format
 msgid "%s%%"
 msgstr ""
 
@@ -2106,13 +2074,11 @@ msgstr ""
 
 #. translators: %s: Amount.
 #: includes/ai/class-alg-wc-alfs-ai.php:791
-#, php-format
 msgid "Free from %s"
 msgstr ""
 
 #. translators: %s: Number of days.
 #: includes/ai/class-alg-wc-alfs-ai.php:794
-#, php-format
 msgid "No orders in the last %s days."
 msgstr ""
 
@@ -2130,31 +2096,26 @@ msgstr ""
 
 #. translators: 1: Amount, 2: Free shipping amount.
 #: includes/ai/class-alg-wc-alfs-ai.php:804
-#, php-format
 msgid "within %1$s of %2$s"
 msgstr ""
 
 #. translators: 1: Amount, 2: Amount, 3: Amount, 4: Amount.
 #: includes/ai/class-alg-wc-alfs-ai.php:809
-#, php-format
 msgid "Half of the orders are between %1$s and %2$s; 1 in 10 is above %3$s. Average shipping charged: %4$s."
 msgstr ""
 
 #. translators: %s: Minimum number of orders.
 #: includes/ai/class-alg-wc-alfs-ai.php:814
-#, php-format
 msgid "A suggestion needs at least %s orders in this zone."
 msgstr ""
 
 #. translators: %s: Number of days.
 #: includes/ai/class-alg-wc-alfs-ai.php:820
-#, php-format
 msgid "No orders with shipping in the last %s days yet. The numbers show here once orders come in."
 msgstr ""
 
 #. translators: %s: Time, for example "5 mins".
 #: includes/ai/class-alg-wc-alfs-ai.php:824
-#, php-format
 msgid "Counted %s ago."
 msgstr ""
 
@@ -2184,7 +2145,6 @@ msgstr ""
 
 #. translators: %s: Number of days.
 #: includes/ai/class-alg-wc-alfs-ai.php:897
-#, php-format
 msgid "Last %s days"
 msgstr ""
 
@@ -2236,13 +2196,11 @@ msgstr ""
 
 #. translators: %s: Example of how to pass the parameter to the function.
 #: includes/alg-wc-alfs-functions.php:35
-#, php-format
 msgid "Please pass it as a key of the first parameter like %s"
 msgstr ""
 
 #. translators: %s: Place name (cart, checkout or mini_cart).
 #: includes/class-alg-wc-alfs-blocks.php:133
-#, php-format
 msgid "Amount left for free shipping message for the %s block."
 msgstr ""
 
@@ -2256,7 +2214,6 @@ msgstr ""
 #: includes/class-alg-wc-alfs-core.php:462
 #: includes/class-alg-wc-alfs-design.php:713
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:1069
-#, php-format
 msgid "%s left for free shipping"
 msgstr ""
 
@@ -2298,7 +2255,6 @@ msgstr ""
 
 #. translators: 1: Cart total. 2: Free shipping amount.
 #: includes/class-alg-wc-alfs-design.php:465
-#, php-format
 msgid "%1$s of %2$s"
 msgstr ""
 
@@ -2310,7 +2266,6 @@ msgstr ""
 #. translators: %s: Amount left placeholder, keep it as is.
 #: includes/class-alg-wc-alfs-design.php:715
 #: includes/class-alg-wc-alfs.php:305
-#, php-format
 msgid "Add %s more for free shipping"
 msgstr ""
 
@@ -2321,7 +2276,6 @@ msgstr ""
 #. translators: %s: Contrast ratio, for example "4.5".
 #: includes/class-alg-wc-alfs-design.php:763
 #: includes/class-alg-wc-alfs-design.php:821
-#, php-format
 msgid "%s to 1"
 msgstr ""
 
@@ -2387,7 +2341,6 @@ msgstr ""
 
 #. translators: %s: Place name, for example "Below the totals".
 #: includes/class-alg-wc-alfs-places-preview.php:218
-#, php-format
 msgid "The bar is here: %s"
 msgstr ""
 
@@ -2474,7 +2427,6 @@ msgstr ""
 
 #. translators: %s: Shipping zone name.
 #: includes/class-alg-wc-alfs-status.php:181
-#, php-format
 msgid "In \"%s\" free shipping needs a coupon."
 msgstr ""
 
@@ -2484,7 +2436,6 @@ msgstr ""
 
 #. translators: %s: Coupon codes.
 #: includes/class-alg-wc-alfs-status.php:197
-#, php-format
 msgid "The coupon %s gives free shipping."
 msgid_plural "The coupons %s give free shipping."
 msgstr[0] ""
@@ -2504,7 +2455,6 @@ msgstr ""
 
 #. translators: %d: Number of places.
 #: includes/class-alg-wc-alfs-status.php:220
-#, php-format
 msgid "Your bar is live in %d place"
 msgid_plural "Your bar is live in %d places"
 msgstr[0] ""
@@ -2516,12 +2466,15 @@ msgstr ""
 
 #. translators: %s: Zone names.
 #: includes/class-alg-wc-alfs-status.php:228
-#, php-format
 msgid "Shoppers in %s see how much more they need for free shipping."
 msgstr ""
 
 #: includes/class-alg-wc-alfs.php:131
 msgid "Left for Free Shipping"
+msgstr ""
+
+#: includes/class-alg-wc-alfs.php:132
+msgid "Free Shipping Bar: Amount Left for Free Shipping for WooCommerce"
 msgstr ""
 
 #: includes/class-alg-wc-alfs.php:254
@@ -2555,25 +2508,21 @@ msgstr ""
 
 #. translators: %s: Goal amount.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:152
-#, php-format
 msgid "Pick the free gift for the goal at %s."
 msgstr ""
 
 #. translators: %s: Goal amount.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:156
-#, php-format
 msgid "Enter a percent from 1 to 100 for the discount at %s."
 msgstr ""
 
 #. translators: %s: Percent, e.g. "10%".
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:217
-#, php-format
 msgid "%s off"
 msgstr ""
 
 #. translators: %s: Product name.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:221
-#, php-format
 msgid "a free %s"
 msgstr ""
 
@@ -2594,7 +2543,6 @@ msgstr ""
 
 #. translators: %s: Order amount, e.g. "€75.00".
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:514
-#, php-format
 msgid "For orders from %s"
 msgstr ""
 
@@ -2605,25 +2553,21 @@ msgstr ""
 
 #. translators: 1: Amount still needed, e.g. "€26.00", 2: Goal name, e.g. "a free gift". A new sentence.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:664
-#, php-format
 msgid "Add %1$s more for %2$s."
 msgstr ""
 
 #. translators: 1: Amount still needed, e.g. "€26.00", 2: Goal name, e.g. "a free gift". Goes on after the bar text and a dot, so it starts in lower case.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:666
-#, php-format
 msgid "add %1$s more for %2$s"
 msgstr ""
 
 #. translators: 1: Goal name, e.g. "a free gift", 2: Order amount that unlocks it, e.g. "€75.00". A new sentence.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:671
-#, php-format
 msgid "Then %1$s at %2$s."
 msgstr ""
 
 #. translators: 1: Goal name, e.g. "a free gift", 2: Order amount that unlocks it, e.g. "€75.00". Goes on after the bar text and a dot, so it starts in lower case.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:673
-#, php-format
 msgid "then %1$s at %2$s"
 msgstr ""
 
@@ -2638,7 +2582,6 @@ msgstr ""
 
 #. translators: %s: Goal number, 1 to 3.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:925
-#, php-format
 msgid "Goal %s after free shipping"
 msgstr ""
 
@@ -2703,7 +2646,6 @@ msgstr ""
 
 #. translators: %s: List of zones and amounts.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:1004
-#, php-format
 msgid "From your zones: %s"
 msgstr ""
 
@@ -2718,7 +2660,6 @@ msgstr ""
 
 #. translators: %s: Product name.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:1023
-#, php-format
 msgid "%s, added to the cart automatically and removed if the cart drops below"
 msgstr ""
 
@@ -2729,7 +2670,6 @@ msgstr ""
 
 #. translators: %s: Percent, e.g. "10%".
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:1026
-#, php-format
 msgid "%s off the order, shown as a line in the cart totals"
 msgstr ""
 
@@ -2776,7 +2716,6 @@ msgstr ""
 
 #. translators: %s: Number of days.
 #: includes/pro/class-alg-wc-alfs-pro-reports.php:492
-#, php-format
 msgid "What the bar did in the last %s day"
 msgid_plural "What the bar did in the last %s days"
 msgstr[0] ""
@@ -2788,7 +2727,6 @@ msgstr ""
 
 #. translators: %s: Number of days.
 #: includes/pro/class-alg-wc-alfs-pro-reports.php:501
-#, php-format
 msgid "%s day"
 msgid_plural "%s days"
 msgstr[0] ""
@@ -2812,7 +2750,6 @@ msgstr ""
 
 #. translators: %s: Percentage, e.g. "18%".
 #: includes/pro/class-alg-wc-alfs-pro-reports.php:523
-#, php-format
 msgid "%s of the carts that saw it"
 msgstr ""
 
@@ -2834,7 +2771,6 @@ msgstr ""
 
 #. translators: %s: Average order value.
 #: includes/pro/class-alg-wc-alfs-pro-reports.php:535
-#, php-format
 msgid "Other orders: %s"
 msgstr ""
 
@@ -2844,7 +2780,6 @@ msgstr ""
 
 #. translators: %s: Date.
 #: includes/pro/class-alg-wc-alfs-pro-reports.php:544
-#, php-format
 msgid "Counting since %s."
 msgstr ""
 
@@ -2893,7 +2828,6 @@ msgstr ""
 #. translators: %s: Product name.
 #: includes/pro/class-alg-wc-alfs-pro-suggestions.php:587
 #: includes/pro/class-alg-wc-alfs-pro-suggestions.php:636
-#, php-format
 msgid "Add %s to your cart"
 msgstr ""
 
@@ -2931,7 +2865,6 @@ msgstr ""
 
 #. translators: %s: Amount left for free shipping, e.g. "€15.00".
 #: includes/pro/class-alg-wc-alfs-pro-suggestions.php:894
-#, php-format
 msgid "%s left"
 msgstr ""
 
@@ -2941,7 +2874,6 @@ msgstr ""
 
 #. translators: 1: Lowest price, 2: Highest price.
 #: includes/pro/class-alg-wc-alfs-pro-suggestions.php:904
-#, php-format
 msgid "For this gap: products from %1$s to %2$s. The cart block gets the same products from the cart data WooCommerce sends."
 msgstr ""
 
@@ -3102,7 +3034,6 @@ msgstr ""
 
 #. translators: %s: List of AJAX events.
 #: includes/settings/class-alg-wc-alfs-settings-advanced.php:106
-#, php-format
 msgid "These events are always included: %s"
 msgstr ""
 
@@ -3112,7 +3043,6 @@ msgstr ""
 
 #. translators: %s: Custom event name.
 #: includes/settings/class-alg-wc-alfs-settings-advanced.php:118
-#, php-format
 msgid "Fires a custom event %s in case a product has been added to cart without AJAX."
 msgstr ""
 
@@ -3260,7 +3190,6 @@ msgstr ""
 #. translators: %s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-cart.php:116
 #: includes/settings/class-alg-wc-alfs-settings-checkout.php:112
-#, php-format
 msgid "%s will wrap the content automatically, depending on the position."
 msgstr ""
 
@@ -3275,7 +3204,6 @@ msgstr ""
 #. translators: %s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-cart.php:118
 #: includes/settings/class-alg-wc-alfs-settings-checkout.php:114
-#, php-format
 msgid "%s will not wrap the content."
 msgstr ""
 
@@ -3291,7 +3219,6 @@ msgstr ""
 #. translators: %s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-cart.php:120
 #: includes/settings/class-alg-wc-alfs-settings-checkout.php:116
-#, php-format
 msgid "%s will wrap the content in any situation."
 msgstr ""
 
@@ -3311,7 +3238,6 @@ msgstr ""
 #. translators: %s: HTML code example.
 #: includes/settings/class-alg-wc-alfs-settings-cart.php:133
 #: includes/settings/class-alg-wc-alfs-settings-checkout.php:129
-#, php-format
 msgid "Probably %s should suit well for positions using tables."
 msgstr ""
 
@@ -3417,7 +3343,6 @@ msgstr ""
 
 #. translators: %s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-compatibility.php:46
-#, php-format
 msgid "Disable Free Shipping check if a product marked as %s is in the cart"
 msgstr ""
 
@@ -3433,14 +3358,12 @@ msgstr ""
 
 #. translators: %s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-compatibility.php:58
-#, php-format
 msgid "Display notice if there are products in the cart marked as %s"
 msgstr ""
 
 #. translators: %s: Placeholders list.
 #: includes/settings/class-alg-wc-alfs-settings-compatibility.php:66
 #: includes/settings/class-alg-wc-alfs-settings-section.php:65
-#, php-format
 msgid "Available placeholders: %s."
 msgstr ""
 
@@ -3454,7 +3377,6 @@ msgstr ""
 
 #. translators: %1$s: Plugin name, %2$s: Type (plugin or theme).
 #: includes/settings/class-alg-wc-alfs-settings-compatibility.php:111
-#, php-format
 msgid "Compatibility with %1$s %2$s."
 msgstr ""
 
@@ -3504,7 +3426,6 @@ msgstr ""
 
 #. translators: %s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:108
-#, php-format
 msgid "Ignored unless \"%s\" checkbox is enabled."
 msgstr ""
 
@@ -3518,13 +3439,11 @@ msgstr ""
 
 #. translators: %s: Example content.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:111
-#, php-format
 msgid "E.g.: %s"
 msgstr ""
 
 #. translators: %s: Placeholder for the free shipping minimum amount.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:113
-#, php-format
 msgid "Free shipping on orders over %free_shipping_min_amount%."
 msgstr ""
 
@@ -3545,19 +3464,16 @@ msgstr ""
 
 #. translators: %s: Method name.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:141
-#, php-format
 msgid "Displayed subtotal - %s"
 msgstr ""
 
 #. translators: %s: Method name.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:143
-#, php-format
 msgid "Cart contents total - %s"
 msgstr ""
 
 #. translators: %s: Method name.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:145
-#, php-format
 msgid "Cart total - %s"
 msgstr ""
 
@@ -3571,7 +3487,6 @@ msgstr ""
 
 #. translators: %1$s: Option name, %2$s: Option value.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:153
-#, php-format
 msgid "Most probably, should be enabled when %1$s option is set as %2$s"
 msgstr ""
 
@@ -3586,7 +3501,6 @@ msgstr ""
 
 #. translators: %1$s: Option name, %2$s: Option value.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:162
-#, php-format
 msgid "Most probably, should be enabled when %1$s option it set as %2$s"
 msgstr ""
 
@@ -3653,7 +3567,6 @@ msgstr ""
 
 #. translators: %s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:231
-#, php-format
 msgid "Hides the text if the selected shipping methods are %s."
 msgstr ""
 
@@ -3670,7 +3583,6 @@ msgstr ""
 
 #. translators: %1$s: Option name, %2$s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:241
-#, php-format
 msgid "Choose if you need to have %1$s shipping methods disabled or %2$s."
 msgstr ""
 
@@ -3700,7 +3612,6 @@ msgstr ""
 
 #. translators: %s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-general.php:268
-#, php-format
 msgid "Checks for children categories in cart so you can use just the parent categories in the %s option."
 msgstr ""
 
@@ -3767,7 +3678,6 @@ msgstr ""
 
 #. translators: %s: Section name.
 #: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:158
-#, php-format
 msgid "Special values you can use on the %s section"
 msgstr ""
 
@@ -3820,7 +3730,6 @@ msgstr ""
 
 #. translators: %1$s: Plugin URL, %2$s: Author URL.
 #: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:198
-#, php-format
 msgid "Convert manual min amount value to current currency when using \"<a target=\"_blank\" href=\"%1$s\">WooCommerce Currency Switcher</a>\" plugin made by author <a href=\"%2$s\" target=\"_blank\">realmag777</a>"
 msgstr ""
 
@@ -3944,7 +3853,6 @@ msgstr ""
 
 #. translators: %s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-store-notice.php:40
-#, php-format
 msgid "You may want to set the %s option along with this option."
 msgstr ""
 
@@ -4010,7 +3918,6 @@ msgstr ""
 
 #. translators: %s: Option name.
 #: includes/settings/class-alg-wc-alfs-settings-store-notice.php:102
-#, php-format
 msgid "You may also want to enable %s option for this."
 msgstr ""
 
@@ -4064,7 +3971,6 @@ msgstr ""
 
 #. translators: %s: Documentation link.
 #: includes/settings/class-alg-wc-alfs-settings-store-notice.php:209
-#, php-format
 msgid "Look for %s if you want help configuring the padding."
 msgstr ""
 
