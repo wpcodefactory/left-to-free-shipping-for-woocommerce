@@ -6,7 +6,7 @@
  * virtual products. Pro features until 2.5.7, free since 3.0.0 (free vs Pro split approved 2026-11-25). Method bodies
  * are unchanged from 2.5.7 Pro so stores see the same output.
  *
- * @version 3.0.1
+ * @version 3.0.2
  * @since   3.0.0
  * @author  WPFactory
  */
@@ -564,13 +564,14 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 	/**
 	 * alg_wc_left_to_free_shipping_ajax.
 	 *
-	 * @version 3.0.1
+	 * @version 3.0.2
 	 * @since   1.5.0
 	 */
 	function alg_wc_left_to_free_shipping_ajax() {
+		$nonce = ( isset( $_POST['data-alg-wc-alfs']['nonce'] ) ? wp_unslash( $_POST['data-alg-wc-alfs']['nonce'] ) : '' );
 		if (
-			! isset( $_POST['data-alg-wc-alfs']['nonce'] ) ||
-			! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['data-alg-wc-alfs']['nonce'] ) ), 'alg-wc-alfs' )
+			! is_string( $nonce ) ||
+			! wp_verify_nonce( sanitize_text_field( $nonce ), 'alg-wc-alfs' )
 		) {
 			echo '';
 			die();

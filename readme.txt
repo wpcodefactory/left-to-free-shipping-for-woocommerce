@@ -4,7 +4,7 @@ Tags: free shipping bar, free shipping, progress bar, cart, shipping
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 3.0.1
+Stable tag: 3.0.2
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -105,6 +105,10 @@ Yes. Every text is translatable, and with WPML or Polylang each language can hav
 5. The bar in the Cart block.
 
 == Changelog ==
+
+= 3.0.2 - 15/12/2026 =
+* Fix - Improved the live refresh request validation.
+* Thanks to Priyanshu Kumar Thakur for the responsible security disclosure.
 
 = 3.0.1 - 14/12/2026 =
 * Fix - Hardened the live refresh message validation.
