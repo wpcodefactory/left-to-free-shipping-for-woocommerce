@@ -1155,6 +1155,69 @@ class Alg_WC_Left_To_Free_Shipping_Admin {
 	}
 
 	/**
+	 * pro_note.
+	 *
+	 * @version 3.0.3
+	 * @since   3.0.3
+	 *
+	 * @return string The linked "You will need Pro" note (escaped).
+	 */
+	public static function pro_note() {
+		return '<span class="pro-note">' . sprintf(
+			/* translators: %s: Pro plugin name, linked. */
+			esc_html__( 'You will need %s.', 'amount-left-free-shipping-woocommerce' ),
+			'<a href="' . esc_url( 'https://wpfactory.com/item/amount-left-free-shipping-woocommerce/' ) . '" target="_blank" rel="noopener">' .
+				esc_html__( 'Amount Left for Free Shipping Pro', 'amount-left-free-shipping-woocommerce' ) . '</a>'
+		) . '</span>';
+	}
+
+	/**
+	 * pro_field.
+	 *
+	 * Free only: a Pro setting shown as a disabled control with the "You will need Pro" note. The control has no name
+	 * and no save key, so free never reads or saves it. Prints nothing when Pro runs (Pro shows the real field).
+	 *
+	 * @version 3.0.3
+	 * @since   3.0.3
+	 *
+	 * @param string $label   Title.
+	 * @param string $hint    Hint or ''.
+	 * @param string $control switch|select|checks.
+	 * @param array  $choices Choices for select and checks.
+	 */
+	public function pro_field( $label, $hint = '', $control = 'switch', $choices = array() ) {
+		if ( $this->settings->is_pro() ) {
+			return;
+		}
+		$id = self::uid( 'alfs-pro' );
+		switch ( $control ) {
+			case 'select':
+				$html = '<select class="select" id="' . esc_attr( $id ) . '" disabled aria-labelledby="' . esc_attr( $id ) . '-t">';
+				foreach ( $choices as $label_choice ) {
+					$html .= '<option>' . esc_html( $label_choice ) . '</option>';
+				}
+				$html .= '</select>';
+				break;
+			case 'checks':
+				$html = '<fieldset class="checks" id="' . esc_attr( $id ) . '" disabled aria-labelledby="' . esc_attr( $id ) . '-t">';
+				foreach ( $choices as $label_choice ) {
+					$html .= '<label class="check-item"><input type="checkbox" disabled><span>' . esc_html( $label_choice ) . '</span></label>';
+				}
+				$html .= '</fieldset>';
+				break;
+			default:
+				$html = '<label class="toggle"><input type="checkbox" class="toggle-input" role="switch" id="' . esc_attr( $id ) . '" disabled aria-labelledby="' . esc_attr( $id ) . '-t">' .
+					'<span class="switch" aria-hidden="true"></span><span class="state" aria-hidden="true">' . esc_html__( 'Off', 'amount-left-free-shipping-woocommerce' ) . '</span></label>';
+		}
+		echo '<div class="setting is-pro' . ( in_array( $control, array( 'select', 'checks' ), true ) ? '' : ' is-switch' ) . '"><div><span class="setting-title" id="' . esc_attr( $id ) . '-t">' . esc_html( $label ) . '</span>';
+		if ( '' !== $hint ) {
+			echo '<div class="hint">' . esc_html( $hint ) . '</div>';
+		}
+		echo '<div class="hint">' . self::pro_note() . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in pro_note().
+		echo '</div><div class="ctl">' . $html . '</div></div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts.
+	}
+
+	/**
 	 * placeholders.
 	 *
 	 * @version 3.0.0

@@ -61,7 +61,7 @@ if ( ! function_exists( 'alg_wc_alfs_is_pro' ) ) {
 	/**
 	 * alg_wc_alfs_is_pro.
 	 *
-	 * True when the Pro plugin runs. Free code uses it to show Pro screens and fields only in Pro (never locked in free).
+	 * True when the Pro plugin runs. Free code uses it to show the real Pro screens and fields only in Pro (free shows disabled previews).
 	 *
 	 * @version 3.0.0
 	 * @since   3.0.0

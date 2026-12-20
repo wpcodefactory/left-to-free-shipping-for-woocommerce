@@ -218,6 +218,13 @@ $admin->page_head(
 			echo '</div>';
 		}
 		Alg_WC_Left_To_Free_Shipping_Admin::card_close();
+
+		if ( ! $settings->is_pro() ) {
+			// Free: Pro reports as a disabled field with the Pro note.
+			Alg_WC_Left_To_Free_Shipping_Admin::card_open( __( 'Reports', 'amount-left-free-shipping-woocommerce' ), array( 'id' => 'alfs-reports-pro' ) );
+			$admin->pro_field( __( 'Count carts and orders', 'amount-left-free-shipping-woocommerce' ), __( 'Carts that saw the bar, carts that crossed the goal, and order value before and after.', 'amount-left-free-shipping-woocommerce' ) );
+			Alg_WC_Left_To_Free_Shipping_Admin::card_close();
+		}
 		?>
 	</div>
 </div>

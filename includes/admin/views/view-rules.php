@@ -238,13 +238,18 @@ $alfs_methods = $admin->method_choices( $alfs_methods );
 		) );
 		echo '<p class="card-intro hint">' . esc_html__( 'Fine tuning for special themes and plugins. Most stores never need these.', 'amount-left-free-shipping-woocommerce' ) . '</p>';
 		foreach ( $alfs_groups as $alfs_group ) {
-			$alfs_present = array_filter( array_keys( $alfs_group['keys'] ), array( $admin, 'has' ) );
+			$alfs_present = array_filter( array_keys( $alfs_group['keys'] ), function ( $k ) use ( $admin, $settings ) {
+				return ( $admin->has( $k ) || ( ! $settings->is_pro() && $settings->is_pro_only( $k ) ) );
+			} );
 			if ( empty( $alfs_present ) ) {
 				continue;
 			}
 			echo '<h3 class="group-title">' . esc_html( $alfs_group['title'] ) . '</h3>';
 			foreach ( $alfs_group['keys'] as $alfs_key => $alfs_def ) {
 				if ( ! $admin->has( $alfs_key ) ) {
+					if ( $settings->is_pro_only( $alfs_key ) && 0 !== strpos( $alfs_key, 'comp_' ) ) {
+						$admin->pro_field( $alfs_def[0], $alfs_def[1] ); // Free: disabled, with the Pro note.
+					}
 					continue;
 				}
 				$alfs_args = array(

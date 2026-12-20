@@ -116,6 +116,14 @@ $alfs_text = array(
 		);
 
 		$admin->form_close();
+
+		if ( ! $settings->is_pro() ) {
+			// Free: Pro goals as disabled fields with the Pro note.
+			Alg_WC_Left_To_Free_Shipping_Admin::card_open( __( 'Goals after free shipping', 'amount-left-free-shipping-woocommerce' ), array( 'id' => 'alfs-msg-goals-pro' ) );
+			$admin->pro_field( __( 'Free gift at a higher total', 'amount-left-free-shipping-woocommerce' ), __( 'Added to the cart automatically once the total gets there.', 'amount-left-free-shipping-woocommerce' ) );
+			$admin->pro_field( __( 'Discount at a higher total', 'amount-left-free-shipping-woocommerce' ), __( 'For example 10% off, on the same bar after free shipping.', 'amount-left-free-shipping-woocommerce' ) );
+			Alg_WC_Left_To_Free_Shipping_Admin::card_close();
+		}
 		?>
 	</div>
 

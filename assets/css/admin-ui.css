@@ -183,6 +183,10 @@ body.alfs-app-screen #wpbody-content { padding-bottom: 32px; }
 .alfs-app .setting.full { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
 .alfs-app .setting-title { font-weight: 600; display: block; }
 .alfs-app .setting .hint { margin-top: 2px; }
+.alfs-app .setting.is-pro .ctl { opacity: .55; }
+.alfs-app .setting.is-pro.is-switch { grid-template-columns: minmax(0, 1fr) auto; }
+.alfs-app .setting.is-pro .ctl * { cursor: not-allowed; }
+.alfs-app .pro-note a { color: var(--accent-ink); font-weight: 600; }
 
 /* Tables */
 .alfs-app .table-wrap { overflow-x: auto; }

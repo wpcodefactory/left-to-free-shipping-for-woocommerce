@@ -2,7 +2,7 @@
 /**
  * Amount Left for Free Shipping for WooCommerce - Admin view: What Pro adds (free only).
  *
- * Information and one link; no locked or greyed controls anywhere in free.
+ * Information and one link. Pro settings also show in their screens as disabled fields with the Pro note.
  *
  * @version 3.0.0
  * @since   3.0.0

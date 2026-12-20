@@ -39,7 +39,7 @@ class Alg_WC_Left_To_Free_Shipping_Admin_Settings {
 	protected $sections = null;
 
 	/**
-	 * Option keys that only Pro shows and saves (never shown, locked or saved in free).
+	 * Option keys that only Pro reads and saves (free shows them only as disabled previews, see pro_field()).
 	 *
 	 * @version 3.0.0
 	 * @since   3.0.0
