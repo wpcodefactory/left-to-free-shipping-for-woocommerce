@@ -2,9 +2,9 @@
 Contributors: wpcodefactory, omardabbas, karzin, anbinder, kousikmukherjeeli
 Tags: free shipping bar, free shipping, progress bar, cart, shipping
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.0.2
+Stable tag: 3.0.3
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -105,6 +105,11 @@ Yes. Every text is translatable, and with WPML or Polylang each language can hav
 5. The bar in the Cart block.
 
 == Changelog ==
+
+= 3.0.3 - 20/12/2026 =
+* Tweak - Admin - Free: settings that need Pro (goals, product picks, reports, amounts by shipping method and class, currency switcher, PW Exclude Free Shipping) show as disabled fields with a "You will need Pro" note.
+* Tested up to: 7.2.
+* Dev - WPFactory Cross-Selling - Library updated (to v1.2.4).
 
 = 3.0.2 - 15/12/2026 =
 * Fix - Improved the live refresh request validation.
