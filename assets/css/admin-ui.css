@@ -37,6 +37,7 @@
 .alfs-app.alfs-js .alfs-nojs { display: none !important; }
 
 .alfs-app a { color: var(--accent); text-decoration: underline; }
+.alfs-app .sf a, .alfs-app .alfs-pro-preview a { text-decoration: none; }
 .alfs-app a:hover { color: var(--accent-hover); }
 .alfs-app a:focus { box-shadow: none; }
 .alfs-app a:focus-visible,
@@ -106,8 +107,10 @@
 .alfs-app .group-title { margin: 0; padding: var(--s5) var(--s6) var(--s2); border-bottom: 1px solid var(--line-soft); color: var(--ink); font-size: 13px; font-weight: 600; }
 
 /* Save bar: the row with the save button stays in view while the page scrolls. */
-.alfs-app .card-foot:has([data-alfs-save-all]),
-.alfs-app form[data-alfs-pro-goals] > .card-foot { position: sticky; z-index: 10; bottom: 0; box-shadow: 0 -1px 0 var(--line); }
+.alfs-app .save-bar,
+.alfs-app form[data-alfs-pro-goals] > .card-foot { position: sticky; z-index: 10; bottom: 0; }
+.alfs-app .save-bar { border: 1px solid var(--line); border-radius: var(--r-card); background: var(--surface); }
+.alfs-app .save-bar .btn, .alfs-app form[data-alfs-pro-goals] > .card-foot .btn { flex-shrink: 0; }
 
 /* Buttons (WordPress buttons) */
 .alfs-app .btn { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; height: auto; margin: 0; padding: 0 12px; border: 1px solid transparent; border-radius: var(--r-btn); box-shadow: none; font: 13px/2.30769231 var(--font); white-space: nowrap; text-decoration: none; cursor: pointer; }
@@ -116,12 +119,12 @@
 .alfs-app .btn-primary:hover, .alfs-app .btn-primary:focus { border-color: var(--accent-hover); background: var(--accent-hover); color: #fff; }
 .alfs-app .btn-secondary { border-color: var(--accent); background: var(--surface-2); color: var(--accent); }
 .alfs-app .btn-secondary:hover, .alfs-app .btn-secondary:focus { border-color: var(--accent-hover); background: var(--neutral-soft); color: var(--accent-hover); }
-.alfs-app .btn-text { padding: 0 4px; background: transparent; color: var(--accent); text-decoration: underline; }
+.alfs-app .btn-text { padding: 0; background: transparent; color: var(--accent); text-decoration: underline; }
 .alfs-app .btn-text:hover { color: var(--accent-hover); text-decoration: underline; }
-.alfs-app .btn-danger { padding: 0 4px; background: transparent; color: var(--bad); text-decoration: underline; }
+.alfs-app .btn-danger { padding: 0; background: transparent; color: var(--bad); text-decoration: underline; }
 .alfs-app .btn-danger:hover { color: #b32d2e; text-decoration: underline; }
 .alfs-app .btn-sm { min-height: 30px; padding: 0 10px; font-size: 13px; line-height: 2.15384615; }
-.alfs-app .btn-text.btn-sm, .alfs-app .btn-danger.btn-sm { padding: 0 4px; }
+.alfs-app .btn-text.btn-sm, .alfs-app .btn-danger.btn-sm { padding: 0; }
 .alfs-app .btn[disabled] { opacity: .6; cursor: default; }
 
 /* Chips, banners */
@@ -274,6 +277,14 @@
 .alfs-app .select2-container--default.select2-container--focus .select2-selection--multiple { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); outline: 0; }
 .alfs-app .select2-container--default .select2-selection--multiple .select2-selection__choice { margin-top: 4px; padding: 1px 6px; border: 1px solid #dcdcde; border-radius: var(--r-ctl); background: var(--surface-2); color: var(--ink); font-size: 13px; }
 .alfs-app .select2-container--default .select2-selection--multiple .select2-selection__choice__remove { margin-right: 4px; color: var(--ink); font-weight: 700; }
+.alfs-app .select2-container--default .select2-selection--single { height: 32px; border: 1px solid var(--line-strong); border-radius: var(--r-ctl); background: var(--surface); }
+.alfs-app .select2-container--default .select2-selection--single .select2-selection__rendered { padding: 0 24px 0 8px; color: var(--ink); font-size: 14px; line-height: 30px; }
+.alfs-app .select2-container--default .select2-selection--single .select2-selection__placeholder { color: var(--muted); }
+.alfs-app .select2-container--default .select2-selection--single .select2-selection__arrow { top: 0; right: 4px; height: 30px; }
+.alfs-app .select2-container--default.select2-container--focus .select2-selection--single,
+.alfs-app .select2-container--default.select2-container--open .select2-selection--single { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); outline: 0; }
+.alfs-app .select2-selection--multiple .select2-selection__rendered { display: block; margin: 0; padding: 0; }
+.alfs-app .select2-selection--multiple .select2-selection__rendered > li { margin-bottom: 0; }
 .alfs-app .select2-container .select2-search--inline .select2-search__field { height: 24px; min-height: 0; margin-top: 4px; color: var(--ink); font: 14px var(--font); }
 .alfs-app .select2-dropdown { z-index: 100001; overflow: hidden; border-color: var(--line-strong); border-radius: var(--r-ctl); }
 .alfs-app .select2-container--default .select2-results__option--highlighted[aria-selected] { background: var(--accent); color: #fff; }
@@ -314,6 +325,9 @@
 	.alfs-app .setting { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
 	.alfs-app .setting.is-pro.is-switch { grid-template-columns: minmax(0, 1fr); }
 	.alfs-app .setting .ctl { justify-content: flex-start; }
+	.alfs-app .check-item { align-items: center; }
+	.alfs-app .check-item input[type=checkbox] { margin-top: 0; }
+	.alfs-app .save-bar, .alfs-app form[data-alfs-pro-goals] > .card-foot { flex-wrap: nowrap; }
 }
 @media (max-width: 640px) {
 	.alfs-app .presets { grid-template-columns: minmax(0, 1fr); }

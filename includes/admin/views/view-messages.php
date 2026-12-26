@@ -2,7 +2,7 @@
 /**
  * Amount Left for Free Shipping for WooCommerce - Admin view: Messages.
  *
- * @version 3.0.0
+ * @version 3.0.4
  * @since   3.0.0
  * @author  WPFactory
  *
@@ -105,15 +105,17 @@ $alfs_text = array(
 				'chips'       => false,
 			) ) );
 		}
-		Alg_WC_Left_To_Free_Shipping_Admin::card_close(
-			'<span class="hint">' . esc_html__( 'Texts may use HTML and shortcodes. With WPML or Polylang, translate them there.', 'amount-left-free-shipping-woocommerce' ) . '</span>' .
+		Alg_WC_Left_To_Free_Shipping_Admin::card_close();
+
+		// Save bar for both cards: it stays in view while the page scrolls.
+		$alfs_save_bar = '<span class="hint">' . esc_html__( 'Texts may use HTML and shortcodes. With WPML or Polylang, translate them there.', 'amount-left-free-shipping-woocommerce' ) . '</span>' .
 			Alg_WC_Left_To_Free_Shipping_Admin::get_button( __( 'Save messages', 'amount-left-free-shipping-woocommerce' ), array(
 				'kind'  => 'primary',
 				'size'  => 'sm',
 				'type'  => 'submit',
 				'attrs' => array( 'data-alfs-save-all' => '1' ),
-			) )
-		);
+			) );
+		echo '<div class="card-foot save-bar">' . $alfs_save_bar . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_button() escapes.
 
 		$admin->form_close();
 

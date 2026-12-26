@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-26T10:53:13+00:00\n"
+"POT-Creation-Date: 2026-12-26T14:53:51+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: amount-left-free-shipping-woocommerce\n"
@@ -905,7 +905,7 @@ msgid "Checkout text size in pixels"
 msgstr ""
 
 #: includes/admin/views/view-design.php:146
-#: includes/admin/views/view-messages.php:132
+#: includes/admin/views/view-messages.php:134
 #: includes/pro/class-alg-wc-alfs-pro-suggestions.php:891
 msgid "Preview"
 msgstr ""
@@ -1010,7 +1010,7 @@ msgid "Percent of the free shipping amount."
 msgstr ""
 
 #: includes/admin/views/view-messages.php:65
-#: includes/admin/views/view-messages.php:138
+#: includes/admin/views/view-messages.php:140
 #: includes/ai/class-alg-wc-alfs-ai-messages.php:103
 #: includes/settings/class-alg-wc-alfs-settings-general.php:87
 msgid "Free shipping reached"
@@ -1058,47 +1058,47 @@ msgstr ""
 msgid "For shoppers who reached the amount but have not applied a free shipping coupon yet."
 msgstr ""
 
-#: includes/admin/views/view-messages.php:109
+#: includes/admin/views/view-messages.php:111
 msgid "Texts may use HTML and shortcodes. With WPML or Polylang, translate them there."
 msgstr ""
 
-#: includes/admin/views/view-messages.php:110
+#: includes/admin/views/view-messages.php:112
 msgid "Save messages"
 msgstr ""
 
-#: includes/admin/views/view-messages.php:122
+#: includes/admin/views/view-messages.php:124
 #: includes/admin/views/view-pro.php:35
 msgid "Goals after free shipping"
 msgstr ""
 
-#: includes/admin/views/view-messages.php:123
+#: includes/admin/views/view-messages.php:125
 msgid "Free gift at a higher total"
 msgstr ""
 
-#: includes/admin/views/view-messages.php:123
+#: includes/admin/views/view-messages.php:125
 msgid "Added to the cart automatically once the total gets there."
 msgstr ""
 
-#: includes/admin/views/view-messages.php:124
+#: includes/admin/views/view-messages.php:126
 msgid "Discount at a higher total"
 msgstr ""
 
-#: includes/admin/views/view-messages.php:124
+#: includes/admin/views/view-messages.php:126
 msgid "For example 10% off, on the same bar after free shipping."
 msgstr ""
 
-#: includes/admin/views/view-messages.php:136
+#: includes/admin/views/view-messages.php:138
 msgid "Cart below the goal"
 msgstr ""
 
-#: includes/admin/views/view-messages.php:137
+#: includes/admin/views/view-messages.php:139
 #: includes/ai/class-alg-wc-alfs-ai-messages.php:96
 #: includes/ai/class-alg-wc-alfs-ai.php:802
 msgid "Almost there"
 msgstr ""
 
 #. translators: %s: Free shipping amount.
-#: includes/admin/views/view-messages.php:158
+#: includes/admin/views/view-messages.php:160
 #, php-format
 msgid "Sample cart with free shipping from %s."
 msgstr ""
