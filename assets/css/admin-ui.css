@@ -108,7 +108,7 @@
 
 /* Save bar: the row with the save button stays in view while the page scrolls. */
 .alfs-app .save-bar,
-.alfs-app form[data-alfs-pro-goals] > .card-foot { position: sticky; z-index: 10; bottom: 0; }
+.alfs-app form[data-alfs-pro-goals] > .card-foot { position: sticky; z-index: 10; bottom: 0; flex-wrap: nowrap; }
 .alfs-app .save-bar { border: 1px solid var(--line); border-radius: var(--r-card); background: var(--surface); }
 .alfs-app .save-bar .btn, .alfs-app form[data-alfs-pro-goals] > .card-foot .btn { flex-shrink: 0; }
 
@@ -285,7 +285,7 @@
 .alfs-app .select2-container--default.select2-container--open .select2-selection--single { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); outline: 0; }
 .alfs-app .select2-selection--multiple .select2-selection__rendered { display: block; margin: 0; padding: 0; }
 .alfs-app .select2-selection--multiple .select2-selection__rendered > li { margin-bottom: 0; }
-.alfs-app .select2-container .select2-search--inline .select2-search__field { height: 24px; min-height: 0; margin-top: 4px; color: var(--ink); font: 14px var(--font); }
+.alfs-app .select2-container .select2-search--inline .select2-search__field { display: block; height: 26px; min-height: 0; margin: 0; padding: 3px 2px; color: var(--ink); font: 14px/20px var(--font); }
 .alfs-app .select2-dropdown { z-index: 100001; overflow: hidden; border-color: var(--line-strong); border-radius: var(--r-ctl); }
 .alfs-app .select2-container--default .select2-results__option--highlighted[aria-selected] { background: var(--accent); color: #fff; }
 .alfs-app .select2-container--default .select2-results__option[aria-selected=true] { background: var(--accent-soft); color: var(--ink); }
@@ -327,7 +327,6 @@
 	.alfs-app .setting .ctl { justify-content: flex-start; }
 	.alfs-app .check-item { align-items: center; }
 	.alfs-app .check-item input[type=checkbox] { margin-top: 0; }
-	.alfs-app .save-bar, .alfs-app form[data-alfs-pro-goals] > .card-foot { flex-wrap: nowrap; }
 }
 @media (max-width: 640px) {
 	.alfs-app .presets { grid-template-columns: minmax(0, 1fr); }
