@@ -232,10 +232,10 @@ class Alg_WC_Left_To_Free_Shipping_Places_Preview {
 	 */
 	function print_style() {
 		echo '<style id="alfs-places-preview">' .
-			'.alfs-pm{display:block;box-sizing:border-box;width:auto;max-width:100%;margin:8px 0;padding:10px 18px;border:3px dashed #6BBFFF;border-radius:999px;background:#EAF5FF;color:#0B4F86;' .
+			'.alfs-pm{display:block;box-sizing:border-box;width:auto;max-width:100%;margin:8px 0;padding:10px 18px;border:3px dashed #72aee6;border-radius:4px;background:#f0f6fc;color:#135e96;' .
 			'font:600 22px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-transform:none;text-align:left;cursor:pointer;white-space:normal}' .
-			'.alfs-pm:hover,.alfs-pm:focus{background:#D4EBFF;outline:0}' .
-			'.alfs-pm.is-on{background:#0B4F86;border-style:solid;border-color:#0B4F86;color:#FFFFFF}' .
+			'.alfs-pm:hover,.alfs-pm:focus{background:#c5d9ed;outline:0}' .
+			'.alfs-pm.is-on{background:#2271b1;border-style:solid;border-color:#2271b1;color:#FFFFFF}' .
 			'.alfs-pm-row td{padding:4px 0!important;border:0!important;background:none!important}' .
 			'</style>' . "\n";
 	}

@@ -154,8 +154,8 @@ if ( class_exists( 'Alg_WC_Left_To_Free_Shipping_Places_Preview' ) ) {
 		$admin->form_close();
 
 		if ( ! $settings->is_pro() ) {
-			// Free: Pro product picks as a disabled field with the Pro note.
-			Alg_WC_Left_To_Free_Shipping_Admin::card_open( __( 'Product picks', 'amount-left-free-shipping-woocommerce' ), array( 'id' => 'alfs-places-picks-pro' ) );
+			// Free: Pro product picks as a disabled field in a Pro section.
+			Alg_WC_Left_To_Free_Shipping_Admin::card_open( __( 'Product picks', 'amount-left-free-shipping-woocommerce' ), array( 'id' => 'alfs-places-picks-pro', 'pro' => true ) );
 			$admin->pro_field( __( 'Show product picks', 'amount-left-free-shipping-woocommerce' ), __( '"Add one of these to get free shipping" under the bar in the cart, picked from your best sellers.', 'amount-left-free-shipping-woocommerce' ) );
 			Alg_WC_Left_To_Free_Shipping_Admin::card_close();
 		}

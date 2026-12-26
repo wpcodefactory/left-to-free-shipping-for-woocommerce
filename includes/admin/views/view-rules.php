@@ -248,7 +248,7 @@ $alfs_methods = $admin->method_choices( $alfs_methods );
 			foreach ( $alfs_group['keys'] as $alfs_key => $alfs_def ) {
 				if ( ! $admin->has( $alfs_key ) ) {
 					if ( $settings->is_pro_only( $alfs_key ) && 0 !== strpos( $alfs_key, 'comp_' ) ) {
-						$admin->pro_field( $alfs_def[0], $alfs_def[1] ); // Free: disabled, with the Pro note.
+						$admin->pro_field( $alfs_def[0], $alfs_def[1] ); // Free: disabled, with a Pro badge.
 					}
 					continue;
 				}

@@ -18,6 +18,15 @@
 	}
 	app.classList.add( 'alfs-js' );
 
+	// Phone: the tabs are one row to swipe; bring the open one into view.
+	var tabs = app.querySelector( '.topbar .nav' );
+	var openTab = tabs ? tabs.querySelector( 'a.on' ) : null;
+	if ( openTab && tabs.scrollWidth > tabs.clientWidth ) {
+		var tabsBox = tabs.getBoundingClientRect();
+		var tabBox = openTab.getBoundingClientRect();
+		tabs.scrollLeft += ( tabBox.left - tabsBox.left ) - ( tabsBox.width - tabBox.width ) / 2;
+	}
+
 	// ------------------------------------------------------------------------------------------------------------
 	// Toast.
 	// ------------------------------------------------------------------------------------------------------------

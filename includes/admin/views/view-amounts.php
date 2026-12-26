@@ -186,7 +186,7 @@ foreach ( $alfs_types as $alfs_type => $alfs_info ) {
 		'class'       => 'alfs-group',
 	) );
 }
-// Free: the Pro groups as disabled fields with the Pro note (nothing read or saved).
+// Free: the Pro groups as disabled fields with a Pro badge (nothing read or saved).
 $admin->pro_field( __( 'Shipping methods', 'amount-left-free-shipping-woocommerce' ), __( 'A different amount for each shipping method.', 'amount-left-free-shipping-woocommerce' ), 'select', array( __( 'None', 'amount-left-free-shipping-woocommerce' ) ) );
 $admin->pro_field( __( 'Shipping classes', 'amount-left-free-shipping-woocommerce' ), __( 'For example a higher amount when the cart has bulky items.', 'amount-left-free-shipping-woocommerce' ), 'select', array( __( 'None', 'amount-left-free-shipping-woocommerce' ) ) );
 $admin->pro_field( __( 'Cart with several shipping classes', 'amount-left-free-shipping-woocommerce' ), '', 'select', array( __( 'Use the highest amount', 'amount-left-free-shipping-woocommerce' ), __( 'Use the lowest amount', 'amount-left-free-shipping-woocommerce' ) ) );

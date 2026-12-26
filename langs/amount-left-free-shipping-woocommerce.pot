@@ -2,40 +2,41 @@
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Free Shipping Bar: Amount Left for Free Shipping for WooCommerce Pro 3.0.3\n"
+"Project-Id-Version: Free Shipping Bar: Amount Left for Free Shipping for WooCommerce 3.0.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/amount-left-free-shipping-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-20T11:49:08+00:00\n"
+"POT-Creation-Date: 2026-12-26T10:53:13+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: amount-left-free-shipping-woocommerce\n"
 
 #. Plugin Name of the plugin
-#: left-to-free-shipping-for-woocommerce-pro.php
-msgid "Free Shipping Bar: Amount Left for Free Shipping for WooCommerce Pro"
+#: left-to-free-shipping-for-woocommerce.php
+#: includes/class-alg-wc-alfs.php:132
+msgid "Free Shipping Bar: Amount Left for Free Shipping for WooCommerce"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: left-to-free-shipping-for-woocommerce-pro.php
+#: left-to-free-shipping-for-woocommerce.php
 msgid "https://wpfactory.com/item/amount-left-free-shipping-woocommerce/"
 msgstr ""
 
 #. Description of the plugin
-#: left-to-free-shipping-for-woocommerce-pro.php
+#: left-to-free-shipping-for-woocommerce.php
 msgid "Show your customers the amount left for free shipping in WooCommerce."
 msgstr ""
 
 #. Author of the plugin
-#: left-to-free-shipping-for-woocommerce-pro.php
+#: left-to-free-shipping-for-woocommerce.php
 msgid "WPFactory"
 msgstr ""
 
 #. Author URI of the plugin
-#: left-to-free-shipping-for-woocommerce-pro.php
+#: left-to-free-shipping-for-woocommerce.php
 msgid "https://wpfactory.com"
 msgstr ""
 
@@ -83,78 +84,77 @@ msgstr ""
 msgid "Enter %s or more."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:142
-#: includes/admin/class-alg-wc-alfs-admin.php:143
-#: includes/admin/class-alg-wc-alfs-admin.php:507
-#: includes/admin/class-alg-wc-alfs-admin.php:512
+#: includes/admin/class-alg-wc-alfs-admin.php:147
+#: includes/admin/class-alg-wc-alfs-admin.php:148
+#: includes/admin/class-alg-wc-alfs-admin.php:513
 #: includes/admin/views/view-status.php:19
 #: includes/admin/views/view-status.php:30
 #: includes/ai/class-alg-wc-alfs-ai.php:99
 msgid "Free Shipping Bar"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:263
+#: includes/admin/class-alg-wc-alfs-admin.php:268
 #: includes/class-alg-wc-alfs.php:251
 msgid "Settings"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:306
+#: includes/admin/class-alg-wc-alfs-admin.php:311
 msgid "Status"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:307
+#: includes/admin/class-alg-wc-alfs-admin.php:312
 #: includes/admin/views/view-places.php:18
 msgid "Where to show"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:308
+#: includes/admin/class-alg-wc-alfs-admin.php:313
 #: includes/admin/views/view-messages.php:18
 msgid "Messages"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:309
+#: includes/admin/class-alg-wc-alfs-admin.php:314
 #: includes/admin/views/view-design.php:21
 msgid "Design"
 msgstr ""
 
 #. translators: %s: Section name.
-#: includes/admin/class-alg-wc-alfs-admin.php:310
+#: includes/admin/class-alg-wc-alfs-admin.php:315
 #: includes/admin/views/view-amounts.php:21
 #: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:158
 #: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:287
 msgid "Amounts"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:311
+#: includes/admin/class-alg-wc-alfs-admin.php:316
 #: includes/admin/views/view-rules.php:21
 msgid "Rules"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:337
+#: includes/admin/class-alg-wc-alfs-admin.php:342
 #: includes/admin/views/view-pro.php:20
 msgid "What Pro adds"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:416
+#: includes/admin/class-alg-wc-alfs-admin.php:421
 #: includes/class-alg-wc-alfs-design.php:758
 #: includes/pro/class-alg-wc-alfs-pro-reports.php:443
 msgid "Saved"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:417
+#: includes/admin/class-alg-wc-alfs-admin.php:422
 msgid "Saving"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:418
+#: includes/admin/class-alg-wc-alfs-admin.php:423
 msgid "Not saved"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:419
+#: includes/admin/class-alg-wc-alfs-admin.php:424
 msgid "Nothing to save"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:420
-#: includes/admin/class-alg-wc-alfs-admin.php:993
+#: includes/admin/class-alg-wc-alfs-admin.php:425
+#: includes/admin/class-alg-wc-alfs-admin.php:1020
 #: includes/admin/views/view-status.php:217
 #: includes/class-alg-wc-alfs-design.php:760
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:933
@@ -162,9 +162,9 @@ msgstr ""
 msgid "On"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:421
-#: includes/admin/class-alg-wc-alfs-admin.php:993
-#: includes/admin/class-alg-wc-alfs-admin.php:1210
+#: includes/admin/class-alg-wc-alfs-admin.php:426
+#: includes/admin/class-alg-wc-alfs-admin.php:1020
+#: includes/admin/class-alg-wc-alfs-admin.php:1256
 #: includes/admin/views/view-status.php:217
 #: includes/class-alg-wc-alfs-design.php:761
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:933
@@ -172,407 +172,434 @@ msgstr ""
 msgid "Off"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:422
+#: includes/admin/class-alg-wc-alfs-admin.php:427
 #: includes/ai/class-alg-wc-alfs-ai.php:646
 msgid "Copied"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:423
+#: includes/admin/class-alg-wc-alfs-admin.php:428
 msgid "Select the text and copy it"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:424
+#: includes/admin/class-alg-wc-alfs-admin.php:429
 msgid "Every setting is back to its default"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:425
+#: includes/admin/class-alg-wc-alfs-admin.php:430
 msgid "Something went wrong. Reload the page and try again."
 msgstr ""
 
 #. translators: %s: Contrast ratio, for example 4.5.
-#: includes/admin/class-alg-wc-alfs-admin.php:427
+#: includes/admin/class-alg-wc-alfs-admin.php:432
 #, php-format
 msgid "Text on background %s to 1: easy to read"
 msgstr ""
 
 #. translators: %s: Contrast ratio, for example 3.1.
-#: includes/admin/class-alg-wc-alfs-admin.php:429
+#: includes/admin/class-alg-wc-alfs-admin.php:434
 #, php-format
 msgid "Text on background %s to 1: hard to read, aim for 4.5 or more"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:430
+#: includes/admin/class-alg-wc-alfs-admin.php:435
 #: includes/admin/views/view-amounts.php:151
 msgid "Use the amount above"
 msgstr ""
 
 #. translators: %s: Customer group, for example "Customer, Euro (EUR)".
-#: includes/admin/class-alg-wc-alfs-admin.php:432
+#: includes/admin/class-alg-wc-alfs-admin.php:437
 #: includes/admin/views/view-amounts.php:153
 #, php-format
 msgid "Amount for %s"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:433
+#: includes/admin/class-alg-wc-alfs-admin.php:438
 #: includes/admin/views/view-amounts.php:148
 msgid "Not used now: one of its groups is not picked below"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:434
+#: includes/admin/class-alg-wc-alfs-admin.php:439
 #: includes/admin/views/view-amounts.php:161
 msgid "Remove"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:435
+#: includes/admin/class-alg-wc-alfs-admin.php:440
 #: includes/admin/views/view-amounts.php:132
 msgid "Everyone"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:437
+#: includes/admin/class-alg-wc-alfs-admin.php:442
 #: includes/admin/views/view-places.php:184
 msgid "Loading your cart page"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:438
+#: includes/admin/class-alg-wc-alfs-admin.php:443
 msgid "Loading your checkout page"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:439
+#: includes/admin/class-alg-wc-alfs-admin.php:444
 msgid "The page did not load here. Use \"Open full size\" below to see it."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:440
+#: includes/admin/class-alg-wc-alfs-admin.php:445
 msgid "Blue tags mark every place the bar can go. Click a tag to move the bar there."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:441
+#: includes/admin/class-alg-wc-alfs-admin.php:446
 msgid "Blue tags mark every place the bar can go. Click a tag to move the bar there. Places your theme leaves out are marked in the list."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:442
+#: includes/admin/class-alg-wc-alfs-admin.php:447
 msgid "No places found on this page: your theme or page builder builds its own page. Add the bar with the shortcode instead."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:443
+#: includes/admin/class-alg-wc-alfs-admin.php:448
 #: includes/admin/views/view-places.php:79
 msgid "Your cart page uses the Cart block: the bar shows in its order summary."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:444
+#: includes/admin/class-alg-wc-alfs-admin.php:449
 #: includes/admin/views/view-places.php:88
 msgid "Your checkout page uses the Checkout block: the bar shows in its order summary."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:445
+#: includes/admin/class-alg-wc-alfs-admin.php:450
 msgid "Your shop has no product the preview can use. Add a product to your cart, then open this page again."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:446
+#: includes/admin/class-alg-wc-alfs-admin.php:451
 msgid "(not on your cart page)"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:447
+#: includes/admin/class-alg-wc-alfs-admin.php:452
 msgid "(not on your checkout page)"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:448
+#: includes/admin/class-alg-wc-alfs-admin.php:453
 msgid "Shoppers do not see the bar now: this place is not on your cart page. Pick one of the blue tags."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:449
+#: includes/admin/class-alg-wc-alfs-admin.php:454
 msgid "Shoppers do not see the bar now: this place is not on your checkout page. Pick one of the blue tags."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:468
+#: includes/admin/class-alg-wc-alfs-admin.php:473
 msgid "Sorry, you are not allowed to access this page."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:509
-#: includes/admin/class-alg-wc-alfs-admin.php:517
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:982
-#: includes/pro/class-alg-wc-alfs-pro-reports.php:488
-#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:865
-msgid "PRO"
+#: includes/admin/class-alg-wc-alfs-admin.php:513
+msgid "Free Shipping Bar Pro"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:539
+#. translators: %s: Plugin version number.
+#: includes/admin/class-alg-wc-alfs-admin.php:517
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:523
+msgid "Documentation"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:524
+msgid "Support"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:527
+msgid "Free Shipping Bar sections"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:552
 msgid "Saved."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:540
+#: includes/admin/class-alg-wc-alfs-admin.php:553
 msgid "Some values were not saved. Check the fields and try again."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:541
+#: includes/admin/class-alg-wc-alfs-admin.php:554
 msgid "Every setting is back to its default."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:572
+#: includes/admin/class-alg-wc-alfs-admin.php:585
 msgid "Save changes"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:586
-#: includes/admin/class-alg-wc-alfs-admin.php:626
+#: includes/admin/class-alg-wc-alfs-admin.php:599
+#: includes/admin/class-alg-wc-alfs-admin.php:639
 #: includes/class-alg-wc-alfs-design.php:988
 msgid "Sorry, you are not allowed to change these settings."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:952
+#: includes/admin/class-alg-wc-alfs-admin.php:717
+msgid "Unlock with Pro"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:979
 msgid "Custom place (kept from your old settings)"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1036
+#: includes/admin/class-alg-wc-alfs-admin.php:1063
 msgid "Nothing to pick yet."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1058
+#: includes/admin/class-alg-wc-alfs-admin.php:1085
 #: includes/class-alg-wc-alfs-design.php:888
 msgid "Pick a colour"
 msgstr ""
 
+#: includes/admin/class-alg-wc-alfs-admin.php:1195
+msgid "Available in Free Shipping Bar Pro"
+msgstr ""
+
+#: includes/admin/class-alg-wc-alfs-admin.php:1197
+#: includes/admin/class-alg-wc-alfs-admin.php:1200
+msgid "Pro"
+msgstr ""
+
 #. translators: %s: Pro plugin name, linked.
-#: includes/admin/class-alg-wc-alfs-admin.php:1168
+#: includes/admin/class-alg-wc-alfs-admin.php:1214
 #, php-format
 msgid "You will need %s."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1170
+#: includes/admin/class-alg-wc-alfs-admin.php:1216
 msgid "Amount Left for Free Shipping Pro"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1232
+#: includes/admin/class-alg-wc-alfs-admin.php:1277
 msgid "amount left"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1233
+#: includes/admin/class-alg-wc-alfs-admin.php:1278
 msgid "free shipping from"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1234
+#: includes/admin/class-alg-wc-alfs-admin.php:1279
 msgid "cart total"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1235
+#: includes/admin/class-alg-wc-alfs-admin.php:1280
 msgid "progress bar"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1238
+#: includes/admin/class-alg-wc-alfs-admin.php:1283
 msgid "amount left, number only"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1239
+#: includes/admin/class-alg-wc-alfs-admin.php:1284
 msgid "free shipping from, number only"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1240
+#: includes/admin/class-alg-wc-alfs-admin.php:1285
 msgid "cart total, number only"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1257
+#: includes/admin/class-alg-wc-alfs-admin.php:1302
 msgid "Add to the text"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1285
+#: includes/admin/class-alg-wc-alfs-admin.php:1330
 msgid "Below the totals"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1286
+#: includes/admin/class-alg-wc-alfs-admin.php:1331
 msgid "Above the totals"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1287
+#: includes/admin/class-alg-wc-alfs-admin.php:1332
 msgid "Next to the checkout button"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1288
+#: includes/admin/class-alg-wc-alfs-admin.php:1333
 msgid "In the totals, above shipping"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1289
+#: includes/admin/class-alg-wc-alfs-admin.php:1334
 msgid "In the totals, below shipping"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1290
+#: includes/admin/class-alg-wc-alfs-admin.php:1335
 msgid "In the totals, above the order total"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1291
+#: includes/admin/class-alg-wc-alfs-admin.php:1336
 msgid "In the totals, below the order total"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1292
+#: includes/admin/class-alg-wc-alfs-admin.php:1337
 msgid "Top of the cart page"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1293
+#: includes/admin/class-alg-wc-alfs-admin.php:1338
 msgid "Above the cart items"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1294
+#: includes/admin/class-alg-wc-alfs-admin.php:1339
 msgid "In the item list, at the top"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1295
+#: includes/admin/class-alg-wc-alfs-admin.php:1340
 msgid "In the item list, after the items"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1296
+#: includes/admin/class-alg-wc-alfs-admin.php:1341
 msgid "In the item list, at the end"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1297
+#: includes/admin/class-alg-wc-alfs-admin.php:1342
 msgid "Next to the coupon field"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1298
+#: includes/admin/class-alg-wc-alfs-admin.php:1343
 msgid "Next to the \"Update cart\" button"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1299
+#: includes/admin/class-alg-wc-alfs-admin.php:1344
 msgid "Below the cart items"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1300
+#: includes/admin/class-alg-wc-alfs-admin.php:1345
 msgid "Next to the totals box"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1301
+#: includes/admin/class-alg-wc-alfs-admin.php:1346
 msgid "Bottom of the cart page"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1302
+#: includes/admin/class-alg-wc-alfs-admin.php:1347
 msgid "Above the shipping calculator"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1303
+#: includes/admin/class-alg-wc-alfs-admin.php:1348
 msgid "Below the shipping calculator"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1304
+#: includes/admin/class-alg-wc-alfs-admin.php:1349
 msgid "Only when the cart is empty"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1308
+#: includes/admin/class-alg-wc-alfs-admin.php:1353
 msgid "Bottom of the mini cart"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1309
+#: includes/admin/class-alg-wc-alfs-admin.php:1354
 msgid "Above the buttons"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1310
+#: includes/admin/class-alg-wc-alfs-admin.php:1355
 msgid "Next to the buttons"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1311
+#: includes/admin/class-alg-wc-alfs-admin.php:1356
 msgid "Below the buttons"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1312
+#: includes/admin/class-alg-wc-alfs-admin.php:1357
 msgid "Next to the subtotal"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1313
+#: includes/admin/class-alg-wc-alfs-admin.php:1358
 msgid "Top of the mini cart"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1314
+#: includes/admin/class-alg-wc-alfs-admin.php:1359
 msgid "Above the items"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1315
+#: includes/admin/class-alg-wc-alfs-admin.php:1360
 msgid "Below the items"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1319
+#: includes/admin/class-alg-wc-alfs-admin.php:1364
 msgid "Below the order summary"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1320
+#: includes/admin/class-alg-wc-alfs-admin.php:1365
 msgid "Above the order summary"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1321
+#: includes/admin/class-alg-wc-alfs-admin.php:1366
 msgid "In the order summary, above shipping"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1322
+#: includes/admin/class-alg-wc-alfs-admin.php:1367
 msgid "In the order summary, below shipping"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1323
+#: includes/admin/class-alg-wc-alfs-admin.php:1368
 msgid "Inside the order summary"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1324
+#: includes/admin/class-alg-wc-alfs-admin.php:1369
 msgid "Above the \"Place order\" button"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1325
+#: includes/admin/class-alg-wc-alfs-admin.php:1370
 msgid "Below the \"Place order\" button"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1326
+#: includes/admin/class-alg-wc-alfs-admin.php:1371
 msgid "Top of the checkout page"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1327
+#: includes/admin/class-alg-wc-alfs-admin.php:1372
 msgid "Above the address fields"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1328
+#: includes/admin/class-alg-wc-alfs-admin.php:1373
 msgid "With the billing address"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1329
+#: includes/admin/class-alg-wc-alfs-admin.php:1374
 msgid "With the shipping address"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1330
+#: includes/admin/class-alg-wc-alfs-admin.php:1375
 msgid "Below the address fields"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1331
+#: includes/admin/class-alg-wc-alfs-admin.php:1376
 msgid "Bottom of the checkout page"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1335
+#: includes/admin/class-alg-wc-alfs-admin.php:1380
 msgid "After WooCommerce's message"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1336
+#: includes/admin/class-alg-wc-alfs-admin.php:1381
 msgid "Before WooCommerce's message"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1340
+#: includes/admin/class-alg-wc-alfs-admin.php:1385
 #: includes/settings/class-alg-wc-alfs-settings-store-notice.php:159
 msgid "Top"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1341
+#: includes/admin/class-alg-wc-alfs-admin.php:1386
 #: includes/settings/class-alg-wc-alfs-settings-store-notice.php:158
 msgid "Bottom"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1377
+#: includes/admin/class-alg-wc-alfs-admin.php:1422
 msgid "More places"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1420
+#: includes/admin/class-alg-wc-alfs-admin.php:1465
 msgid "(Checkout block)"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1422
+#: includes/admin/class-alg-wc-alfs-admin.php:1467
 msgid "(classic checkout)"
 msgstr ""
 
 #. translators: %s: Top or Bottom.
-#: includes/admin/class-alg-wc-alfs-admin.php:1457
+#: includes/admin/class-alg-wc-alfs-admin.php:1502
 #, php-format
 msgid "%s of every page"
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin.php:1460
+#: includes/admin/class-alg-wc-alfs-admin.php:1505
 msgid "Custom place"
 msgstr ""
 
@@ -2586,10 +2613,6 @@ msgstr ""
 msgid "Left for Free Shipping"
 msgstr ""
 
-#: includes/class-alg-wc-alfs.php:132
-msgid "Free Shipping Bar: Amount Left for Free Shipping for WooCommerce"
-msgstr ""
-
 #: includes/class-alg-wc-alfs.php:254
 msgid "Go Pro"
 msgstr ""
@@ -2744,6 +2767,12 @@ msgstr ""
 
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:962
 msgid "10% off"
+msgstr ""
+
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:982
+#: includes/pro/class-alg-wc-alfs-pro-reports.php:488
+#: includes/pro/class-alg-wc-alfs-pro-suggestions.php:865
+msgid "PRO"
 msgstr ""
 
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:983

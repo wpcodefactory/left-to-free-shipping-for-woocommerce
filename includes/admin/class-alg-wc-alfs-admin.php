@@ -43,6 +43,11 @@ class Alg_WC_Left_To_Free_Shipping_Admin {
 	const CAP = 'manage_woocommerce';
 
 	/**
+	 * Pro page (the Pro badges and "Unlock with Pro" link here).
+	 */
+	const PRO_URL = 'https://wpfactory.com/item/amount-left-free-shipping-woocommerce/';
+
+	/**
 	 * Page hook suffix.
 	 *
 	 * @var string
@@ -499,28 +504,36 @@ class Alg_WC_Left_To_Free_Shipping_Admin {
 	 * @param string $view  Current view.
 	 */
 	function render_topbar( $views, $view ) {
+		$pro = $this->settings->is_pro();
 		?>
 		<header class="topbar">
-			<div class="left">
+			<div class="topbar-row">
+				<img class="brand-mark" src="<?php echo esc_url( alg_wc_left_to_free_shipping()->plugin_url() . '/assets/img/icon.svg' ); ?>" width="40" height="40" alt="">
 				<div class="brand">
-					<img class="brand-mark" src="<?php echo esc_url( alg_wc_left_to_free_shipping()->plugin_url() . '/assets/img/icon.svg' ); ?>" width="32" height="32" alt="">
-					<span><?php esc_html_e( 'Free Shipping Bar', 'amount-left-free-shipping-woocommerce' ); ?></span>
-					<?php if ( $this->settings->is_pro() ) : ?>
-						<span class="edition"><?php esc_html_e( 'PRO', 'amount-left-free-shipping-woocommerce' ); ?></span>
-					<?php endif; ?>
+					<span class="brand-name"><?php echo esc_html( $pro ? __( 'Free Shipping Bar Pro', 'amount-left-free-shipping-woocommerce' ) : __( 'Free Shipping Bar', 'amount-left-free-shipping-woocommerce' ) ); ?></span>
+					<span class="brand-version">
+						<?php
+						/* translators: %s: Plugin version number. */
+						echo esc_html( sprintf( __( 'Version %s', 'amount-left-free-shipping-woocommerce' ), alg_wc_left_to_free_shipping()->version ) );
+						?>
+					</span>
 				</div>
-				<nav class="nav" aria-label="<?php esc_attr_e( 'Free Shipping Bar', 'amount-left-free-shipping-woocommerce' ); ?>">
-					<?php foreach ( $views as $id => $v ) : ?>
-						<a href="<?php echo esc_url( $this->url( $id ) ); ?>"<?php echo ( $id === $view ? ' class="on" aria-current="page"' : '' ); ?>>
-							<?php echo esc_html( $v['label'] ); ?>
-							<?php if ( ! empty( $v['pro'] ) ) : ?>
-								<span class="pro"><?php esc_html_e( 'PRO', 'amount-left-free-shipping-woocommerce' ); ?></span>
-							<?php endif; ?>
-						</a>
-					<?php endforeach; ?>
-				</nav>
+				<div class="top-right">
+					<?php do_action( 'alg_wc_alfs_admin_header_right' ); ?>
+					<a href="https://wpfactory.com/docs/amount-left-free-shipping-woocommerce/" target="_blank" rel="noopener"><?php esc_html_e( 'Documentation', 'amount-left-free-shipping-woocommerce' ); ?></a>
+					<a href="https://wpfactory.com/contact-us/" target="_blank" rel="noopener"><?php esc_html_e( 'Support', 'amount-left-free-shipping-woocommerce' ); ?></a>
+				</div>
 			</div>
-			<div class="top-right"><?php do_action( 'alg_wc_alfs_admin_header_right' ); ?></div>
+			<nav class="nav" aria-label="<?php esc_attr_e( 'Free Shipping Bar sections', 'amount-left-free-shipping-woocommerce' ); ?>">
+				<?php foreach ( $views as $id => $v ) : ?>
+					<a href="<?php echo esc_url( $this->url( $id ) ); ?>"<?php echo ( $id === $view ? ' class="on" aria-current="page"' : '' ); ?>>
+						<?php echo esc_html( $v['label'] ); ?>
+						<?php if ( ! empty( $v['pro'] ) && ! $pro ) : ?>
+							<?php echo self::pro_badge( false ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in pro_badge(). ?>
+						<?php endif; ?>
+					</a>
+				<?php endforeach; ?>
+			</nav>
 		</header>
 		<?php
 	}
@@ -684,7 +697,8 @@ class Alg_WC_Left_To_Free_Shipping_Admin {
 	 * @param string $title Card title (plain text) or ''.
 	 * @param array  $args  id, class, actions (HTML for the head's right side, escaped by the caller), tag (section|div),
 	 *                      collapsed (bool: a closed details element), chip (array( text, ok|warn|bad|info|neutral )),
-	 *                      attrs (array of extra attributes), hidden (bool).
+	 *                      attrs (array of extra attributes), hidden (bool), pro (bool: a section that is all Pro, in free:
+	 *                      tinted, with a Pro badge and an "Unlock with Pro" button).
 	 */
 	public static function card_open( $title = '', $args = array() ) {
 		$args = wp_parse_args( $args, array(
@@ -696,7 +710,20 @@ class Alg_WC_Left_To_Free_Shipping_Admin {
 			'chip'      => array(),
 			'attrs'     => array(),
 			'hidden'    => false,
+			'pro'       => false,
 		) );
+		if ( $args['pro'] ) {
+			$args['class']  .= ' is-pro';
+			$args['actions'] = self::get_button( __( 'Unlock with Pro', 'amount-left-free-shipping-woocommerce' ), array(
+				'kind'  => 'secondary',
+				'size'  => 'sm',
+				'href'  => self::PRO_URL,
+				'attrs' => array(
+					'target' => '_blank',
+					'rel'    => 'noopener',
+				),
+			) ) . $args['actions'];
+		}
 		$extra = self::attrs( $args['attrs'] ) . ( $args['hidden'] ? ' hidden' : '' );
 		$tag  = ( in_array( $args['tag'], array( 'section', 'div' ), true ) ? $args['tag'] : 'section' );
 		$id   = ( '' !== $args['id'] ? $args['id'] : self::uid( 'alfs-card' ) );
@@ -711,7 +738,7 @@ class Alg_WC_Left_To_Free_Shipping_Admin {
 		if ( '' !== $title || '' !== $args['actions'] || ! empty( $args['chip'] ) ) {
 			echo '<div class="card-head">';
 			if ( '' !== $title ) {
-				echo '<h2 class="card-title" id="' . esc_attr( $id ) . '-title">' . esc_html( $title ) . '</h2>';
+				echo '<h2 class="card-title" id="' . esc_attr( $id ) . '-title">' . esc_html( $title ) . ( $args['pro'] ? self::pro_badge( false ) : '' ) . '</h2>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in pro_badge().
 			}
 			if ( ! empty( $args['chip'] ) ) {
 				echo self::chip( $args['chip'][0], ( isset( $args['chip'][1] ) ? $args['chip'][1] : 'neutral' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in chip().
@@ -1155,6 +1182,25 @@ class Alg_WC_Left_To_Free_Shipping_Admin {
 	}
 
 	/**
+	 * pro_badge.
+	 *
+	 * @version 3.0.4
+	 * @since   3.0.4
+	 *
+	 * @param bool $link True for a link to the Pro page (on an option), false for a plain badge (in a title or a tab).
+	 *
+	 * @return string The "Pro" badge (escaped).
+	 */
+	public static function pro_badge( $link = true ) {
+		$label = __( 'Available in Free Shipping Bar Pro', 'amount-left-free-shipping-woocommerce' );
+		if ( ! $link ) {
+			return '<span class="pro-badge" title="' . esc_attr( $label ) . '">' . esc_html__( 'Pro', 'amount-left-free-shipping-woocommerce' ) . '</span>';
+		}
+		return '<a class="pro-badge" href="' . esc_url( self::PRO_URL ) . '" target="_blank" rel="noopener" aria-label="' . esc_attr( $label ) . '">' .
+			esc_html__( 'Pro', 'amount-left-free-shipping-woocommerce' ) . '</a>';
+	}
+
+	/**
 	 * pro_note.
 	 *
 	 * @version 3.0.3
@@ -1209,11 +1255,10 @@ class Alg_WC_Left_To_Free_Shipping_Admin {
 				$html = '<label class="toggle"><input type="checkbox" class="toggle-input" role="switch" id="' . esc_attr( $id ) . '" disabled aria-labelledby="' . esc_attr( $id ) . '-t">' .
 					'<span class="switch" aria-hidden="true"></span><span class="state" aria-hidden="true">' . esc_html__( 'Off', 'amount-left-free-shipping-woocommerce' ) . '</span></label>';
 		}
-		echo '<div class="setting is-pro' . ( in_array( $control, array( 'select', 'checks' ), true ) ? '' : ' is-switch' ) . '"><div><span class="setting-title" id="' . esc_attr( $id ) . '-t">' . esc_html( $label ) . '</span>';
+		echo '<div class="setting is-pro' . ( in_array( $control, array( 'select', 'checks' ), true ) ? '' : ' is-switch' ) . '"><div><span class="setting-title" id="' . esc_attr( $id ) . '-t">' . esc_html( $label ) . self::pro_badge() . '</span>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in pro_badge().
 		if ( '' !== $hint ) {
 			echo '<div class="hint">' . esc_html( $hint ) . '</div>';
 		}
-		echo '<div class="hint">' . self::pro_note() . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in pro_note().
 		echo '</div><div class="ctl">' . $html . '</div></div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts.
 	}
 
