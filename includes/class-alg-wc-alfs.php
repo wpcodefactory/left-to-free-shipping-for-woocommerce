@@ -28,7 +28,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping' ) ) :
 		 * @var   string
 		 * @since 1.0.0
 		 */
-		public $version = '3.0.3';
+		public $version = '3.0.4';
 
 		/**
 		 * @var   Alg_WC_Left_To_Free_Shipping The single instance of the class
