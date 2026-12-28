@@ -2,7 +2,7 @@
 /**
  * Amount Left for Free Shipping for WooCommerce - Advanced Section Settings
  *
- * @version 2.5.6
+ * @version 3.0.5
  * @since   2.1.5
  * @author  WPFactory
  */
@@ -28,7 +28,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Settings_Advanced' ) ) :
 		/**
 		 * get_settings.
 		 *
-		 * @version 2.5.6
+		 * @version 3.0.5
 		 * @since   2.1.5
 		 */
 		function get_settings() {
@@ -48,7 +48,7 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Settings_Advanced' ) ) :
 				array(
 					'title'    => __( 'Check for alternative free shipping', 'amount-left-free-shipping-woocommerce' ),
 					'desc'     => __( 'Check for already available alternative (i.e. not requiring minimum order amount) free shipping methods.', 'amount-left-free-shipping-woocommerce' ),
-					'desc_tip' => __( 'No text will be outputted in this case.', 'amount-left-free-shipping-woocommerce' ),
+					'desc_tip' => __( 'Shoppers see the "free shipping reached" text in this case.', 'amount-left-free-shipping-woocommerce' ),
 					'id'       => 'alg_wc_left_to_free_shipping_check_free_shipping',
 					'default'  => 'no',
 					'type'     => 'checkbox',

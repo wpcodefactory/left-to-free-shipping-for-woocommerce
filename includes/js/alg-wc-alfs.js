@@ -1,7 +1,7 @@
 /**
  * Amount Left for Free Shipping for WooCommerce - JS.
  *
- * @version 2.2.4
+ * @version 3.0.5
  * @since   1.5.0
  * @author  WPFactory
  */
@@ -50,10 +50,13 @@ jQuery(function () {
 	/**
 	 * get_left_to_free_shipping_closing_and_animation.
 	 *
-	 * @version 2.1.5
+	 * @version 3.0.5
 	 * @since   2.1.5
 	 */
 	function get_left_to_free_shipping_closing_and_animation() {
+		if ('' === jQuery('#alg-wc-alfs-store-notice').text().trim()) {
+			return; // Nothing to say: do not show an empty sticky bar.
+		}
 		if (0 != alg_wc_alfs_object.store_notice_hide_ms) {
 			if (alg_wc_alfs_store_notice_timeout_handle) {
 				clearTimeout(alg_wc_alfs_store_notice_timeout_handle);
@@ -75,7 +78,7 @@ jQuery(function () {
 	/**
 	 * get_left_to_free_shipping_ajax.
 	 *
-	 * @version 2.1.5
+	 * @version 3.0.5
 	 * @since   1.5.0
 	 * @todo    [maybe] `dataType: "html"`?
 	 */
@@ -92,12 +95,18 @@ jQuery(function () {
 				context: this,
 				success: function (response) {
 					if ('' != response) {
+						// Only the sticky bar's own message shows or hides the sticky bar.
+						var in_store_notice = jQuery(this).closest('#alg-wc-alfs-store-notice').length > 0;
 						if ('{{{ALG_WC_ALFS_HIDE}}}' === response) {
 							jQuery(this).html('');
-							jQuery('#alg-wc-alfs-store-notice').hide();
+							if (in_store_notice) {
+								jQuery('#alg-wc-alfs-store-notice').hide();
+							}
 						} else {
-							get_left_to_free_shipping_closing_and_animation();
 							jQuery(this).html(response);
+							if (in_store_notice) {
+								get_left_to_free_shipping_closing_and_animation();
+							}
 						}
 					}
 				},

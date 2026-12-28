@@ -14,6 +14,15 @@ if ( ! class_exists( 'Alg_WC_Left_To_Free_Shipping_Core' ) ) :
 class Alg_WC_Left_To_Free_Shipping_Core {
 
 	/**
+	 * Rates WooCommerce is calculating right now (while `hide_shipping_methods()` runs), else null.
+	 *
+	 * @since 3.0.5
+	 *
+	 * @var array|null
+	 */
+	protected $rates_in_progress = null;
+
+	/**
 	 * Constructor.
 	 *
 	 * @version 2.5.6
@@ -103,7 +112,7 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 	/**
 	 * hide_notification_by_disabled_shipping_method.
 	 *
-	 * @version 2.2.3
+	 * @version 3.0.5
 	 * @since   2.2.3
 	 *
 	 * @param $validation
@@ -111,6 +120,9 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 	 * @return bool
 	 */
 	function hide_notification_by_disabled_shipping_method( $validation ) {
+		if ( ! $validation ) {
+			return $validation; // Another rule already hides the bar.
+		}
 		if (
 			! empty( $shipping_methods = get_option( 'alg_wc_left_to_free_shipping_hide_by_disabled_shipping_method', array( 'free_shipping' ) ) ) &&
 			! empty( $shipping_packages = WC()->cart->get_shipping_packages() ) &&
@@ -206,7 +218,7 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 	/**
 	 * Hide shipping methods when free shipping is available.
 	 *
-	 * @version 2.4.2
+	 * @version 3.0.5
 	 * @since   2.1.7
 	 *
 	 * @param $packages
@@ -214,13 +226,18 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 	 * @return mixed
 	 */
 	function hide_shipping_methods( $packages ) {
+		if ( 'yes' !== get_option( 'alg_wc_left_to_free_shipping_hide_shipping_methods', 'no' ) ) {
+			return $packages;
+		}
+		$this->rates_in_progress = ( is_array( $packages ) ? $packages : null );
+		$text                    = $this->get_left_to_free_shipping( array(
+			'min_cart_amount'    => 0,
+			'is_ajax_response'   => false,
+			'free_delivery_text' => 'free-shipping-reached',
+		) );
+		$this->rates_in_progress = null;
 		if (
-			'yes' === get_option( 'alg_wc_left_to_free_shipping_hide_shipping_methods', 'no' ) &&
-			'free-shipping-reached' === $this->get_left_to_free_shipping( array(
-				'min_cart_amount'    => 0,
-				'is_ajax_response'   => false,
-				'free_delivery_text' => 'free-shipping-reached',
-			) ) &&
+			'free-shipping-reached' === $text &&
 			! empty( $free_shipping_package = array_filter( $packages, function ( WC_Shipping_Rate $shipping_rate ) {
 				$visible_shipping_methods_ids = get_option( 'alg_wc_left_to_free_shipping_visible_shipping_methods_on_hide', alg_wc_left_to_free_shipping_get_visible_shipping_methods_on_hide_default() );
 				if ( ! empty( $visible_shipping_methods_ids ) ) {
@@ -240,7 +257,7 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 	/**
 	 * handle_manual_min_amount_special_value_minus_one.
 	 *
-	 * @version 2.1.1
+	 * @version 3.0.5
 	 * @since   2.1.1
 	 *
 	 * @param $validation
@@ -249,7 +266,7 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 	 * @return bool
 	 */
 	function handle_manual_min_amount_special_value_minus_one( $validation, $args ) {
-		if ( 'hide_amount_left' === get_option( 'alg_wc_left_to_free_shipping_sv_minusone', 'alg_wc_left_to_free_shipping_sv_minusone' ) ) {
+		if ( 'hide_amount_left' === get_option( 'alg_wc_left_to_free_shipping_sv_minusone', 'hide_amount_left' ) ) {
 			$min_free_shipping_amount = (float) $args['min_free_shipping_amount'];
 			if ( - 1 == $min_free_shipping_amount ) {
 				$validation = false;
@@ -385,7 +402,7 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 	/*
 	 * get_cart_total.
 	 *
-	 * @version 2.5.6
+	 * @version 3.0.5
 	 * @since   1.4.0
 	 * @see     `WC_Shipping_Free_Shipping::is_available()` (/woocommerce/includes/shipping/free-shipping/class-wc-shipping-free-shipping.php)
 	 */
@@ -403,7 +420,8 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 			$cart_total_function = 'get_displayed_subtotal';
 		}
 		$total = (float) call_user_func_array( array( WC()->cart, $cart_total_function ), $cart_total_params[ $cart_total_function ] );
-		if ( 'yes' === get_option( 'alg_wc_left_to_free_shipping_include_discounts', 'yes' ) ) {
+		// Only the displayed subtotal still has the coupon discounts in it; the other two totals are already without them.
+		if ( 'get_displayed_subtotal' === $cart_total_function && 'yes' === get_option( 'alg_wc_left_to_free_shipping_include_discounts', 'yes' ) ) {
 			if ( WC()->cart->display_prices_including_tax() ) {
 				$total = round( $total - (float)( WC()->cart->get_discount_total() + WC()->cart->get_discount_tax() ), wc_get_price_decimals() );
 			} else {
@@ -627,7 +645,7 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 	/*
 	 * get_min_free_shipping_amount.
 	 *
-	 * @version 2.2.0
+	 * @version 3.0.5
 	 * @since   1.4.0
 	 * @todo    [next] `either`: should check for coupon (e.g. coupon not applied: "Or a coupon";            coupon applied: "You have free delivery!")
 	 * @todo    [next] `both`:   should check for coupon (e.g. coupon not applied: "You also need a coupon"; coupon applied: "You have free delivery!")
@@ -671,6 +689,8 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 		$found_free_shipping_method           = ( 0 != $min_free_shipping_amount );
 		$checked_zone_methods                 = false;
 		$free_shipping_requires               = '';
+		$found_coupon_only                    = false;
+		$found_free_for_all                   = false;
 		if (
 			0 == $min_free_shipping_amount &&
 			function_exists( 'WC' ) && ( $wc_shipping = WC()->shipping ) && ( $wc_cart = WC()->cart ) &&
@@ -694,10 +714,15 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 						if ( ! $do_check_for_available_free_shipping ) {
 							break;
 						}
-					} elseif ( $do_check_for_available_free_shipping ) {
-						$is_available             = true;
-						$min_free_shipping_amount = 0;
-						break;
+					} elseif ( 'coupon' === $shipping_method->requires && ! $this->has_free_shipping_coupon() ) {
+						$found_coupon_only = true; // Not free until the shopper applies the coupon.
+					} else {
+						$found_free_for_all = true;
+						if ( $do_check_for_available_free_shipping ) {
+							$is_available             = true;
+							$min_free_shipping_amount = 0;
+							break;
+						}
 					}
 				}
 			}
@@ -709,7 +734,30 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 		if ( 'both' === $free_shipping_requires && ! $is_available && ! $this->has_other_free_shipping() ) {
 			$result['needs_coupon'] = true; // COMPAT IC6: free shipping needs a coupon and the amount; the amount alone is not "free delivery".
 		}
+		if ( $found_coupon_only && ! $found_free_for_all && ! $is_available && 0 == $min_free_shipping_amount && ! $this->has_other_free_shipping() ) {
+			$result['coupon_only'] = true; // COMPAT IC8: free shipping only with a coupon, and none is applied: no amount to count to and nothing free yet.
+		}
 		return $result;
+	}
+
+	/**
+	 * has_free_shipping_coupon.
+	 *
+	 * @version 3.0.5
+	 * @since   3.0.5
+	 *
+	 * @return bool True when a coupon that grants free shipping is applied.
+	 */
+	function has_free_shipping_coupon() {
+		if ( ! function_exists( 'WC' ) || ! WC()->cart ) {
+			return false;
+		}
+		foreach ( WC()->cart->get_coupons() as $coupon ) {
+			if ( $coupon->get_free_shipping() ) {
+				return true;
+			}
+		}
+		return false;
 	}
 
 	/**
@@ -718,7 +766,7 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 	 * Free shipping that does not come from a Free shipping method: a 0-cost rate of another method (table rate,
 	 * Flexible Shipping and similar, but never local pickup) or an applied coupon that grants free shipping.
 	 *
-	 * @version 3.0.0
+	 * @version 3.0.5
 	 * @since   3.0.0
 	 *
 	 * @return bool
@@ -727,17 +775,18 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 		if ( ! function_exists( 'WC' ) || ! WC()->cart ) {
 			return true; // Unknown: keep the 2.5.7 behaviour.
 		}
-		foreach ( WC()->cart->get_coupons() as $coupon ) {
-			if ( $coupon->get_free_shipping() ) {
-				return true;
-			}
+		if ( $this->has_free_shipping_coupon() ) {
+			return true;
 		}
-		$packages = WC()->shipping()->get_packages();
+		$packages = ( null !== $this->rates_in_progress ? array( array( 'rates' => $this->rates_in_progress ) ) : WC()->shipping()->get_packages() );
 		if ( empty( $packages ) ) {
-			return true; // Rates not calculated yet: keep the 2.5.7 behaviour.
+			$packages = $this->get_last_packages();
+		}
+		if ( empty( $packages ) ) {
+			return $this->may_zone_have_other_free_shipping(); // Nothing calculated for this cart yet.
 		}
 		foreach ( $packages as $package ) {
-			foreach ( ( isset( $package['rates'] ) ? $package['rates'] : array() ) as $rate ) {
+			foreach ( ( isset( $package['rates'] ) && is_array( $package['rates'] ) ? $package['rates'] : array() ) as $rate ) {
 				if (
 					$rate instanceof WC_Shipping_Rate &&
 					! in_array( $rate->get_method_id(), array( 'local_pickup', 'pickup_location', 'legacy_local_pickup' ), true ) &&
@@ -746,6 +795,67 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 					return true;
 				}
 			}
+		}
+		return false;
+	}
+
+	/**
+	 * get_last_packages.
+	 *
+	 * Outside the cart and the checkout WooCommerce does not load the shipping rates. It keeps the ones of this cart in the
+	 * session, from the last time the cart changed.
+	 *
+	 * @version 3.0.5
+	 * @since   3.0.5
+	 *
+	 * @return array Packages with their rates, empty when there are none.
+	 */
+	protected function get_last_packages() {
+		$packages = array();
+		if ( ! WC()->session || WC()->cart->is_empty() ) {
+			return $packages;
+		}
+		foreach ( array_keys( WC()->cart->get_shipping_packages() ) as $key ) {
+			$stored = WC()->session->get( 'shipping_for_package_' . $key );
+			if ( is_array( $stored ) && isset( $stored['rates'] ) && is_array( $stored['rates'] ) ) {
+				$packages[ $key ] = array( 'rates' => $stored['rates'] );
+			}
+		}
+		return $packages;
+	}
+
+	/**
+	 * may_zone_have_other_free_shipping.
+	 *
+	 * Used before any rate is calculated (for example an empty cart). Free shipping methods, local pickup and a Flat rate with
+	 * a cost give nothing free; a Flat rate of 0 does, and methods of other plugins might.
+	 *
+	 * @version 3.0.5
+	 * @since   3.0.5
+	 *
+	 * @return bool
+	 */
+	protected function may_zone_have_other_free_shipping() {
+		$packages = WC()->cart->get_shipping_packages();
+		if ( empty( $packages ) ) {
+			return true;
+		}
+		foreach ( WC()->shipping()->load_shipping_methods( reset( $packages ) ) as $method ) {
+			if (
+				'yes' !== $method->enabled ||
+				( $method->supports( 'shipping-zones' ) && ! $method->instance_id ) ||
+				$method instanceof WC_Shipping_Free_Shipping ||
+				in_array( $method->id, array( 'local_pickup', 'pickup_location', 'legacy_local_pickup' ), true )
+			) {
+				continue;
+			}
+			if ( 'flat_rate' === $method->id ) {
+				$cost = str_replace( ',', '.', trim( (string) $method->get_option( 'cost' ) ) );
+				if ( '' !== $cost && ( ! is_numeric( $cost ) || 0 != (float) $cost ) ) {
+					continue;
+				}
+			}
+			return true;
 		}
 		return false;
 	}
@@ -792,7 +902,7 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 	/*
 	 * get_left_to_free_shipping.
 	 *
-	 * @version 2.5.2
+	 * @version 3.0.5
 	 * @since   1.0.0
 	 * @return  string
 	 * @todo    [next] `$empty_cart_text` as function optional param (similar as `$free_delivery_text`)
@@ -810,7 +920,9 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 			'is_ajax_response'              => false,
 			'min_cart_amount'               => get_option( 'alg_wc_left_to_free_shipping_min_cart_amount', 0 )
 		) );
+		$own_min_amount = $args['min_free_shipping_amount'];
 		$args = apply_filters( 'alg_wc_get_left_to_free_shipping_args', $args );
+		$args['own_min_free_shipping_amount'] = $own_min_amount; // As asked for (shortcode or function), so the live refresh keeps it.
 		$min_free_shipping_amount_data = array( 'amount' => $args['min_free_shipping_amount'], 'is_available' => false ); // AUDIT M2: set when a minimum is passed in.
 		if ( 0 == $args['min_free_shipping_amount'] ) {
 			$min_free_shipping_amount_data = $this->get_min_free_shipping_amount();
@@ -861,7 +973,9 @@ class Alg_WC_Left_To_Free_Shipping_Core {
 			);
 
 			// Content
-			if ( ! empty( $min_free_shipping_amount_data['no_free_shipping'] ) ) {
+			if ( ! empty( $min_free_shipping_amount_data['coupon_only'] ) && ! $this->check_cart_free_shipping() ) {
+				return null; // COMPAT IC8: free shipping needs a coupon that is not applied yet.
+			} elseif ( ! empty( $min_free_shipping_amount_data['no_free_shipping'] ) ) {
 				// COMPAT IC2: the shopper's zone has nothing free. Show the merchant's text for this case, or nothing.
 				$result = wp_kses_post( (string) get_option( 'alg_wc_left_to_free_shipping_info_content_no_free_shipping', '' ) );
 				if ( '' === $result ) {

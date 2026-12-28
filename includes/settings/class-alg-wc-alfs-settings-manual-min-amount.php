@@ -2,7 +2,7 @@
 /**
  * Amount Left for Free Shipping for WooCommerce - Manual Min Amount Section Settings.
  *
- * @version 2.5.6
+ * @version 3.0.5
  * @since   1.9.0
  * @author  WPFactory
  */
@@ -108,14 +108,14 @@ class Alg_WC_Left_To_Free_Shipping_Settings_Manual_Min_Amount extends Alg_WC_Lef
 	 * @todo    [maybe] `'min' => -1` (i.e. no min amount)
 	 */
 	function get_amount_atts() {
-		$min = 'disable' !== get_option( 'alg_wc_left_to_free_shipping_sv_minusone', 'alg_wc_left_to_free_shipping_sv_minusone' ) ? -1 : 0;
+		$min = 'disable' !== get_option( 'alg_wc_left_to_free_shipping_sv_minusone', 'hide_amount_left' ) ? -1 : 0;
 		return array( 'min' => $min, 'step' => 0.000001 );
 	}
 
 	/**
 	 * get_settings.
 	 *
-	 * @version 2.5.6
+	 * @version 3.0.5
 	 * @since   1.9.0
 	 * @todo    [next] currency: conversion (i.e. exchange rates) (manual and automatic)
 	 * @todo    [next] rename `alg_wc_left_to_free_shipping_mma_roles_val` to e.g. `alg_wc_left_to_free_shipping_mma_amounts`

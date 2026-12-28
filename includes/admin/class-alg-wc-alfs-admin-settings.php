@@ -244,10 +244,6 @@ class Alg_WC_Left_To_Free_Shipping_Admin_Settings {
 			'info_content_no_free_shipping' => array( 'type' => 'html', 'default' => '', 'textarea' => true, 'section' => 'messages' ),
 			'info_content_coupon_needed'    => array( 'type' => 'html', 'default' => __( 'Add your free shipping coupon to get free delivery.', 'amount-left-free-shipping-woocommerce' ), 'textarea' => true, 'section' => 'messages' ),
 		);
-		// The engine reads -1 as "do nothing" until this is saved, whatever the old settings array claims.
-		if ( isset( $fields['sv_minusone'] ) ) {
-			$fields['sv_minusone']['default'] = 'disable';
-		}
 		/**
 		 * New option keys the admin screen may save: key (without prefix) => array( 'type' => 'yesno' | 'text' | 'html' |
 		 * 'number' | 'select' | 'multiselect' | 'color', 'default' => ..., 'choices' => array() ).

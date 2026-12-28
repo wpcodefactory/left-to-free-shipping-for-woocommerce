@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Free Shipping Bar: Amount Left for Free Shipping for WooCommerce 3.0.4\n"
+"Project-Id-Version: Free Shipping Bar: Amount Left for Free Shipping for WooCommerce 3.0.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/amount-left-free-shipping-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-26T19:11:50+00:00\n"
+"POT-Creation-Date: 2026-12-28T06:28:23+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: amount-left-free-shipping-woocommerce\n"
@@ -53,33 +53,33 @@ msgid "Use the lowest amount"
 msgstr ""
 
 #: includes/admin/class-alg-wc-alfs-admin-settings.php:245
-#: includes/class-alg-wc-alfs-core.php:477
+#: includes/class-alg-wc-alfs-core.php:495
 msgid "Add your free shipping coupon to get free delivery."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin-settings.php:374
-#: includes/admin/class-alg-wc-alfs-admin-settings.php:386
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:370
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:382
 msgid "This setting cannot be changed here."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin-settings.php:378
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:374
 msgid "This amount cannot be saved."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin-settings.php:406
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:402
 msgid "Pick one of the listed choices."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin-settings.php:427
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:423
 msgid "Use a colour like #1F7A43."
 msgstr ""
 
-#: includes/admin/class-alg-wc-alfs-admin-settings.php:455
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:451
 msgid "Enter a number."
 msgstr ""
 
 #. translators: %s: Lowest allowed number.
-#: includes/admin/class-alg-wc-alfs-admin-settings.php:459
+#: includes/admin/class-alg-wc-alfs-admin-settings.php:455
 #, php-format
 msgid "Enter %s or more."
 msgstr ""
@@ -157,7 +157,7 @@ msgstr ""
 #: includes/admin/class-alg-wc-alfs-admin.php:1020
 #: includes/admin/views/view-status.php:217
 #: includes/class-alg-wc-alfs-design.php:760
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:933
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:938
 #: includes/pro/class-alg-wc-alfs-pro-reports.php:445
 msgid "On"
 msgstr ""
@@ -167,7 +167,7 @@ msgstr ""
 #: includes/admin/class-alg-wc-alfs-admin.php:1256
 #: includes/admin/views/view-status.php:217
 #: includes/class-alg-wc-alfs-design.php:761
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:933
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:938
 #: includes/pro/class-alg-wc-alfs-pro-reports.php:446
 msgid "Off"
 msgstr ""
@@ -616,24 +616,24 @@ msgid "Customer roles"
 msgstr ""
 
 #: includes/admin/views/view-amounts.php:30
-#: includes/class-alg-wc-alfs-core.php:489
+#: includes/class-alg-wc-alfs-core.php:507
 msgid "Currencies"
 msgstr ""
 
 #: includes/admin/views/view-amounts.php:31
-#: includes/class-alg-wc-alfs-core.php:490
+#: includes/class-alg-wc-alfs-core.php:508
 msgid "Shipping zones"
 msgstr ""
 
 #: includes/admin/views/view-amounts.php:32
 #: includes/admin/views/view-amounts.php:190
-#: includes/class-alg-wc-alfs-core.php:491
+#: includes/class-alg-wc-alfs-core.php:509
 msgid "Shipping methods"
 msgstr ""
 
 #: includes/admin/views/view-amounts.php:33
 #: includes/admin/views/view-amounts.php:191
-#: includes/class-alg-wc-alfs-core.php:492
+#: includes/class-alg-wc-alfs-core.php:510
 msgid "Shipping classes"
 msgstr ""
 
@@ -1401,7 +1401,7 @@ msgid "Count the price after coupons"
 msgstr ""
 
 #: includes/admin/views/view-rules.php:56
-msgid "Takes coupon discounts off the total. Match your Free shipping method's coupon setting."
+msgid "Takes coupon discounts off the subtotal. Match your Free shipping method's coupon setting. The other two totals already have coupons taken off."
 msgstr ""
 
 #: includes/admin/views/view-rules.php:59
@@ -1433,35 +1433,35 @@ msgid "Shows the \"free shipping reached\" text when the cart's shipping total i
 msgstr ""
 
 #: includes/admin/views/view-rules.php:72
-msgid "Guess the country before an address is entered"
+msgid "Look for free shipping without a minimum too"
 msgstr ""
 
 #: includes/admin/views/view-rules.php:73
-msgid "Uses your first shipping zone, so guests see an amount right away."
+msgid "Shows the \"free shipping reached\" text when the zone also has a Free shipping method with no amount."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:76
+msgid "Guess the country before an address is entered"
 msgstr ""
 
 #: includes/admin/views/view-rules.php:77
+msgid "Uses your first shipping zone, so guests see an amount right away."
+msgstr ""
+
+#: includes/admin/views/view-rules.php:81
 msgid "Hide the bar"
 msgstr ""
 
-#: includes/admin/views/view-rules.php:79
+#: includes/admin/views/view-rules.php:83
 msgid "Until the cart total reaches"
 msgstr ""
 
-#: includes/admin/views/view-rules.php:80
+#: includes/admin/views/view-rules.php:84
 msgid "Empty or 0: show from the first product."
 msgstr ""
 
-#: includes/admin/views/view-rules.php:85
+#: includes/admin/views/view-rules.php:89
 msgid "When the cart has only virtual products"
-msgstr ""
-
-#: includes/admin/views/view-rules.php:87
-msgid "When free shipping without a minimum already applies"
-msgstr ""
-
-#: includes/admin/views/view-rules.php:88
-msgid "For example a second Free shipping method with no amount."
 msgstr ""
 
 #: includes/admin/views/view-rules.php:91
@@ -1936,8 +1936,8 @@ msgid "Count carts and orders"
 msgstr ""
 
 #: includes/ai/class-alg-wc-alfs-ai-messages.php:173
-#: includes/class-alg-wc-alfs-core.php:889
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1071
+#: includes/class-alg-wc-alfs-core.php:1003
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1076
 #: includes/settings/class-alg-wc-alfs-settings-general.php:93
 msgid "You have free delivery!"
 msgstr ""
@@ -2342,14 +2342,14 @@ msgstr ""
 #. translators: %s: Placeholder for the amount left for free shipping.
 #. translators: %s: Amount left for free shipping.
 #. translators: %s: Amount left.
-#: includes/class-alg-wc-alfs-core.php:462
+#: includes/class-alg-wc-alfs-core.php:480
 #: includes/class-alg-wc-alfs-design.php:713
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1069
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1074
 #, php-format
 msgid "%s left for free shipping"
 msgstr ""
 
-#: includes/class-alg-wc-alfs-core.php:488
+#: includes/class-alg-wc-alfs-core.php:506
 msgid "User roles"
 msgstr ""
 
@@ -2668,7 +2668,7 @@ msgstr ""
 
 #. translators: %s: Product name.
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:221
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:962
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:967
 msgid "a free gift"
 msgstr ""
 
@@ -2677,7 +2677,7 @@ msgid "Free"
 msgstr ""
 
 #: includes/pro/class-alg-wc-alfs-pro-goals.php:512
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:943
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:948
 msgid "Free gift"
 msgstr ""
 
@@ -2716,147 +2716,147 @@ msgstr ""
 msgid "then %1$s at %2$s"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:754
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:982
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:759
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:987
 msgid "Goals"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:860
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:865
 msgid "You are not allowed to change these settings."
 msgstr ""
 
 #. translators: %s: Goal number, 1 to 3.
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:925
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:930
 #, php-format
 msgid "Goal %s after free shipping"
 msgstr ""
 
 #. translators: %1$s: Option name, %2$s: Option value.
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:937
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:942
 #: includes/settings/class-alg-wc-alfs-settings-general.php:162
 msgid "Cart total"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:938
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:943
 msgid "Not used"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:941
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:946
 msgid "Reward"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:944
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:949
 msgid "Percent off"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:948
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:953
 msgid "Gift product"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:949
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:954
 msgid "Search for a product"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:957
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:962
 msgid "Percent off the order"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:961
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:966
 msgid "Name shoppers see"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:962
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:967
 msgid "10% off"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:982
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:987
 #: includes/pro/class-alg-wc-alfs-pro-reports.php:488
 #: includes/pro/class-alg-wc-alfs-pro-suggestions.php:865
 msgid "PRO"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:983
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:988
 msgid "More reasons to add one more item"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:984
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:989
 msgid "Free shipping first, then a gift or a discount at higher totals, on one bar. Rewards are applied to the cart for the shopper."
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:990
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:995
 msgid "Your goals now"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:993
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:998
 #: includes/settings/class-alg-wc-alfs-settings-manual-min-amount.php:168
 msgid "Free shipping"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:997
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1002
 msgid "No zone has a free shipping amount yet."
 msgstr ""
 
 #. translators: %s: List of zones and amounts.
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1004
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1009
 #, php-format
 msgid "From your zones: %s"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1009
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1014
 msgid "Not set"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1009
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1031
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1014
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1036
 msgid "Live"
 msgstr ""
 
 #. translators: %s: Product name.
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1023
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1028
 #, php-format
 msgid "%s, added to the cart automatically and removed if the cart drops below"
 msgstr ""
 
 #. translators: %s: Product name.
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1023
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1028
 msgid "No product picked"
 msgstr ""
 
 #. translators: %s: Percent, e.g. "10%".
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1026
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1031
 #, php-format
 msgid "%s off the order, shown as a line in the cart totals"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1031
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1036
 msgid "Paused"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1038
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1043
 msgid "Set your goals"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1046
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1051
 msgid "Add another goal"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1050
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1055
 msgid "Leave the cart total empty to not use a goal. Use totals above your free shipping amount."
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1051
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1056
 msgid "Save goals"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1056
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1061
 msgid "What shoppers see"
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1075
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1080
 msgid "Add a goal above your free shipping amount to see the message here."
 msgstr ""
 
-#: includes/pro/class-alg-wc-alfs-pro-goals.php:1079
+#: includes/pro/class-alg-wc-alfs-pro-goals.php:1084
 msgid "The next goal is added after your bar text, in every place the bar shows."
 msgstr ""
 
@@ -3125,7 +3125,7 @@ msgid "Check for already available alternative (i.e. not requiring minimum order
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-advanced.php:51
-msgid "No text will be outputted in this case."
+msgid "Shoppers see the \"free shipping reached\" text in this case."
 msgstr ""
 
 #: includes/settings/class-alg-wc-alfs-settings-advanced.php:57

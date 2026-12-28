@@ -4,7 +4,7 @@ Tags: free shipping bar, free shipping, progress bar, cart, shipping
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.0.4
+Stable tag: 3.0.5
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -105,6 +105,15 @@ Yes. Every text is translatable, and with WPML or Polylang each language can hav
 5. The bar in the Cart block.
 
 == Changelog ==
+
+= 3.0.5 - 28/12/2026 =
+* Fix - "You have free delivery!" no longer shows when free shipping still needs a coupon, or when nothing in the shipping zone is free (also on the shop, product and home pages and with an empty cart).
+* Fix - "Hide shipping methods" no longer hides paid delivery in a zone where free shipping still needs a coupon.
+* Fix - The rules that hide the bar by category, by user role and with an amount of -1 also work when a shipping method in the zone is switched off.
+* Fix - Amounts: -1 hides the bar without saving another setting first. If you chose "like any other number", that stays.
+* Fix - Coupons are no longer taken off twice when the bar counts "Products after discounts" or "Order total".
+* Fix - Live refresh keeps the amounts set in a shortcode, and no longer shows an empty sticky bar.
+* Tweak - Admin - Rules: "when free shipping without a minimum already applies" is now called "Look for free shipping without a minimum too". It works as before.
 
 = 3.0.4 - 26/12/2026 =
 * Improved - Admin - The plugin's screens have a simpler look that matches WordPress, with the screens as tabs in a white header bar. Settings, features and what shoppers see stay the same.

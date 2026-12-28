@@ -344,9 +344,8 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 	/**
 	 * get_ajax_element.
 	 *
-	 * @version 2.5.5
+	 * @version 3.0.5
 	 * @since   1.6.0
-	 * @todo    [maybe] `$data['min_free_shipping_amount'] = $min_free_shipping_amount` (maybe optional)? removed in v1.7.1
 	 */
 	function get_ajax_element( $result, $args ) {
 		$args = wp_parse_args( $args, array(
@@ -365,6 +364,16 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 			'location'           => $args['location'],
 			'nonce'              => wp_create_nonce( 'alg-wc-alfs' ),
 		);
+		// Amounts set in the shortcode or function itself. Added only when set, so other messages keep the same data.
+		if ( isset( $args['own_min_free_shipping_amount'] ) && is_numeric( $args['own_min_free_shipping_amount'] ) && 0 != $args['own_min_free_shipping_amount'] ) {
+			$data['min_free_shipping_amount'] = (string) $args['own_min_free_shipping_amount'];
+		}
+		if (
+			isset( $args['min_cart_amount'] ) && is_scalar( $args['min_cart_amount'] ) &&
+			(string) $args['min_cart_amount'] !== (string) get_option( 'alg_wc_left_to_free_shipping_min_cart_amount', 0 )
+		) {
+			$data['min_cart_amount'] = (string) $args['min_cart_amount'];
+		}
 		$data['sig'] = $this->get_ajax_data_signature( $data );
 
 		$result_before = '<span class="alg_wc_left_to_free_shipping_ajax" data-alg-wc-alfs="' . esc_html( wp_json_encode( $data ) ) . '">';
@@ -382,11 +391,13 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 	 *
 	 * Signs the message settings printed in the page, so the AJAX refresh only renders what the store rendered.
 	 * Values are compared as the browser sends them back (strings, `false` as "false").
+	 * The amounts are signed only when present, so data from pages cached before 3.0.5 stays valid.
 	 *
-	 * @version 3.0.1
+	 * @version 3.0.5
 	 * @since   2.5.8
 	 *
-	 * @param   array $data Message data (`content`, `multiply_by`, `free_delivery_text`, `location`).
+	 * @param   array $data Message data (`content`, `multiply_by`, `free_delivery_text`, `location`, and when set
+	 *                      `min_free_shipping_amount`, `min_cart_amount`).
 	 *
 	 * @return  string|null
 	 */
@@ -400,6 +411,14 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 				return null;
 			}
 			$parts[] = (string) $value;
+		}
+		foreach ( array( 'min_free_shipping_amount', 'min_cart_amount' ) as $key ) {
+			if ( isset( $data[ $key ] ) ) {
+				if ( ! is_scalar( $data[ $key ] ) ) {
+					return null;
+				}
+				$parts[ $key ] = (string) $data[ $key ];
+			}
 		}
 		return wp_hash( wp_json_encode( $parts ), 'nonce' );
 	}
@@ -564,7 +583,7 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 	/**
 	 * alg_wc_left_to_free_shipping_ajax.
 	 *
-	 * @version 3.0.2
+	 * @version 3.0.5
 	 * @since   1.5.0
 	 */
 	function alg_wc_left_to_free_shipping_ajax() {
@@ -593,14 +612,18 @@ class Alg_WC_Left_To_Free_Shipping_Extras {
 		}
 		$data = map_deep( $raw, 'wp_kses_post' );
 		$data['free_delivery_text'] = ( 'false' === $data['free_delivery_text'] ? false : $data['free_delivery_text'] );
-		$res                        = $this->core->get_left_to_free_shipping( array(
+		$args                       = array(
 			'content'                  => $data['content'],
 			'multiply_by'              => ( is_numeric( $data['multiply_by'] ) ? $data['multiply_by'] : 1 ),
-			'min_free_shipping_amount' => 0,
+			'min_free_shipping_amount' => ( isset( $data['min_free_shipping_amount'] ) && is_numeric( $data['min_free_shipping_amount'] ) ? $data['min_free_shipping_amount'] : 0 ),
 			'free_delivery_text'       => $data['free_delivery_text'],
 			'location'                 => $data['location'],
 			'is_ajax_response'         => true,
-		) );
+		);
+		if ( isset( $data['min_cart_amount'] ) ) {
+			$args['min_cart_amount'] = $data['min_cart_amount'];
+		}
+		$res                        = $this->core->get_left_to_free_shipping( $args );
 		echo wp_kses_post( null === $res ? '{{{ALG_WC_ALFS_HIDE}}}' : $res );
 		die();
 	}

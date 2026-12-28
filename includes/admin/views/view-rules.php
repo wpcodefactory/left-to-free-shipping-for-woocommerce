@@ -5,7 +5,7 @@
  * Counting and hiding rules, a collapsed "More settings" card with every remaining option of the old settings tab (so
  * nothing becomes unreachable), and "Start over".
  *
- * @version 3.0.0
+ * @version 3.0.5
  * @since   3.0.0
  * @author  WPFactory
  *
@@ -53,7 +53,7 @@ $alfs_methods = $admin->method_choices( $alfs_methods );
 		) );
 		$admin->field( 'include_discounts', array(
 			'label' => __( 'Count the price after coupons', 'amount-left-free-shipping-woocommerce' ),
-			'hint'  => __( 'Takes coupon discounts off the total. Match your Free shipping method\'s coupon setting.', 'amount-left-free-shipping-woocommerce' ),
+			'hint'  => __( 'Takes coupon discounts off the subtotal. Match your Free shipping method\'s coupon setting. The other two totals already have coupons taken off.', 'amount-left-free-shipping-woocommerce' ),
 		) );
 		$admin->field( 'exclude_shipping', array(
 			'label' => __( 'Leave the shipping cost out', 'amount-left-free-shipping-woocommerce' ),
@@ -67,6 +67,10 @@ $alfs_methods = $admin->method_choices( $alfs_methods );
 		$admin->field( 'alg_wc_left_to_free_check_cart_free_shipping', array(
 			'label' => __( 'Treat shipping that costs nothing as free shipping', 'amount-left-free-shipping-woocommerce' ),
 			'hint'  => __( 'Shows the "free shipping reached" text when the cart\'s shipping total is 0.', 'amount-left-free-shipping-woocommerce' ),
+		) );
+		$admin->field( 'check_free_shipping', array(
+			'label' => __( 'Look for free shipping without a minimum too', 'amount-left-free-shipping-woocommerce' ),
+			'hint'  => __( 'Shows the "free shipping reached" text when the zone also has a Free shipping method with no amount.', 'amount-left-free-shipping-woocommerce' ),
 		) );
 		$admin->field( 'set_shipping_country_automatically', array(
 			'label' => __( 'Guess the country before an address is entered', 'amount-left-free-shipping-woocommerce' ),
@@ -83,10 +87,6 @@ $alfs_methods = $admin->method_choices( $alfs_methods );
 			'min'         => 0,
 		) );
 		$admin->field( 'check_virtual', array( 'label' => __( 'When the cart has only virtual products', 'amount-left-free-shipping-woocommerce' ) ) );
-		$admin->field( 'check_free_shipping', array(
-			'label' => __( 'When free shipping without a minimum already applies', 'amount-left-free-shipping-woocommerce' ),
-			'hint'  => __( 'For example a second Free shipping method with no amount.', 'amount-left-free-shipping-woocommerce' ),
-		) );
 		$admin->field( 'alg_wc_left_to_free_hide_by_category', array(
 			'label'       => __( 'When the cart has products from', 'amount-left-free-shipping-woocommerce' ),
 			'placeholder' => __( 'Pick categories', 'amount-left-free-shipping-woocommerce' ),
